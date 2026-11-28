@@ -1,833 +1,903 @@
 # DANTE ET ADAM
 
-## Tome 1 — Chapitre 1 : Survivre
+## Tome 1 — Chapitre 1 : Un monde sans règles
 
 À huit heures dix-sept, Dante perdit sa première livraison de la journée.
 
 — Comment ça, vous ne savez pas quand elle partira ?
 
-Douze palettes de produits d'entretien attendaient dans un dépôt. Vingt minutes plus tard, ce fut une commande de conserves qui posa problème. Le troisième fournisseur ne décrocha pas. Dante travaillait avec lui depuis cinq ans.
+Le fournisseur avait douze palettes prêtes à partir. Aucun camion pour les prendre. Dante ouvrit son tableau de commandes, appela deux transporteurs et trouva une solution qui coûterait dix-huit pour cent plus cher à son entreprise.
 
-Il trouva une solution de remplacement, dix-huit pour cent plus chère, que son responsable accepta à contrecœur.
+À vingt et une heures quarante-deux, alors qu'il dînait avec son frère, il reçut l'annulation de cette même commande.
 
-À midi, il parla de football avec ses collègues. Le soir, son frère vint dîner.
+— Encore ? demanda Adam.
 
-Adam était infirmier. Il avait terminé sa journée en retard : deux collègues absents à cause des transports, une livraison de consommables incomplète.
+Il venait de passer douze heures à l'hôpital, où les absences s'ajoutaient aux livraisons incomplètes.
 
-— Vous aussi ? demanda Dante.
+Dante posa son téléphone. Les lumières s'éteignirent.
 
-— Quoi ?
+— Au moins, ils ont pas coupé le gaz, dit Adam.
 
-— Les livraisons.
+Le courant revint avant la fin de leur repas.
 
-Adam ouvrit le réfrigérateur.
+Le lendemain, Dante prit une matinée de congé. Il possédait un peu plus de trente-deux mille euros d'économies, destinées à l'achat d'un appartement. Une partie finirait dans des placards plutôt que chez un notaire.
 
-— Si on commandait une pizza ?
+Il acheta à manger.
 
-— Si on faisait les courses ?
+Beaucoup.
 
-Ils remplirent un chariot. Dante prit plus de riz, de pâtes, de conserves et d'eau qu'à son habitude.
+Adam découvrit les cartons lorsqu'il passa chez lui trois jours plus tard.
 
-— On reçoit du monde ? demanda Adam.
+— Tu prépares un mariage ?
 
-— J'ai pas envie de revenir dans trois jours.
+— Tu veux manger quoi ?
 
-En rentrant, Adam aida Mme Morgan à monter son cabas. Dante attendit dans le hall, les bras chargés.
+— Madame Morgan m'a dit qu'elle trouvait plus ses conserves. Tu peux lui en donner trois ?
 
-— Elle aurait trouvé quelqu'un, lui dit-il.
+Dante referma le carton qu'il venait d'ouvrir.
 
-— Elle m'a trouvé, moi.
+— Son fils peut lui faire des courses.
 
-Au milieu du dîner, les lumières s'éteignirent. Elles revinrent quelques instants plus tard.
+— Il arrive plus à venir.
 
-À vingt et une heures quarante-deux, Dante reçut un courriel : la commande de remplacement était annulée. Aucune nouvelle date.
+— Et si dans une semaine elle en a encore besoin ?
 
-Il regarda les sacs près de la cuisine.
+Adam le regarda.
 
-— Demain, je vais prendre un peu plus de provisions.
+— Alors on verra dans une semaine.
 
-***
+— C'est précisément pour ça que j'en ai acheté autant.
 
-Quatre jours plus tard, les autorités annonçaient une amélioration des transports. Dante, lui, voyait les commandes s'annuler sur son écran.
-
-Il disposait de plus de trente-deux mille euros d'économies, réunis pour acheter un appartement. Il en consacra une partie à remplir son salon de nourriture et de produits d'hygiène. Même lorsque les rayons les plus populaires furent vides, son métier lui permit de reconnaître des produits moins recherchés.
-
-Adam approuva ses achats. Jusqu'au moment où il lui demanda trois conserves pour Mme Morgan.
-
-— Non.
-
-— T'en as partout.
-
-— J'ai dépensé cet argent pour que toi et moi, on manque de rien. Et demain, si elle n'a toujours rien ? Tu vas nourrir tout l'immeuble ?
-
-Adam partit contrarié.
-
-Le lendemain, Dante ne put retirer d'espèces. Son compte affichait toujours ses économies. Il n'avait même plus de quoi acheter une baguette dans les commerces dont les terminaux étaient hors service.
-
-Devant le supermarché, les employés tentaient de faire reposer les marchandises aux clients. Une femme sortit avec un chariot plein. D'autres l'imitèrent.
-
-Dante reconnut Martin, le comptable de son immeuble, avec deux cartons sous les bras. Un homme qui, quelques jours auparavant, se plaignait du bruit des enfants dans la cour.
-
-— Ils peuvent pas nous laisser crever parce que leurs machines marchent pas.
-
-Dante avança vers les portes. Il connaissait exactement les produits qui lui manquaient.
-
-— Monsieur, s'il vous plaît, reculez.
-
-Le jeune employé s'appelait Luca. Il avait les yeux rouges.
-
-Dante recula.
-
-Il regarda les gens ressortir les bras chargés. Certains avaient obtenu en quelques minutes ce qu'il avait passé une semaine à acheter.
-
-Le soir, un couple quittait l'immeuble avec ses enfants. Ils partaient chez leurs parents, le temps que les choses se calment.
-
-Dante se demanda ce qu'il ferait la prochaine fois.
+Il ne donna pas les conserves.
 
 ***
 
-Le huitième jour, le robinet de la cuisine cracha de l'air.
+Le septième jour, une femme sortit du supermarché avec deux packs de lait sous chaque bras.
 
-Au bureau, leur correspondant étranger demandait de l'aide pour trouver des matières premières. Lui aussi ne recevait plus ses commandes. Puis le courant disparut, et le responsable renvoya les employés chez eux.
+Dante attendait devant l'entrée depuis vingt minutes. Les caisses ne fonctionnaient plus. Un employé suppliait les clients de reposer leurs achats.
 
-Dante ne retrouva jamais son poste.
+La femme passa devant lui sans ralentir.
 
-Sur le chemin du retour, il acheta une partie des réserves d'un restaurant fermé. Nora, la propriétaire, avait dû jeter ses produits frais. Elle accepta de lui vendre des conserves, mais refusa de lui céder une seule bouteille d'eau.
+Un homme poussa son chariot dehors. Puis un deuxième. Le bruit des roulettes se mêla aux protestations de ceux qui attendaient encore.
 
-Il comprit pourquoi lorsqu'Adam rentra de l'hôpital, épuisé.
+Dante aperçut Martin, son voisin d'en face, le comptable qui se plaignait lorsqu'on laissait des poubelles dans le couloir. Il serrait contre sa poitrine deux cartons de marchandises.
 
-— Tu penses vraiment qu'on a autant de marge avec ça qu'avec la nourriture ?
+— Martin ?
 
-Dante contempla les bouteilles.
+— Ils peuvent pas nous laisser crever pour un problème de carte bancaire !
 
-Le lendemain, ils attendirent près de trois heures devant un véhicule municipal. Ils n'obtinrent qu'une quantité limitée par personne. Sur le retour, Alex, le gardien, demanda de l'aide pour porter l'eau des habitants incapables de descendre.
+Il repartit.
 
-Adam accepta. Dante rentra seul.
+Dante connaissait ce magasin. Il savait qu'au fond de l'allée centrale se trouvaient des bidons d'eau de cinq litres. Il en avait acheté seulement quatre.
 
-— Tu peux pas aider des gens avec ce que t'as pas, lui reprocha-t-il le soir.
+Il fit quelques pas.
 
-— Je leur ai pas donné notre eau. J'ai porté la leur.
+— Monsieur, je vous en prie.
 
-Dante n'avait pas pensé à cela.
+L'employé s'appelait Luca. Son badge était encore accroché à sa chemise. Il devait avoir vingt ans.
 
-À quatre heures du matin, un bruit de tuyauterie le réveilla.
+Dante s'arrêta.
 
-— Adam ! Viens voir !
+Une femme passa entre eux avec un chariot plein. Luca ne tenta même pas de la retenir.
 
-Ils rirent comme deux enfants devant le robinet ouvert. Ils ignoraient si l'eau était potable. Une heure plus tard, elle disparut de nouveau.
+Le lendemain matin, Dante n'eut plus d'eau au robinet.
 
-Dante ne pouvait plus compter sur son robinet, son salaire ni ses économies. Il lui restait un peu plus d'un demi-réservoir d'essence et de la nourriture qui nécessitait parfois de l'eau pour être préparée.
-
-Il se promit de trouver autre chose que les camions municipaux.
+Il pensa à l'allée centrale.
 
 ***
 
-Une voiture brûlait devant la pharmacie. Quelqu'un avait essayé de forcer la porte d'un appartement de leur résidence.
+Une bouteille vide tombait toutes les quelques minutes dans la file.
 
-Les habitants organisèrent une présence dans le hall et barricadèrent les accès inutilisés. Dante participa. Il commença à connaître les visages de ses voisins.
+Les habitants les ramassaient aussitôt. Certains avaient apporté des casseroles. Un homme tenait un aquarium en plastique. Dante regarda sa montre pour la quatrième fois.
 
-Une nuit, un jeune homme rentra pieds nus, le front en sang. Il avait perdu le sac qu'il rapportait à sa mère.
+Trois heures.
 
-Adam examina sa blessure. Dante resta près d'Alex, qui tentait de convaincre les résidents de continuer à surveiller les parties communes.
+Lorsqu'il arriva devant le camion municipal, l'agent lui annonça une quantité limitée par personne. Derrière lui, quelqu'un protesta.
 
-Les départs se multipliaient. Certains appartements étaient vides. D'autres abritaient des familles qui n'avaient nulle part où aller.
+Dante reçut ses bouteilles et s'écarta. Tout ce qu'il avait attendu tenait dans un seul sac.
 
-Au cours d'une recherche d'eau infructueuse, Dante aperçut un homme armé qui discutait tranquillement avec des habitants.
+— Et pour demain ? demanda-t-il.
 
-— Il a une arme. Et nous, on a quoi ?
+— On sait pas.
 
-Adam l'entraîna plus loin.
+Sur le chemin du retour, Adam s'arrêta pour aider Alex, le gardien de leur résidence, à monter l'eau de plusieurs habitants.
 
-Dante commença à rechercher un moyen de défense. Il refusa les propositions qui lui paraissaient douteuses. Il ne voulait pas devenir la victime d'une mauvaise rencontre en essayant de se protéger.
+Dante rentra seul.
 
-Quelques jours plus tard, Adam cessa de se rendre à l'hôpital. Les services se réorganisaient avec des moyens qui diminuaient sans cesse. Son frère voulait rester utile. Dante voulait avant tout qu'il reste vivant.
+Il ouvrit une boîte de haricots et mangea froid. Il avait du riz, des pâtes, des légumes secs en quantité, mais chaque repas chaud lui coûtait désormais quelque chose qu'il ne pouvait pas remplacer à volonté.
 
-Ils s'installèrent ensemble.
+À quatre heures du matin, un gargouillement le réveilla.
+
+Le robinet crachait de l'eau.
+
+— Adam !
+
+Son frère surgit dans la cuisine.
+
+Ils se mirent à rire.
+
+Dante remplit des récipients, sans savoir si l'eau était potable. Adam photographia le robinet comme s'ils venaient de gagner au loto.
+
+Une heure plus tard, plus rien.
+
+Dehors, une voiture brûlait près de la pharmacie. Une partie du ciel était orange.
+
+Dante referma le robinet.
+
+Il n'avait plus aucune envie d'attendre le prochain camion.
 
 ***
 
-Luca apprit à Dante qu'un dépôt de distribution fonctionnait encore. Grâce à Iris, une ancienne correspondante logistique, ils rencontrèrent Elias, un responsable de réception qui avait décidé de rester avec des collègues et leurs familles.
+À la fin de la deuxième semaine, son entreprise avait cessé son activité. Son dernier correspondant étranger se plaignait lui aussi de ne plus recevoir de marchandises. Des appels vers plusieurs pays restèrent sans réponse.
 
-Dante s'immobilisa devant les rayonnages.
+À l'hôpital, Adam travaillait avec des fournitures de plus en plus rares. On finit par lui demander de rester joignable plutôt que de venir chaque jour.
+
+Dans leur immeuble, Alex organisa la protection des accès communs après une tentative d'effraction.
+
+Un soir, on leur ramena un jeune homme qui était parti chercher de la nourriture pour sa mère. Il avait perdu son sac, ses chaussures et deux dents.
+
+Adam l'emmena chez lui pour examiner ses blessures.
+
+Dante descendit au hall.
+
+— Il est parti où ?
+
+Alex lui désigna une avenue à trois rues de là.
+
+Trois rues. Dante y achetait autrefois son pain.
+
+Il cessa de laisser Adam sortir seul lorsqu'ils devaient aller chercher des provisions. Il se renseigna sur les moyens de défense disponibles et refusa plusieurs propositions qui lui inspiraient peu confiance.
+
+Puis, en rentrant d'une distribution annulée, il croisa Nora devant son restaurant. Elle jetait des produits frais avariés.
+
+— Tu fermes ?
+
+Elle lui montra le réfrigérateur.
+
+— Regarde.
+
+Il lui acheta une partie de ses réserves sèches avec les espèces qu'elle acceptait encore. Elle ne voulut pas vendre son eau.
+
+À l'intérieur, une photographie montrait Nora devant son enseigne, le jour de l'ouverture.
+
+— J'ai mis trois ans à préparer ça.
+
+Dante regarda les sacs de nourriture à ses pieds. Il se réjouissait d'une transaction qui, pour elle, ressemblait à un enterrement.
+
+Il l'aida à transporter les derniers cartons. En sortant, il remarqua sur l'un d'eux le nom du distributeur.
+
+Il s'arrêta.
+
+Il connaissait cette entreprise. Il avait commandé des produits auprès du même réseau pour son travail.
+
+— Nora, tu recevais tes livraisons d'où ?
+
+— Du dépôt de la zone est. Pourquoi ?
+
+Dante pensa au supermarché vide, aux cartons qu'il avait laissés passer et aux milliers de marchandises qui circulaient autrefois avant d'atteindre les rayons.
+
+Il venait de passer deux semaines à chercher là où tout le monde cherchait.
+
+***
+
+Il lui fallut deux jours pour retrouver Iris.
+
+Elle avait travaillé dans la logistique et connaissait encore quelques personnes du secteur. Luca, qu'il retrouva près du supermarché dévasté, lui confirma que les dernières livraisons n'étaient jamais arrivées.
+
+Iris accepta de les accompagner chez Elias, un responsable de réception qui avait installé ses proches dans un dépôt avec plusieurs collègues.
+
+— Ne te fais pas d'illusions, leur dit-elle. Il y a des familles là-bas.
+
+Dante ne s'attendait pas à ce qu'il vit.
 
 Des dizaines de palettes.
 
-Il savait ce que représentaient ces cartons. Pendant que des gens se disputaient un paquet de farine, des quantités considérables de nourriture demeuraient ici.
+Il s'approcha d'une rangée de cartons. Il reconnut la référence, le conditionnement, le nombre d'unités par colis. Par réflexe, il commença à compter.
 
-— Tout ça est encore là ?
+Il s'arrêta au bout de la première rangée.
 
-— Une partie. On a perdu ce qui devait rester au froid.
+Depuis une semaine, il économisait chaque conserve ouverte.
 
-Elias n'avait pas besoin d'argent. Il avait besoin de personnes capables d'organiser les réserves, de matériel et de soins. Et d'eau.
+— Adam.
 
-Dante passa l'après-midi à l'aider à examiner les marchandises. Adam s'occupa d'un homme affaibli. En repartant, les frères reçurent quelques cartons.
+Son frère se trouvait déjà auprès d'un homme malade.
 
-Dante aurait voulu emporter aussi les équipements qui lui paraissaient utiles. Il n'avait ni la place ni le carburant pour le faire.
+— Adam, regarde ça.
 
-Le soir, ils ouvrirent une conserve de fruits pour fêter leur réussite.
+Elias vint à sa rencontre.
 
-— Tu te souviens, demanda Adam, quand tu voulais un appartement avec une terrasse ?
+— T'as de l'eau ?
 
-— Je le veux toujours. Avec une douche qui marche.
+Dante secoua la tête.
 
-Ils rirent.
+— Des médicaments ?
 
-Le lendemain, il fallut repartir chercher de l'eau.
+— Mon frère est infirmier.
+
+— Ça, c'est déjà mieux.
+
+Elias lui montra une partie des produits dont il ignorait le devenir. Les ordinateurs étaient hors service, les employés dispersés, les familles venaient chercher de quoi manger sans véritable organisation.
+
+Dante demanda à voir les documents de réception qui restaient.
+
+Il découvrit une confusion entre plusieurs références. Certains produits étaient considérés comme perdus alors qu'ils pouvaient encore être utilisés. D'autres étaient conservés inutilement.
+
+Il connaissait suffisamment ces marchandises pour aider Elias à faire la différence.
+
+En fin d'après-midi, ce dernier posa devant lui quatre cartons.
+
+— Pour vous.
+
+Dante les chargea dans sa voiture.
+
+Il aurait pu en remplir vingt comme celle-ci. Derrière les cartons de nourriture, il voyait des équipements, des produits d'entretien et des pièces dont il ignorait presque tout. Elias lui autorisa quelques autres biens dont ils ne se servaient pas.
+
+Il dut choisir.
+
+— On pourra revenir, dit Adam.
+
+Dante regarda sa jauge de carburant.
+
+Il n'en était pas certain.
+
+Ce soir-là, ils ouvrirent une conserve de pêches. Adam en prit une moitié, Dante l'autre.
+
+— On pourrait s'en acheter d'autres quand tout ça sera fini, dit Adam.
+
+— M'en fous. Je veux celles-là.
+
+Il récupéra le sirop avec sa cuillère.
+
+Pour la première fois depuis des jours, ils n'avaient pas seulement perdu du temps et dépensé du carburant. Ils avaient gagné quelque chose.
+
+Dante avait envie de recommencer.
 
 ***
 
-Des provisions disparurent de leur appartement. Puis le camion municipal ne vint plus.
+Le lendemain, Iris lui présenta Erik, un mécanicien. Ce dernier accepta de vérifier sa voiture mais l'avertit qu'il manquerait bientôt de pièces.
 
-Les frères parcoururent plusieurs kilomètres jusqu'à une distribution organisée par des habitants et une association. En rentrant, Adam monta voir Sonia, au quatrième étage. Son fils Noah avait sept ans. Il ne quittait jamais un sac gris dont la bretelle avait été réparée avec du tissu orange.
+L'atelier sentait encore l'huile et le café.
 
-Le garçon était affaibli. Adam lui consacra une partie de sa propre eau.
+— Tu travailles contre quoi, maintenant ? demanda Dante.
 
-Dante accepta en serrant les dents.
+— Ça dépend de ce qu'il me faut.
 
-Quelques nuits plus tard, de la fumée envahit leur palier. Ils évacuèrent l'immeuble. Dante regarda ses fenêtres depuis la rue, impuissant. Toutes les réserves qu'il avait réunies se trouvaient là-haut.
+Erik leur parla d'habitants qui avaient maintenu un accès à de l'eau potable. Ils demandaient une contribution pour poursuivre leur activité. Dante comprit qu'il n'avait pas besoin de trouver lui-même toutes les réponses.
 
-Le lendemain, ils purent regagner leur logement. Celui de Sonia était inhabitable.
+Il lui fallait connaître ceux qui les possédaient.
 
-Elle frappa à leur porte, Noah derrière elle.
+Elias manquait de matériel d'entretien. Erik en connaissait. Nora avait besoin de nourriture, mais son restaurant disposait encore d'ustensiles et de quelques équipements. Adam, lui, pouvait rendre des services auxquels aucun des trois ne pouvait prétendre.
 
-— Vous pourriez nous laisser dormir ici ? Juste quelques jours.
+Dante reprit contact avec eux.
 
-Dante regarda le salon encombré. Il pensa aux bouteilles qui disparaissaient, à la surveillance du hall, à tous les habitants qui savaient désormais qu'ils possédaient des provisions.
+Il ne leur promit pas ce qu'il n'avait pas. Il trouva un premier accord, puis un second. Pendant plusieurs jours, il courut entre des gens qui avaient chacun quelque chose dont un autre avait besoin.
 
-— Je peux vous donner de quoi manger. Mais je peux pas vous héberger.
+Au terme de sa première semaine, il rapporta davantage d'eau qu'il n'en avait obtenu lors de ses distributions municipales.
 
-— Ma sœur devait venir. Juste le temps qu'elle arrive.
+Adam le regarda déposer les bouteilles.
+
+— T'as fait comment ?
+
+— J'ai travaillé.
+
+— Tu veux dire que t'as recommencé ton ancien métier ?
+
+Dante ouvrit une bouteille.
+
+— En mieux. J'ai plus de chef.
+
+Il souriait encore lorsque quelqu'un cria dans l'escalier.
+
+De la fumée passait sous une porte du quatrième étage.
+
+***
+
+Ils perdirent une partie de leurs réserves dans la précipitation de l'évacuation. Le logement de Sonia, une voisine, devint inhabitable.
+
+Lorsqu'elle frappa chez eux le lendemain, Noah tenait son sac gris par une bretelle orange.
+
+Adam l'avait examiné quelques jours auparavant et lui avait donné une partie de son eau. Le garçon avait repris des forces.
+
+— Juste quelques nuits, demanda Sonia. Ma sœur doit venir.
+
+Dante regarda le salon. Des cartons occupaient les murs. Les voisins savaient qu'il rapportait régulièrement des provisions.
+
+Il pensa à ce qui avait déjà disparu de chez lui. Il pensa à la porte qu'on avait essayé de forcer.
+
+— Je peux vous donner de quoi manger.
+
+— On a surtout besoin d'un endroit pour dormir.
+
+Il hésita.
 
 — Désolé.
 
-Adam allait intervenir. Il s'arrêta en voyant le visage de son frère.
+Adam ne lui adressa presque plus la parole de la soirée. Il accompagna la mère et son fils jusqu'à un bâtiment d'accueil indiqué par Alex.
 
-Alex connaissait un bâtiment d'accueil. Adam les y accompagna. Dante leur donna de la nourriture et une bouteille.
+Dante leur donna de l'eau et des provisions avant leur départ.
 
 Noah le remercia.
 
-Dante espéra que leur sœur viendrait.
-
 ***
 
-Erik, un mécanicien qu'Iris leur présenta, connaissait un point d'eau entretenu par des habitants. Une journée de contribution permit à Dante de rapporter de l'eau sans attendre un camion.
+La première fois que Dante vit les hommes de Victor, ils mangeaient devant un bâtiment gardé.
 
-Il aurait embrassé Erik.
+Un homme blessé était assis par terre. Adam attendit de pouvoir s'approcher sans danger pour lui proposer de l'aide.
 
-Il lui serra la main.
+Il s'appelait Samuel. Il avait travaillé pour un ancien patron de gardiennage en échange de nourriture pour ses deux enfants. On lui reprochait d'avoir quitté son travail pour aller aider sa sœur.
 
-Dans le même quartier, les frères rencontrèrent Samuel, un homme blessé qui avait travaillé pour un ancien patron de gardiennage. Il avait obtenu de quoi nourrir ses enfants en échange de son travail. Lorsqu'il avait voulu s'absenter pour aider sa sœur, ses employeurs s'en étaient pris à lui.
+— Qui t'a fait ça ? demanda Adam.
 
-— Qui dirige ces gens ? demanda Dante.
-
-— Victor.
-
-Dante aperçut derrière eux des caisses de nourriture et des hommes qui mangeaient.
-
-Il avait passé des heures à chercher de l'eau. Ceux-là en avaient suffisamment pour pouvoir lui en refuser.
-
-Quelques jours après une altercation à un point d'eau, il finit par obtenir une arme à feu au prix d'une partie de ses provisions. Il dut apprendre à la manier avec prudence.
-
-Adam lui demanda de ne pas chercher les problèmes.
-
-— C'est justement parce que j'en cherche pas.
-
-Dante ne se sentit pas puissant. Il se sentit responsable d'un danger supplémentaire.
-
-***
-
-Au début du deuxième mois, la ville ressemblait à plusieurs mondes superposés. Des avenues désertes, des quartiers encore organisés, une boulangerie qui ouvrait quelques heures, des immeubles où personne ne répondait.
-
-Dans un ancien bâtiment de maintenance, Erik lui montra des équipements précieux. Le propriétaire autorisait leur récupération, mais la voiture était trop petite. Dante dut en laisser la majeure partie.
-
-Il nota les références.
-
-Dans un commerce saccagé, il prit aussi de la nourriture sans permission. Il ne savait pas si le propriétaire reviendrait.
-
-Ce soir-là, il mangea mieux. Il ne regretta pas d'avoir pris les provisions. Il regretta seulement qu'une telle décision lui soit devenue facile.
-
-Puis deux hommes tentèrent de s'emparer du sac d'Adam.
-
-Dante vit une lame. Il entendit son frère crier.
-
-Il y eut une détonation.
-
-L'un des hommes tomba. L'autre s'enfuit.
-
-Adam tenta de secourir celui qui gisait au sol. Personne ne vint les aider.
-
-Chez Erik, Dante tremblait encore.
-
-— Tu m'as protégé, lui dit Adam.
-
-— Il est mort.
-
-Il ne dormit presque pas cette nuit-là.
-
-Le lendemain, il reprit ses recherches. Il ne pouvait pas se permettre de rester enfermé jusqu'à ce que ses réserves soient épuisées.
-
-Quand Iris leur proposa de s'installer près de l'atelier d'Erik, il accepta. Leur immeuble devenait insalubre. Alex resta auprès des siens. Mme Morgan attendait son fils.
-
-Dante ferma la porte de son appartement.
-
-— On va trouver mieux, dit-il à Adam.
-
-Il le pensait.
-
-***
-
-Il reconnut la bretelle orange avant de comprendre pourquoi le sac se trouvait sur une table du centre de soins.
-
-Un incendie avait ravagé le lieu d'accueil.
-
-— Sonia et Noah ? demanda-t-il.
-
-Une femme chargée d'identifier les victimes lui confirma leur décès.
-
-Dante resta assis dans un couloir.
-
-— On savait pas, lui dit Adam.
-
-— Je leur ai dit non.
-
-Il ignorait ce qui se serait passé s'il les avait accueillis.
-
-Il savait seulement qu'il aurait pu ouvrir sa porte.
-
-Trois jours plus tard, Iris leur annonça qu'Elias avait besoin d'aide. Le dépôt manquait de moyens pour se protéger. Des hommes extérieurs en avaient pris le contrôle.
-
-Leur responsable se présenta.
+Samuel ne donna qu'un nom.
 
 Victor.
 
-Dante se rappela Samuel.
+Dante aperçut les bouteilles empilées derrière les hommes. Un jour plus tôt, il s'était disputé avec quelqu'un à un point d'eau pour un récipient.
 
-Elias vint réclamer des provisions qui avaient été retirées aux familles. Il s'adressa à un homme que Victor avait désigné comme responsable.
+Ces hommes n'avaient manifestement pas ce problème.
 
-— Il y a des enfants ici. On vous a nourris quand vous êtes arrivés.
+Il finit par obtenir un moyen de défense auprès d'une personne de confiance. Il y sacrifia des provisions durement acquises et apprit les règles élémentaires de sécurité.
+
+Il ne se sentait pas invincible.
+
+Il ne voulait plus être celui qui reculait.
+
+***
+
+Au début du deuxième mois, Iris et Erik l'emmenèrent dans un bâtiment de maintenance dont le propriétaire cherchait à préserver une partie de l'activité. Il accepta qu'ils récupèrent le matériel inutilisé dont ils pourraient réellement se servir.
+
+Erik passa la main sur un équipement.
+
+— Ça, si je l'avais à l'atelier, je pourrais reprendre des travaux que j'ai dû arrêter.
+
+Dante montra sa voiture.
+
+— Ça rentre ?
+
+Erik éclata de rire.
+
+Il leur fallut renoncer à presque tout ce qu'ils avaient repéré.
+
+Dante nota les références. Il n'avait jamais autant détesté la taille de son véhicule.
+
+En repartant, Adam lui fit remarquer une femme qui marchait avec deux petits enfants. Ils s'arrêtèrent pour lui indiquer où trouver de l'aide.
+
+Puis ils reprirent la route.
+
+Plus tard, près d'un commerce dévasté où Dante venait de récupérer des provisions, deux hommes s'en prirent à son frère.
+
+Dante entendit Adam crier.
+
+Il vit une lame.
+
+La détonation lui fit mal aux oreilles.
+
+L'homme tomba.
+
+Dante resta immobile. Il regardait Adam tenter de secourir celui qui venait de l'agresser.
+
+L'autre homme avait disparu.
+
+Chez Erik, il vomit dans un seau.
+
+— Tu m'as protégé, lui dit Adam.
+
+Dante hocha la tête.
+
+Il ne trouva pas de réponse.
+
+Cette nuit-là, il ne dormit presque pas.
+
+Le lendemain, Iris apporta des nouvelles d'un dépôt dont l'activité avait cessé. Elle connaissait l'ancien responsable. Plusieurs personnes cherchaient à s'entendre sur le devenir de ses marchandises.
+
+Dante sortit son carnet.
+
+Il y avait inscrit les noms des gens qu'il connaissait, les biens qu'ils pouvaient fournir, ce qu'ils recherchaient et les endroits qu'il n'avait pas pu exploiter.
+
+Il relut deux pages.
+
+— Erik, si je te trouve un véhicule qui fonctionne, tu peux m'aider à obtenir le matériel que tu voulais ?
+
+— Ça dépend. Un vrai véhicule, ou encore ta boîte à sardines ?
+
+— Un vrai.
+
+Adam sourit pour la première fois depuis la veille.
+
+Dante regarda le carnet.
+
+Il n'avait pas besoin de quitter la ville pour trouver de quoi vivre.
+
+Il avait besoin d'arrêter de repartir de chaque endroit avec seulement ce qu'il pouvait porter.
+
+## Tome 1 — Chapitre 2 : Une fortune inaccessible
+
+Le jour où Dante arriva au point d'eau dans un camion, Adam lui demanda s'il comptait redémarrer sa carrière.
+
+— Descends et viens m'aider, plutôt.
+
+— C'est toi qui conduis ce truc ?
+
+— C'est pas mon camion.
+
+— Ah.
+
+— Mais aujourd'hui, il est à nous.
+
+Le propriétaire du véhicule avait renoncé à une partie de son activité. Il avait besoin de faire réparer du matériel et de nourrir les gens qui travaillaient encore avec lui. Dante lui avait présenté Erik et Elias. Il avait obtenu en échange l'usage du véhicule pour deux déplacements, à condition de respecter les limites de carburant disponibles.
+
+Dante avait passé trois semaines à préparer cette journée.
+
+Au premier arrêt, ils chargèrent les équipements qu'Erik avait dû laisser dans le bâtiment de maintenance. Au deuxième, des outils, des pièces et des produits d'entretien cédés par un ancien distributeur.
+
+Lorsqu'ils atteignirent l'atelier, Erik sortit les bras grands ouverts.
+
+— Putain, tu l'as fait !
+
+Dante descendit de la cabine.
+
+Il n'avait pas rapporté quatre cartons.
+
+Il en avait rapporté assez pour que les gens de l'atelier viennent chercher des chariots.
+
+Erik lui montra une machine qu'il allait enfin pouvoir remettre en service. Iris consulta la liste des biens que les différents partenaires s'étaient engagés à lui céder.
+
+Dante avait gagné de quoi manger pendant plusieurs semaines. Mais surtout, il avait obtenu la promesse de pouvoir travailler de nouveau avec ces gens.
+
+— Tu vas nous ouvrir un supermarché ? demanda Adam.
+
+— Mieux. Un endroit où t'es pas obligé d'attendre trois heures pour boire.
+
+Ils rendirent le véhicule le soir même.
+
+Dante regarda le camion repartir.
+
+Il avait accompli en une journée ce qu'il n'aurait jamais pu accomplir en plusieurs semaines avec sa voiture.
+
+Il lui en fallait un à lui.
+
+***
+
+La métropole ne ressemblait plus à celle dans laquelle les deux frères avaient grandi.
+
+Certains quartiers ne s'éclairaient jamais. D'autres s'organisaient autour d'un atelier, d'un commerce ou d'une distribution encore possible. Des gens avaient quitté des appartements spacieux pour dormir à dix dans des endroits où ils trouvaient de l'eau.
+
+Dante et Adam avaient abandonné leur logement et s'étaient rapprochés d'Erik. Dante continuait à protéger ses réserves, mais il n'avait plus l'intention de les cacher toutes au même endroit.
+
+Ses nouveaux échanges lui firent découvrir des marchandises auxquelles il n'avait jamais pensé.
+
+Un ancien fournisseur de restauration ne cherchait plus d'acheteurs pour ses assiettes de luxe. Il voulait de quoi remettre un équipement en service. Un homme qui possédait deux voitures était prêt à céder l'une d'elles pour retrouver un membre de sa famille. Une infirmière connaissait les besoins d'un centre de soins mais ignorait où chercher les fournitures qui lui manquaient.
+
+Dante retrouvait dans son carnet des problèmes que d'autres avaient cessé d'essayer de résoudre.
+
+Il se trompait parfois.
+
+Il traversa un jour la moitié de la ville pour examiner du matériel dont une grande partie avait déjà été détériorée. Il perdit de précieuses heures et revint presque les mains vides.
+
+La fois suivante, il obtint une petite réserve d'articles que Nora pouvait utiliser pour préparer des repas. Elle lui offrit deux portions de pommes de terre avec une sauce.
+
+— C'est tout ce que je peux te donner aujourd'hui.
+
+Dante avala la première bouchée.
+
+— Je te trouve tout ce que tu veux.
+
+Nora éclata de rire.
+
+Adam lui vola une pomme de terre.
+
+Dante avait envie de lui en voler une à son tour. Puis il aperçut, au pied d'une chaise, un sac gris à la bretelle orange.
+
+Il posa sa fourchette.
+
+— Il est à qui ?
+
+Nora lui expliqua qu'elle aidait à trier des affaires récupérées après l'incendie d'un lieu d'accueil.
+
+Dante connaissait ce sac.
+
+Il se rendit auprès des personnes chargées de retrouver les proches des victimes. Une femme lui confirma les décès de Sonia et de Noah.
+
+Il resta assis dans un couloir.
+
+Adam le rejoignit une heure plus tard.
+
+— On savait pas, Dante.
+
+— Je leur ai dit non.
+
+Il revit Noah qui le remerciait pour sa bouteille.
+
+Il ignorait ce qui leur serait arrivé s'il avait accepté de les héberger.
+
+Mais il aurait pu ouvrir sa porte.
+
+***
+
+Quelques jours plus tard, Iris arriva chez Erik sans les provisions qu'elle devait rapporter.
+
+— On a un problème chez Elias.
+
+Des hommes de Victor occupaient désormais le dépôt. Ils avaient d'abord proposé leur protection, puis exigé une part des marchandises. Elias ne disposait pas des moyens de leur imposer ses conditions.
+
+Dante connaissait les gens qui vivaient là.
+
+Il rejoignit Iris avec Adam.
+
+À l'entrée, un homme lui demanda ce qu'il venait chercher.
+
+— Je travaille avec Elias.
+
+— Maintenant, tu travailles avec nous.
+
+L'homme le conduisit devant une table. Derrière elle, Victor examinait des documents de réception. Il portait une chemise propre.
+
+— Iris m'a parlé de toi, dit-il. On aurait besoin de quelqu'un qui connaît ces marchandises.
+
+Dante regarda autour de lui. Les mêmes rayonnages, les mêmes cartons. Les familles avaient été regroupées dans une autre partie du bâtiment.
+
+Elias arriva.
+
+— Vous avez pris ce qu'on avait prévu pour les enfants.
+
+Un homme près de Victor lui demanda de se taire.
+
+— On vous a nourris quand vous êtes arrivés. Vous le savez très bien.
 
 L'homme le repoussa.
 
-Dante eut le temps de penser qu'il fallait intervenir.
+Dante reconnut le geste d'un adulte excédé par un enfant.
 
-Il ne bougea pas.
-
-Une détonation.
+Puis il y eut une détonation.
 
 Elias s'effondra.
 
 Adam se précipita vers lui. Iris cria son prénom.
 
-Le meurtrier resta debout. Victor demanda simplement aux autres de s'écarter.
+Dante regarda le meurtrier.
 
-Dante regarda cet homme. Il avait tué Elias, qui n'avait menacé personne. Il n'avait même pas eu besoin de se justifier.
+Il n'avait pas tiré pour se défendre.
 
-Iris demanda à quitter les lieux avec deux familles. Victor leur accorda une partie de leurs biens.
+Victor lui demanda de libérer le passage. Il ne cria pas. Il ne lui demanda pas pourquoi il avait fait ça.
 
-Pour pouvoir repartir, Dante le remercia.
+Dante comprit que personne n'allait arrêter cet homme.
 
-Il eut honte du son de sa propre voix.
+Il resta debout, incapable de détacher son regard du visage du meurtrier.
 
-Sur la route, Iris lui apprit le nom du meurtrier : Marcus Vale. Il avait travaillé dans la sécurité privée avant la crise.
+— On peut sortir ? demanda Iris.
 
-Dante répéta le nom.
+Elle voulait emmener plusieurs familles. Victor lui permit de repartir avec une partie de leurs affaires.
 
-Il n'oublierait pas son visage.
+— Merci, dit Dante.
 
-Chez Erik, une mère tentait de calmer ses enfants. Dante alla chercher de la nourriture. Il savait exactement à combien de repas correspondait ce qu'il leur donnait.
+Le mot lui échappa avec une facilité abominable.
 
-Il le leur donna quand même.
+Le meurtrier l'observa.
 
-Puis il ouvrit son carnet.
+— Toi, réfléchis à notre proposition.
 
-Iris connaissait des exploitants agricoles hors de la métropole. Erik disposait de quelques contacts. Il n'y avait aucune garantie de les retrouver.
+Dante sortit.
 
-Mais Dante ne voulait plus dépendre d'un homme qui pouvait décider s'il avait le droit de manger.
+Une fois loin du dépôt, Iris lui apprit son nom.
 
-Il voulait partir, apprendre à produire, construire quelque chose.
+Marcus Vale. Un ancien employé de la sécurité privée.
 
-Il voulait pouvoir dire non.
+Il le répéta pour être certain de ne pas l'oublier.
 
-## Tome 1 — Chapitre 2 : Quatre années arrachées au destin
+Chez Erik, il ouvrit son carnet.
 
-Dante avait imaginé qu'il quitterait un jour son appartement pour emménager dans un endroit plus grand.
+Il avait organisé presque la moitié de ses échanges autour du dépôt d'Elias. Il pouvait rayer plusieurs lignes d'un seul trait.
 
-Il partit avec une voiture trop petite.
+Il regarda les familles qu'ils avaient ramenées.
 
-Il avait dû renoncer à des cartons de nourriture, à des outils, à du matériel dont Erik lui avait expliqué l'utilité. Il prit une photographie de leurs parents. Les autres papiers restèrent dans un carton.
+Une petite fille demanda à sa mère quand ils mangeraient.
 
-Alex vint leur dire au revoir. Mme Morgan avait finalement rejoint son fils. Lui-même refusait de quitter le quartier sans sa famille.
+Dante se leva, prit deux cartons dans ses réserves personnelles et les leur apporta.
 
-— Si tu changes d'avis, viens nous retrouver, lui dit Dante.
-
-Il ne savait même pas où ils allaient.
-
-Ils quittèrent la ville avec Iris, Erik et une famille recueillie près de l'atelier. Deux véhicules, peu de carburant, aucune certitude quant à leur destination.
-
-À la sortie de la métropole, un véhicule immobilisé bloquait la circulation. Des gens abandonnaient leurs voitures. Une personne profita de la confusion pour emporter un sac de provisions dans celle d'Erik.
-
-Dante entendit Adam l'appeler.
-
-Il renonça à récupérer le sac et rejoignit les siens.
-
-Lorsqu'ils purent repartir, ils avaient parcouru bien moins de distance qu'il ne l'avait imaginé.
-
-Les villages portaient les mêmes traces de la crise. Des stations fermées, des fenêtres protégées, des habitants méfiants. Dans une exploitation qu'Iris connaissait, des caisses de légumes risquaient de se perdre faute de débouchés et de moyens de conservation.
-
-Le propriétaire ne pouvait pourtant pas les nourrir indéfiniment. Ils obtinrent de quoi manger et remplir une partie de leurs récipients contre une journée de travail.
-
-Dante contempla les champs.
-
-Depuis des semaines, il cherchait des bâtiments remplis de marchandises. Il se trouvait enfin devant un endroit qui pouvait en produire.
-
-Il ignorait presque tout de ce métier.
+Il ne demanda rien en échange.
 
 ***
 
-Dans un village relativement bien organisé, une femme lui demanda quelles compétences il possédait.
+Victor avait gagné un dépôt.
 
-— J'étais acheteur.
+Dante avait perdu un partenaire.
 
-— Vous savez cultiver ?
+Il n'avait pas perdu tous les autres.
 
-— Non.
+Il reprit son carnet et passa plusieurs jours avec Iris à chercher une solution. Les gens qui travaillaient autrefois avec Elias ne voulaient pas tous rejoindre Victor. Certains possédaient encore des biens, des installations, des moyens de transport ou des connaissances.
 
-— Construire ?
+Dante refusa de promettre des provisions qu'il n'avait plus. Il proposa aux partenaires de maintenir leurs échanges à une échelle réduite.
 
-— Pas vraiment.
+Deux refusèrent. Un accepta.
 
-Elle nota quelque chose sur son registre.
+Le premier repas qu'il obtint grâce à cet accord fut presque dérisoire par rapport à ce qu'il avait gagné quelques semaines auparavant.
 
-Elle pouvait accueillir Adam et peut-être Erik, mais pas tous les nouveaux venus. La famille qui voyageait avec eux, dont l'une des adultes connaissait les travaux agricoles, obtint une place.
+Il le mangea avec satisfaction.
 
-Dante regarda les enfants entrer dans leur nouvelle maison.
+Il n'avait pas eu besoin de demander la permission à Victor.
 
-Il aurait tellement voulu rester lui aussi.
+Au cours des mois suivants, il apprit à réparer des choses simples avec Erik, à reconnaître les équipements qui méritaient d'être conservés et à ne plus confondre ce qu'un fournisseur disait posséder avec ce qu'il pouvait réellement livrer. Adam se mit à travailler régulièrement auprès de Maya, une médecin qui circulait entre plusieurs lieux de soins.
 
-— Tu devrais accepter, dit-il à Adam. Je trouverai quelque chose.
+Dante leur procurait certaines fournitures.
 
-— Alors on trouvera quelque chose.
+C'est au cours de ces déplacements qu'il rencontra Leon, un ancien transporteur. Les premières marchandises que Dante lui confia arrivèrent à destination. Il lui trouva même une paire de chaussures pour remplacer celles dont les semelles étaient trouées. Leon lui promit qu'il s'en souviendrait.
 
-Dante ne sut pas quoi répondre.
+Un jour, il rapporta une montre mécanique qu'Erik avait remise en état. Il la tendit à Adam.
 
-Plus loin, un homme leur proposa un logement et de la nourriture en échange de la majeure partie de leurs biens et de leur travail.
+— Bon anniversaire.
 
-— Et si on veut repartir ? demanda Iris.
+— C'était hier.
 
-— Pourquoi vous voudriez repartir ?
-
-Dante pensa à Samuel et à Elias.
-
-Ils refusèrent.
-
-Deux jours plus tard, ils atteignirent les Aulnes, une petite vallée où subsistaient plusieurs exploitations. Iris connaissait Helena, une agricultrice.
-
-— Je peux vous laisser un endroit pour quelques nuits, expliqua-t-elle. Mais je ne nourrirai pas quatre adultes pendant des mois.
-
-Dante proposa de travailler.
-
-— Tu sais faire quoi ?
-
-— Pour l'instant, pas grand-chose. Mais je peux apprendre.
-
-Elle lui montra un bâtiment dont la toiture était endommagée.
-
-— Commence par nous aider à rendre ça habitable.
-
-Les premières semaines, il eut mal partout. Il apprit à écouter les gens qui savaient faire ce que lui ne savait pas faire.
-
-Le soir, Adam et lui dormaient dans une pièce rudimentaire qu'ils avaient contribué à remettre en état. Ils disposaient d'une part des ressources locales.
-
-Ce n'était presque rien.
-
-Mais personne ne leur demandait de renoncer à leur liberté en échange d'un lit.
-
-***
-
-Le premier hiver, Dante se réveillait la nuit parce qu'il avait les pieds glacés.
-
-Les récoltes avaient été insuffisantes. Il se rappelait les palettes de nourriture du dépôt et aurait donné beaucoup pour en retrouver une seule.
-
-Un matin, Adam resta assis au bord du lit, le visage pâle.
-
-Dante lui tendit une partie de sa ration.
-
-— T'en as besoin aussi, protesta son frère.
-
-— Je sais. Prends.
-
-Adam finit par accepter.
-
-Il travaillait désormais avec Maya, une médecin qui circulait entre plusieurs communautés lorsque les conditions le permettaient. Un soir, il rentra sans un mot. Une habitante venait de mourir malgré leurs efforts.
-
-Dante lui réchauffa ce qu'il avait gardé du repas.
-
-Il aurait voulu être capable de lui donner autre chose.
-
-Aux Aulnes, des disputes éclataient au sujet des provisions. Un homme reprochait à une famille de recevoir davantage qu'elle ne produisait. Une femme lui rappela que l'un de ses enfants était malade.
-
-— Et les miens, ils mangent quoi ?
-
-Dante comprenait les deux.
-
-Avec Iris, il reprit le compte des ressources disponibles. Les quantités ne changèrent pas parce qu'il les avait comptées trois fois.
-
-Puis Erik lui présenta Vera, une femme qui connaissait les équipements de transformation agricole. Une installation abandonnée pouvait peut-être fonctionner de nouveau.
-
-Dante se sentit revivre.
-
-Il passa des semaines à rechercher des composants, à solliciter des contacts et à participer aux travaux. Après un déplacement épuisant, il rapporta une pièce inutilisable.
-
-— Tu veux apprendre ou tu veux que je te félicite ? lui demanda Erik.
-
-Dante éclata de rire malgré sa colère.
-
-— Je veux apprendre.
-
-Il revint le lendemain.
-
-Quand une partie de l'installation fonctionna enfin, il courut chercher Adam.
-
-— On l'a fait !
-
-Ce n'était pas assez pour mettre les Aulnes à l'abri des pénuries. Mais ils avaient produit quelque chose.
-
-Au printemps, il rapporta les premiers légumes qu'il avait contribué à cultiver.
-
-Adam regarda le contenu du panier.
-
-— C'est tout ?
-
-— Tu sais combien de temps ça m'a pris ?
-
-Ils rirent.
-
-Dante n'avait jamais trouvé un repas aussi précieux.
-
-Il en aurait voulu beaucoup plus.
-
-***
-
-Les années suivantes ne ressemblèrent pas à une victoire continue.
-
-Sa voiture tomba en panne. Il ne trouva pas les pièces nécessaires pour la réparer. Les récoltes variaient, les installations s'arrêtaient et les soins demeuraient limités.
-
-Mais Dante apprit à entretenir certains outils, à organiser des travaux, à participer aux cultures et à utiliser ses anciennes compétences pour aider Iris à coordonner les échanges entre producteurs.
-
-Il rencontra Leon, un ancien transporteur qui accomplit correctement les missions qu'ils lui confièrent. Ses chaussures étaient trouées. Dante lui en procura une paire.
-
-— Je te les rendrai.
-
-— Garde-les. J'ai pas envie que tu me rapportes des chaussures trouées dans trois mois.
-
-Ils rirent.
-
-À la fin d'une période de travail particulièrement difficile, les habitants dressèrent une table dehors. Helena avait apporté des légumes. Un habitant avait gardé du vin pour l'occasion et quelqu'un avait réussi à préparer un vrai repas.
-
-Dante sortit un paquet de sa poche.
-
-— Tiens.
-
-Adam le regarda.
-
-— C'était avant-hier, mon anniversaire.
-
-À l'intérieur se trouvait une montre mécanique qu'Erik avait aidé Dante à remettre en état.
+— J'allais pas t'offrir une montre qui marchait pas.
 
 Adam l'attacha à son poignet.
 
-— Merci.
+Ils mangèrent chez Nora, à une table qu'elle avait installée dans une cour. Il n'y avait pas beaucoup de lumière, mais Dante avait trouvé des fruits en conserve.
 
-Ils restèrent dehors jusqu'à la nuit.
-
-Plus tard, les frères obtinrent deux pièces un peu plus confortables. Rien ne leur appartenait vraiment, mais ils avaient participé aux travaux. L'eau y coulait parfois.
-
-Dante appela Adam devant le lavabo.
+Il sortit un cahier de sa poche.
 
 — Regarde.
 
-— Encore ?
+Il avait dessiné un atelier, deux chambres, un espace de stockage et une pièce où Adam pourrait travailler.
 
-Ils se rappelèrent la nuit où ils avaient ri devant le robinet de leur ancien appartement.
+— C'est quoi, ça ? Une prison ?
 
-— Un jour, je vais avoir une douche qui marche quand je veux.
+— Un immeuble.
 
-— Avec une grande terrasse ?
+— T'as oublié les portes.
 
-— Exactement.
+— Occupe-toi de tes malades.
 
-Pendant la troisième année, Iris l'emmena voir les Granges, un ancien domaine dont une partie des installations demeurait inutilisée. Le responsable lui montra des documents concernant un lot de matériel proposé à la vente avant la catastrophe.
+Adam prit le crayon et inscrivit son prénom dans la plus grande chambre.
 
-Environ douze mille euros.
+Dante le laissa faire.
 
-Dante avait possédé plus de deux fois cette somme.
-
-Il imagina tout ce que ces équipements auraient pu leur apporter s'ils avaient eu le temps de préparer leur utilisation avant l'effondrement.
-
-À présent, il ne pouvait pas se les procurer.
-
-Il retint le nom du domaine.
-
-Ils retrouvèrent aussi Alex, qui avait perdu la trace de deux membres de sa famille, et Nora, qui avait vécu dans des conditions difficiles après la fermeture de son restaurant.
-
-Dante proposa à Alex de partager leur logement. Sans demander à Adam.
-
-Nora avait conservé la photographie de son premier service complet. Elle trouva une place parmi ceux qui préparaient les repas aux Aulnes.
-
-Dante alla la voir.
-
-— C'est pas mon ancien restaurant, dit-elle.
-
-Il goûta ce qu'elle lui servait.
-
-— C'est meilleur que ce que je mangeais l'hiver dernier.
-
-Elle rit.
-
-Il se promit de revenir.
-
-Le soir, Dante dessinait dans un carnet les plans d'un endroit qu'il aimerait construire. Un logement, un atelier, de véritables réserves, des installations qui ne dépendraient pas d'une seule personne.
-
-Adam examina le dessin.
-
-— Tu sais même pas dessiner une porte.
-
-— C'est un projet, pas une œuvre d'art.
-
-— Alors écris mon nom sur une chambre.
-
-Dante le fit.
-
-Il écrivit également le sien.
+Il n'avait pas acheté son appartement. Il en voulait maintenant davantage.
 
 ***
 
-Au début de la quatrième année, Victor se présenta aux Aulnes.
+Neuf mois après les premières coupures, Iris lui parla d'un ancien centre de distribution d'équipements professionnels.
 
-Marcus Vale se tenait près de lui.
+Le responsable, qu'elle connaissait, avait tenté avant la crise de céder plusieurs lots de matériel. Il lui restait des installations inutilisées et des stocks dont il ne pouvait plus assurer la distribution normale.
 
-— Tiens, dit-il en reconnaissant Dante.
+Dante demanda à le rencontrer.
 
-Dante sentit ses mains se crisper.
+Lorsqu'ils arrivèrent sur place, l'homme leur montra des fiches commerciales qu'il avait conservées.
 
-Il se rappela Elias, la détonation, le corps au sol et l'indifférence de Victor. Il avait imaginé cent fois ce qu'il ferait s'il revoyait Marcus.
+— Ça, c'était douze mille euros. Personne n'en voulait à ce prix-là.
 
-Mais autour de lui se trouvaient les habitants des Aulnes. Des enfants. Son frère. Des gens qui avaient mis des années à reconstruire cet endroit.
+Dante examina la photographie d'un lot comprenant des appareils et des équipements de stockage, d'entretien et de travail.
 
-Victor leur proposa sa protection en échange de contributions régulières. La communauté débattit plusieurs jours et accepta un accord temporaire, faute de pouvoir garantir ses approvisionnements autrement.
+Douze mille euros.
 
-Dante participa à la remise des ressources.
+Il avait possédé plus de deux fois cette somme.
 
-Marcus lui tendit la main.
+Il leva les yeux vers les marchandises.
 
-— Toujours dans les affaires ?
+Erik avait arrêté de marcher. Il examinait les équipements les uns après les autres.
 
-Dante serra la main de l'homme qui avait tué Elias.
+— Dante, viens voir.
 
-Sur le chemin du retour, il dut s'arrêter pour ne pas pleurer devant les autres.
+Derrière les premiers appareils, il y en avait d'autres. Certains étaient inutilisables, d'autres encore emballés.
 
-Il aurait voulu être suffisamment puissant pour ne jamais avoir à faire ce geste.
+Le responsable leur expliqua qu'il ne pouvait ni protéger ni exploiter l'ensemble. Il souhaitait trouver des partenaires capables de remettre une partie de l'activité en fonctionnement et de récupérer le matériel médical destiné à un établissement voisin qui avait cessé de recevoir ses commandes.
 
-Il travailla pourtant avec Iris pour maintenir les échanges encore possibles. Plusieurs partenaires respectèrent leurs engagements malgré les pressions.
+Dante ne pouvait pas acheter le bâtiment. Il n'en avait pas besoin.
 
-Puis Leon disparut avec des biens qui lui avaient été confiés.
+Il pouvait réunir les personnes qui avaient les moyens de rendre ce matériel utile.
 
-Il avait rejoint Victor.
+Iris connaissait les fournisseurs. Erik savait évaluer les machines. Adam et Maya connaissaient les besoins médicaux. Les partenaires qui avaient continué à travailler avec eux disposaient de quelques véhicules et d'un espace de stockage.
 
-Dante sacrifia une partie de ses réserves pour dédommager les personnes lésées. Cela ne suffit pas.
+Pour la première fois, Dante voyait la possibilité de les réunir autour d'un même projet.
 
-— Tu aurais pu nous dire que tu voulais partir, dit-il à Leon lorsqu'il le revit.
+Pas un repas pour demain.
 
-— Je voulais assurer mon avenir.
-
-— Et les autres ?
-
-— Vous vous débrouillerez. Vous êtes bons pour ça.
-
-Victor lui proposa de régler les difficultés des Aulnes en intégrant leurs activités à son organisation. Il pourrait même conserver certaines responsabilités.
-
-— Il faut bien que quelqu'un décide, lui expliqua-t-il.
-
-Dante refusa intérieurement cette perspective, mais ne pouvait promettre à personne de quoi tenir.
-
-Quelques semaines plus tard, il accepta de travailler temporairement dans un bâtiment contrôlé par Victor pour obtenir des fournitures médicales.
-
-Marcus le croisa.
-
-— Alors, tu t'en sors ?
-
-Dante poursuivit son travail.
-
-Le soir, Adam le remercia pour les fournitures. Dante ne lui dit pas d'où elles venaient.
-
-Il rouvrit son carnet. Il agrandit l'espace réservé aux soins.
-
-— On va sortir de ça.
-
-Adam s'assit près de lui.
-
-— Tu m'as laissé ma chambre ?
-
-— Évidemment.
+Un avenir.
 
 ***
 
-Lorsque les violences atteignirent les Aulnes, une partie de l'atelier fut détruite. Erik fut blessé et transporté au centre de soins.
+Ils travaillèrent pendant des semaines.
 
-Dante retrouva un jeune apprenti devant l'établi.
+Une première tentative échoua lorsque l'un des partenaires ne put tenir son engagement. Dante fut contraint de réduire ses ambitions.
 
-— Qu'est-ce qu'on va faire ?
+Il revint avec une proposition moins coûteuse et des engagements limités que chacun pouvait vérifier.
 
-Il lui tendit la boîte d'outils qu'Erik utilisait pour lui apprendre son métier.
+Puis Erik fit fonctionner un appareil qui n'avait pas tourné depuis la catastrophe.
 
-— Tu vas continuer.
+Dante l'entendit depuis la cour.
 
-— Mais où ?
+Il courut le rejoindre.
 
-— Là où tu pourras.
+Erik riait.
 
-— Et toi ?
+— Arrête de sourire comme un con. On n'a pas fini.
 
-— Pareil.
+Dante posa une main sur la machine.
 
-Dante n'avait pas l'intention d'abandonner. Un atelier pouvait être détruit. Il savait désormais participer à la construction du suivant.
+Il avait vu tellement d'équipements inutilisés.
 
-Il demanda à Adam de quitter les lieux avec lui.
+Celui-ci allait servir.
 
-Son frère refusa de partir tant qu'il restait des patients incapables de se déplacer.
+Ils purent également acheminer une première livraison vers le centre de soins d'Adam. Dante aida à décharger des cartons, des consommables et des appareils que Maya examina aussitôt.
 
-— Alors on partira ensemble, dit Dante.
+Adam ouvrit l'un des cartons.
 
-— Promis ?
+— Tu te rends compte de ce que ça représente ?
 
-— Promis.
+— C'est que le début.
 
-Il avait réservé deux places dans un véhicule. Il les céda à une femme qui cherchait désespérément à faire partir ses enfants.
+— Non, je te demande si tu t'en rends compte.
 
-Il pensa à Sonia et à Noah.
+Dante sourit.
 
-Il avait peur de ce qui pouvait arriver s'il ne trouvait pas d'autres places.
+Il avait enfin fait quelque chose que son frère n'aurait pas pu accomplir seul.
 
-Il les lui donna quand même.
+Le soir, un partenaire lui annonça qu'il disposait d'un autre véhicule susceptible d'être remis en service. Il accepterait de le lui céder contre une contribution aux travaux de l'atelier.
 
-Puis il retourna auprès d'Adam.
+Dante se coucha avec le carnet ouvert.
 
-Marcus et ses hommes arrivèrent au centre de soins. Ils exigeaient que les fournitures soient placées sous le contrôle de leur organisation.
+Il calcula ce qu'il pourrait rapporter lorsqu'il posséderait son propre véhicule. Il consulta les références qu'il avait accumulées au fil des mois.
 
-Maya protesta.
+Il n'aurait pas assez de place.
 
-Adam s'approcha.
+Il lui faudrait des bâtiments. Du matériel. Des gens avec qui travailler. Du temps.
 
-— Ces personnes ne peuvent pas attendre vos décisions.
+Il se surprit à sourire dans le noir.
 
-Dante sentit revenir la même peur qu'au dépôt.
+***
 
-— Adam.
+Leon ne revint pas avec les marchandises promises. Il avait reçu des biens destinés à plusieurs partenaires. Iris attendit son retour jusqu'à la nuit.
 
-Des cris. Une détonation.
+Le lendemain, Marcus Vale se présenta au centre de distribution.
 
-Il vit son frère perdre l'équilibre et se précipita vers lui.
+Leon se tenait derrière lui.
+
+Dante regarda son ancien partenaire.
+
+— T'aurais pu me dire que tu voulais partir.
+
+— J'ai trouvé mieux, répondit Leon.
+
+Marcus examina les installations.
+
+— Victor aimerait te parler.
+
+L'ancien patron de gardiennage arriva plus tard. Il félicita Dante pour le travail accompli et lui proposa d'en conserver la direction, sous son autorité.
+
+Dante lui demanda ce que deviendraient les accords conclus avec les autres.
+
+— On verra ce qu'on peut maintenir.
+
+— Et les fournitures médicales ?
+
+— Elles seront réparties en fonction des besoins.
+
+Dante savait ce que cette phrase signifiait dans la bouche de Victor.
+
+— C'est pas ce qu'on a convenu avec le propriétaire.
+
+Victor haussa les épaules.
+
+— Tu crois vraiment qu'un propriétaire peut décider de tout ça aujourd'hui ?
+
+Dante regarda les personnes qui avaient travaillé avec lui. Aucune ne pouvait garantir la sécurité des autres face aux hommes de Victor.
+
+Il ressentit la même impuissance qu'au dépôt d'Elias.
+
+Mais cette fois, il ne se contenta pas de remercier Victor pour le laisser repartir.
+
+— Je ne dirigerai pas ça pour toi.
+
+Victor le regarda un moment, puis lui demanda de réfléchir aux conséquences de sa décision.
+
+Il n'avait pas les moyens de conserver le centre contre la volonté de Victor. Il pouvait encore préserver une partie de ce qu'ils avaient obtenu, maintenir certains engagements et refuser de lui livrer le travail de tous les autres comme s'il lui appartenait.
+
+Il retourna voir Iris et Erik.
+
+Ils passèrent la soirée à trouver ce qu'ils pouvaient encore faire.
+
+***
+
+Le lendemain, au centre de soins, Adam lui montra un garçon qu'il avait pu traiter grâce aux fournitures récemment arrivées.
+
+— Tu vois ?
+
+Dante le vit sourire.
+
+Une femme attendait à proximité avec ses deux enfants. Elle cherchait des places pour rejoindre des proches dans un autre quartier.
+
+Dante avait prévu un départ avec Adam au cas où la situation se dégraderait.
+
+Il lui céda les places. Il n'avait pas oublié le sac de Noah.
+
+— Et nous ? demanda Adam.
+
+— On trouvera autre chose.
+
+Il avait encore plusieurs partenaires à contacter.
+
+Marcus arriva avant qu'il ait pu repartir.
+
+Il exigea que Maya remette les fournitures du centre à l'organisation de Victor.
+
+Maya refusa.
+
+— Vous pouvez regarder les patients. Il y a des choses dont ils ont besoin maintenant.
+
+Marcus fit signe à ses hommes.
+
+Adam se plaça près de Maya.
+
+Dante sentit son cœur accélérer.
+
+Il reconnut la voix de Marcus. La même qu'au dépôt.
+
+— Adam, viens.
+
+Son frère ne bougea pas.
+
+Dante vit un patient tenter de se redresser. Il entendit quelqu'un protester.
+
+Une détonation.
+
+Adam chancela.
+
+Dante se précipita vers lui.
 
 Il y eut un autre bruit.
 
-Une douleur brutale le traversa.
+Une douleur lui traversa le ventre.
 
 Il tomba.
 
 ***
 
-Lorsqu'il ouvrit les yeux, Adam était penché sur lui.
+— Dante ! Dante !
 
-— Dante. Tu m'entends ?
-
-Il essaya de se redresser.
-
-Son corps ne lui répondit pas correctement.
+Adam lui tenait la main.
 
 — Toi ?
 
-— Je vais bien. Ne bouge pas.
+— Ça va. Reste avec moi.
 
-Dante chercha le regard de son frère. Il avait besoin de savoir qu'il disait vrai.
+Dante vit Maya près de son frère. Elle demandait du matériel dont ils ne disposaient pas. Adam évoqua les moyens nécessaires à une transfusion.
 
-Maya demanda du matériel. Une personne lui répondit qu'ils n'en disposaient plus.
+Dante avait passé des semaines à chercher de quoi permettre des soins plus complexes. Il savait qu'il n'avait pas réussi à réunir tout ce qui manquait.
 
-Adam évoqua les moyens nécessaires à une transfusion.
+Il avait trouvé des outils, des appareils, des marchandises, un camion. Il avait mis des gens en relation, rapporté des cartons et remis des machines en fonctionnement.
 
-Dante reconnut le besoin. Il avait cherché ces fournitures pendant des semaines. Il n'avait jamais réussi à les réunir.
+Il n'avait pas trouvé ce qu'il lui fallait à cet instant.
 
-— Trouve...
+— Attends...
 
-Il dut reprendre son souffle.
+Il essaya de se lever.
 
-— On s'occupe de toi.
+Il voulait leur indiquer les derniers endroits qu'il avait notés. Peut-être restait-il quelque chose qu'il n'avait pas encore cherché.
 
-Dante voulait lui dire de chercher ailleurs. Il y avait peut-être encore une personne, un bâtiment, un ancien contact dont ils n'avaient pas pensé à demander l'aide.
-
-Il voulait se lever et aller chercher ce qu'il leur fallait lui-même.
-
-Il avait toujours cherché quelque chose.
-
-Même quand il était revenu les mains vides, il était reparti le lendemain.
-
-Adam lui prit la main.
+Adam le maintint immobile.
 
 La montre dépassait de sa manche.
 
-Dante revit la table dehors. Erik qui riait. Helena qui servait les assiettes. Iris et Vera.
+Dante pensa au cahier qu'il avait laissé ouvert la veille. À la chambre qu'Adam s'était attribuée. Au véhicule dont ils avaient parlé. Aux machines qu'Erik pourrait remettre en service.
 
-Il revit Adam devant son dessin.
+À la première fois qu'il avait déchargé un camion rempli de marchandises.
 
-Sa chambre était toujours là.
+Il voulait recommencer.
 
-Il ne l'avait pas construite.
+Pas recommencer sa vie. Continuer celle-ci.
 
-Il avait encore tellement de choses à faire.
+Il voulait voir ce qu'il pourrait faire demain, avec ce qu'il avait appris aujourd'hui.
 
-Il voulait retrouver Nora. Il voulait savoir si Alex retrouverait sa famille. Il voulait apprendre ce qu'Erik n'avait pas eu le temps de lui montrer.
-
-Il voulait manger des fruits frais sans se demander combien de temps il pourrait les conserver. Se lever un matin, ouvrir un robinet, prendre une douche et retrouver son frère dans une cuisine éclairée.
-
-Il voulait voir ce qu'ils pourraient accomplir s'ils disposaient d'une année de plus.
-
-Puis d'une autre.
-
-Il n'avait pas accepté de vivre quatre ans dans ce monde pour mourir le jour où il commençait enfin à savoir comment y vivre.
-
-— Adam.
+— Adam...
 
 — Je suis là.
 
-Dante serra les doigts de son frère.
+Dante s'accrocha à ses doigts.
 
-Il pensa à Sonia et à Noah, à Elias, à Marcus.
+Il ne voulait pas mourir. Pas maintenant qu'il avait enfin découvert ce dont il était capable.
 
-À toutes les choses qu'il aurait faites autrement s'il avait su.
+— J'ai pas fini.
 
-Mais il ne voulait pas seulement revenir en arrière.
+Il essaya de serrer la main de son frère.
 
-Il voulait continuer.
-
-Il essaya encore de se redresser.
-
-Adam lui demanda de rester immobile.
-
-Dante eut peur. Une peur immense.
-
-Il ne voulait pas perdre le prochain matin.
-
-— J'ai pas fini, murmura-t-il.
-
-Adam rapprocha son visage.
-
-— Dante...
-
-Il voulut lui répondre.
-
-Il ne parvint plus à prononcer les mots.
-
-Il essaya de serrer la main de son frère une dernière fois.
-
-Le dernier visage qu'il vit fut celui d'Adam.
-
-Puis il n'y eut plus rien.
+Puis il ne sentit plus rien.
