@@ -1821,3 +1821,389 @@ Dans quelques semaines, cet homme aurait peut-être besoin de lui.
 Dante se leva, éteignit la lumière et ferma la porte du local vide.
 
 Pour la première fois depuis son retour, il avait le sentiment d'avoir véritablement changé quelque chose.
+
+## Tome 1 — Chapitre 5 : Ne plus jamais manquer
+
+La quatrième maison que visita Dante se trouvait à près d'une heure de la ville.
+
+Il avait écarté les précédentes pour des raisons qu'il n'aurait probablement pas envisagées quelques mois plus tôt. L'une était magnifique, mais ne disposait d'aucune autre source d'eau que le réseau public. Une autre se trouvait au milieu d'un lotissement. La troisième nécessitait des travaux trop importants.
+
+Celle-ci appartenait à un couple qui avait quitté la région. La maison était vide depuis le début de l'année.
+
+Dante descendit de voiture.
+
+Il y avait du terrain de chaque côté de la bâtisse, quelques arbres fruitiers et une ancienne grange dont une partie avait été transformée en atelier. Au-delà des clôtures, il ne voyait que des prés et des bois. Les habitations les plus proches étaient suffisamment éloignées pour qu'il ne distingue pas leurs fenêtres.
+
+L'agent lui fit visiter les pièces.
+
+La cuisine était grande. Un poêle se trouvait dans le séjour, face à une baie vitrée qui donnait sur le jardin. La maison disposait de deux salles de bains et de cinq chambres.
+
+— Vous avez une grande famille ?
+
+— Pas vraiment.
+
+Il entra dans la chambre du rez-de-chaussée. Elle avait sa propre salle d'eau.
+
+Il pensa qu'Adam pourrait y examiner des gens sans avoir à les recevoir dans le salon. À l'étage, il y avait de la place pour les enfants d'Elias. Il ne savait pas encore comment il les convaincrait de venir, ni même s'ils accepteraient un jour.
+
+Il ne voulait plus être obligé de leur dire qu'il n'avait pas de place.
+
+Dehors, l'agent lui montra le puits, dont il précisa qu'il faudrait faire contrôler l'état et la qualité de l'eau. Dante s'intéressa également à l'atelier. Des établis et quelques outils y avaient été laissés.
+
+— Il y a autre chose qui n'apparaît pas sur les photos de l'annonce, ajouta l'agent.
+
+Il lui montra un ancien abri enterré sur la propriété. Son existence n'était pas visible depuis les pièces de vie.
+
+Les propriétaires précédents s'en étaient servis comme réserve. Il y avait une pièce principale, quelques étagères et un petit espace séparé. L'électricité n'y fonctionnait plus, et l'air sentait l'humidité.
+
+Dante demanda si quelqu'un avait récemment vérifié que l'endroit était sain.
+
+— Non, je ne crois pas.
+
+Il resta un moment dans l'abri.
+
+Il ne se voyait pas vivre là-dedans. Il voulait une maison, de la lumière, un jardin. Il voulait pouvoir ouvrir une fenêtre sans se demander qui allait passer devant.
+
+Mais il imaginait aussi ce qui arriverait si des gens trouvaient la maison en son absence.
+
+Il pourrait perdre le terrain, les bâtiments et les installations qu'il y ferait aménager. L'inventaire lui permettrait de conserver ses biens les plus précieux, pas de rester propriétaire d'un endroit que d'autres auraient décidé d'occuper.
+
+L'abri ne réglerait pas ce problème. Il lui offrirait cependant une possibilité supplémentaire, à condition de pouvoir encore y accéder.
+
+En remontant, il regarda le jardin.
+
+— Ça fait longtemps qu'elle est en vente ?
+
+— Plusieurs mois. Les propriétaires voudraient tourner la page.
+
+Dante demanda les documents concernant la maison. Il ne voulait pas acheter un bâtiment présentant des défauts qu'il n'aurait plus les moyens de réparer après l'effondrement.
+
+Il reprit le chemin de la ville avec l'impression d'avoir enfin trouvé ce qu'il cherchait.
+
+***
+
+Au même moment, les choses avançaient pour son appartement.
+
+Un acquéreur avait fait une offre après la deuxième série de visites. Il disposait déjà des fonds nécessaires et souhaitait lui aussi conclure rapidement.
+
+Dante accepta.
+
+Il ne lui restait plus qu'à attendre que les formalités aboutissent. Il prit des congés qu'il avait accumulés au travail et commença à consacrer ses journées aux préparatifs.
+
+Un soir, Adam le trouva en train de déplacer ses affaires.
+
+— Tu veux que je t'aide ?
+
+Dante lui montra deux valises.
+
+— C'est tout ce que je vais apporter chez toi.
+
+— Et tes meubles ?
+
+Le canapé disparut devant eux.
+
+Adam contempla le salon.
+
+— Ça, quand même, c'est pratique.
+
+Dante lui proposa de récupérer ce dont il aurait besoin. Adam demanda seulement une petite lampe qu'il trouvait jolie et une cafetière en meilleur état que la sienne.
+
+— Tu pourrais au moins venir voir la maison que j'ai trouvée, reprit Dante.
+
+— Où ça ?
+
+Il lui expliqua.
+
+— Une heure de route ? Je vais faire comment pour aller travailler ?
+
+— Je voudrais que tu aies un endroit où aller si les choses tournent mal.
+
+Adam prit la lampe.
+
+— Je veux bien venir la voir. Mais je te préviens, c'est pas parce qu'on a une maison à la campagne que je vais arrêter d'aller à l'hôpital.
+
+— Je sais.
+
+Dante avait espéré que l'argent gagné au pari suffirait à changer les projets de son frère. Il comprenait maintenant qu'Adam avait besoin de bien plus qu'une prédiction réussie pour abandonner sa vie.
+
+Lui non plus, autrefois, n'aurait pas accepté de tout quitter sur la foi d'un match de football.
+
+***
+
+Dante passa devant un restaurant où les deux frères avaient l'habitude de manger le dimanche.
+
+Il entra.
+
+Le patron le reconnut et lui demanda si Adam viendrait le rejoindre.
+
+— Pas aujourd'hui. Vous faites toujours le poulet avec les pommes de terre ?
+
+— Bien sûr.
+
+— J'aimerais vous en commander plusieurs portions.
+
+— Combien ?
+
+Dante réfléchit.
+
+— Une cinquantaine.
+
+Le patron leva les sourcils.
+
+— Vous organisez une fête ?
+
+— Quelque chose comme ça.
+
+Il arrangea la commande pour ne pas perturber le service et revint chercher les repas le jour convenu.
+
+Chez lui, il ouvrit l'un des emballages. Une odeur familière se répandit dans la pièce. Il mangea avec plaisir, avant de ranger le reste dans l'inventaire.
+
+Quelques jours plus tard, il ressortit une portion. Elle avait conservé l'aspect et l'odeur du plat qu'il avait rangé.
+
+Il goûta une pomme de terre.
+
+Il n'avait plus besoin de faire cuire ses aliments au moment où il souhaiterait les manger. Il pourrait même, un jour où il n'aurait ni électricité ni envie de chercher du combustible, sortir un repas déjà cuisiné, quitte à le manger froid.
+
+Ce fut le début d'une série de commandes.
+
+Il fit travailler des traiteurs, des boulangers et des restaurateurs du quartier. Il acheta des fruits, des légumes, de la viande, des fromages et des produits qu'il avait presque oubliés pendant les derniers mois de sa première vie.
+
+Il acheta notamment bien plus de chocolat qu'il n'en aurait consommé en plusieurs années.
+
+Adam le regarda un soir sortir un dessert du restaurant.
+
+— Tu as encore commandé chez eux ?
+
+— Non, ça date de la semaine dernière.
+
+— C'est vraiment de la triche, ton truc.
+
+Dante lui tendit une cuillère.
+
+— Tu t'en plains ?
+
+Adam goûta.
+
+— Pas du tout.
+
+Ils terminèrent le dessert ensemble.
+
+***
+
+L'eau fut l'achat sur lequel Dante eut le plus de mal à se fixer une limite.
+
+Il commença par calculer ce dont deux personnes auraient besoin pour boire pendant plusieurs mois. Puis il ajouta de quoi cuisiner et se laver. Il recommença avec le nombre de personnes qu'il espérait accueillir.
+
+Au bout d'un moment, il cessa de faire le calcul.
+
+Il commanda plusieurs milliers de litres d'eau potable, puis augmenta encore ses réserves au fil des livraisons.
+
+Une partie de lui savait qu'il disposait déjà de bien davantage que nécessaire pour affronter les premières semaines. Mais il revoyait les files devant les camions-citernes et les gens qui repartaient avec leurs récipients vides.
+
+Un jour, il s'aperçut qu'il avait acheté une nouvelle quantité d'eau sans même avoir vérifié ce qu'il possédait déjà.
+
+Il ouvrit l'inventaire.
+
+Il resta longtemps devant la liste.
+
+Il n'avait jamais vu autant d'eau lui appartenir. Rien ne l'obligeait désormais à choisir entre une douche et un repas chaud.
+
+Il se rendit pourtant compte qu'il ne pourrait pas résoudre tous ses problèmes en achetant des bouteilles.
+
+Il fit examiner le puits de la future propriété, avec l'accord des vendeurs, et demanda des devis pour les équipements qui lui permettraient de disposer d'eau sur place. Certaines interventions devraient attendre qu'il soit propriétaire. Il réserva les rendez-vous à l'avance.
+
+Il fit de même pour l'électricité et le chauffage.
+
+Les gens qu'il appelait lui proposaient parfois des délais de plusieurs mois. Il chercha des équipements disponibles et accepta de renoncer, pour l'instant, à certaines installations plus ambitieuses.
+
+Il avait déjà de quoi tenir.
+
+Il voulait maintenant de quoi durer.
+
+***
+
+Avant l'effondrement, dans sa première vie, Dante n'avait jamais mis les pieds dans une armurerie.
+
+Il se souvenait pourtant très bien du prix qu'il avait dû payer pour obtenir une arme lorsque les magasins avaient cessé de fonctionner. Il se souvenait aussi de la peur de voir quelqu'un en pointer une sur Adam.
+
+Dans cette seconde vie, il entra dans un commerce où ces objets étaient vendus légalement.
+
+Il découvrit les vitrines, les équipements de protection et les différents matériels destinés aux personnes qui pratiquaient le tir.
+
+Un vendeur s'approcha et lui demanda ce qu'il recherchait.
+
+Dante avait préparé plusieurs réponses. Aucune ne lui parut satisfaisante lorsqu'il se retrouva devant cet homme.
+
+— Je voudrais apprendre, dit-il finalement.
+
+Il se renseigna sur les possibilités qui s'offraient à lui. Il entreprit les démarches nécessaires pour les acquisitions autorisées et suivit des séances d'initiation encadrées.
+
+Au fil des jours, il constitua une réserve de matériel de défense qu'il n'aurait jamais pu obtenir dans sa première vie. Il acheta aussi des protections individuelles et du matériel de secours.
+
+L'idée de posséder tout cela le rassurait.
+
+La première fois qu'il se retrouva chez lui avec une partie de ses achats, il ouvrit les emballages et les contempla.
+
+Il aurait aimé pouvoir revenir à l'instant où Marcus s'était tenu devant Elias.
+
+Il imagina l'homme qui lui avait adressé quelques mots sans même se souvenir de lui, dans cet endroit où des gens attendaient de quoi nourrir leurs enfants.
+
+Puis il pensa à l'agresseur qu'il avait tué.
+
+Il n'avait pas oublié son visage non plus.
+
+Dante referma les emballages.
+
+Cette fois, il ne voulait pas être incapable de protéger les siens. Il ne pouvait cependant pas se persuader que l'argent et le matériel suffiraient à faire de lui un homme invincible.
+
+Il retourna s'entraîner.
+
+***
+
+Les semaines suivantes furent les plus chargées de sa vie.
+
+La vente de son appartement aboutit. Dante remit les clés à l'acquéreur et s'installa chez Adam. Il conserva près de cent quatre-vingt-dix mille euros du prix de vente, après les sommes restant à régler.
+
+Il conclut ensuite l'achat de la maison, pour une somme légèrement inférieure à celle-ci.
+
+Lorsqu'il reçut les clés, il resta seul dans le séjour pendant un long moment.
+
+Il possédait enfin un endroit où il pourrait emmener son frère.
+
+Des professionnels intervinrent durant les jours suivants. Ils vérifièrent les installations existantes, remirent le chauffage en état et commencèrent les travaux concernant l'eau et l'énergie. L'abri souterrain fit lui aussi l'objet d'une inspection et des réparations indispensables.
+
+Dante ne pouvait pas tout faire terminer à temps.
+
+Il s'assura au moins que la maison était habitable. Il acquit le matériel nécessaire aux projets qui resteraient à achever et le conserva dans l'inventaire. Il fit de même avec une grande partie de ses outils, de ses vêtements de travail, de ses semences et des équipements de remplacement. Il compléta ses réserves de produits d'hygiène et de fournitures de premiers secours, en laissant à Adam le choix du matériel médical spécialisé.
+
+Il installa les meubles qu'il avait emportés de son appartement. Il ajouta des lits et de quoi aménager les chambres lorsque des gens viendraient effectivement y vivre.
+
+Adam découvrit les lieux un dimanche.
+
+Il fit le tour du jardin et s'arrêta devant la baie vitrée.
+
+— Elle est vraiment bien, ta maison.
+
+— Notre maison.
+
+— Tu m'as déjà attribué une chambre ?
+
+Dante lui montra celle du rez-de-chaussée.
+
+— Je pensais plutôt à un endroit où tu pourrais travailler.
+
+Adam passa la tête dans la salle d'eau.
+
+— Tu veux que je monte un cabinet clandestin ?
+
+— Je veux que tu puisses continuer à soigner les gens.
+
+Son frère ne trouva rien à répondre.
+
+Ils prirent leur repas dehors. Dante fit apparaître deux assiettes de nourriture préparée. Il y avait du soleil. Adam lui parla de la possibilité de planter quelques arbres supplémentaires et de passer des week-ends à la maison.
+
+Dante ne chercha pas à le convaincre de nouveau.
+
+Il aurait aimé que ce dimanche puisse devenir une habitude.
+
+Avant de repartir, il fit une dernière vérification des pièces. Il savait qu'il ne pourrait pas rester sur place tant qu'Adam continuerait de travailler en ville. Il savait aussi qu'une maison vide ne pourrait pas se défendre toute seule.
+
+Il emporta les biens dont la perte lui serait insupportable.
+
+Il aurait préféré pouvoir rester ici.
+
+***
+
+Le soir, Dante retourna dans son ancien immeuble.
+
+Il avait prévenu quelques voisins des perturbations qu'il attendait. Martin lui avait promis de prendre un peu plus de provisions, surtout parce qu'il le savait bien renseigné sur les difficultés de la distribution. D'autres avaient souri ou lui avaient conseillé de moins regarder les informations.
+
+Dante avait renoncé à leur parler de son retour.
+
+Il attendit un moment sur le palier d'Elias, puis frappa.
+
+— Dante ? Salut !
+
+Elias lui ouvrit en tenant une casserole. Une odeur de sauce tomate venait de la cuisine.
+
+Dante regarda le récipient.
+
+— Je te dérange ?
+
+— Pas du tout. On va manger. Entre, si tu veux.
+
+Vera passa la tête dans le couloir et le salua. Derrière elle, Milo essayait de convaincre sa sœur de lui rendre un jouet.
+
+Lina courut vers son père.
+
+— Papa, dis-lui que c'est à moi !
+
+Elias posa la casserole sur la table et tenta de régler leur dispute.
+
+Dante ne les avait jamais vus ainsi tous les quatre.
+
+Il avait connu leur famille, mais surtout lorsqu'ils avaient commencé à manquer de tout. Il avait vu Vera s'inquiéter de ce que mangeraient ses enfants. Il avait entendu Milo parler de son père après sa mort.
+
+Il regarda Elias se baisser pour écouter les explications de sa fille.
+
+Il lui avait refusé de quoi remplir cette casserole.
+
+— Ça va ? demanda Vera.
+
+— Oui. Excuse-moi.
+
+Il posa sur la table les pâtisseries qu'il avait achetées avant de venir.
+
+— J'ai pris un peu trop de choses.
+
+Les enfants s'approchèrent immédiatement.
+
+— On peut en prendre ?
+
+— Après avoir mangé, dit Elias.
+
+Dante sourit.
+
+Il expliqua qu'il avait acheté une maison hors de la ville et qu'il aurait besoin de conseils concernant l'eau. Elias lui posa quelques questions sur les installations. Il lui proposa de regarder les documents et, si nécessaire, de passer sur place un week-end.
+
+— Je te paierai pour le temps que ça te prendra, dit Dante.
+
+— On en reparlera. Fais-moi déjà voir ce que tu as.
+
+Vera lui demanda pourquoi il avait décidé de quitter le quartier.
+
+Dante hésita.
+
+— J'ai envie d'avoir un peu d'espace. Et de pouvoir me débrouiller s'il y a des problèmes.
+
+Elias hocha la tête.
+
+— Je comprends. Avec les enfants, on y a déjà pensé aussi.
+
+Dante le regarda.
+
+— Vous pourrez venir à la maison, tous les quatre. Quand vous voudrez.
+
+— Avec plaisir, répondit Elias. Mais on risque de te laisser les petits toute la journée.
+
+— Ça ne me dérange pas.
+
+Il ne savait pas comment leur dire que cette invitation ne concernait pas seulement les vacances.
+
+Il resta dîner.
+
+Elias servit généreusement les enfants. Milo réclama du fromage râpé. Lina renversa son verre et Vera partit chercher un torchon.
+
+Dante mangea en silence, heureux de les voir se chamailler pour des choses sans importance.
+
+Lorsqu'il les quitta, il insista pour qu'Elias lui envoie ses disponibilités. Il voulait qu'il connaisse la maison avant que les premières pénuries ne commencent.
+
+Dans la rue, il consulta son calendrier.
+
+Plus de sept semaines s'étaient écoulées depuis son retour.
+
+Il lui restait peu de temps.
+
+Il avait de quoi nourrir cette famille pendant longtemps. Il avait un endroit où l'accueillir, et il connaissait le nom de l'homme qui, dans l'autre vie, l'avait privée de son père.
+
+Cette fois, il n'attendrait pas de voir Elias revenir avec sa casserole vide.
