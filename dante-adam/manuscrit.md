@@ -2207,3 +2207,545 @@ Il lui restait peu de temps.
 Il avait de quoi nourrir cette famille pendant longtemps. Il avait un endroit où l'accueillir, et il connaissait le nom de l'homme qui, dans l'autre vie, l'avait privée de son père.
 
 Cette fois, il n'attendrait pas de voir Elias revenir avec sa casserole vide.
+
+## Tome 1 — Chapitre 6 : Cette fois, je suis prêt
+
+— Viens voir.
+
+Adam se tenait devant la télévision. Il avait encore sa veste sur les épaules.
+
+Dante reconnut les images avant même d'entendre le commentaire. Des centaines de véhicules étaient immobilisés près d'un important terminal portuaire. Des voyageurs tentaient d'obtenir des renseignements auprès d'employés qui semblaient aussi désorientés qu'eux.
+
+— C'est de ça que tu me parlais mardi ?
+
+— Oui.
+
+Adam prit son téléphone. Il retrouva un message que Dante lui avait envoyé trois jours auparavant. Son frère y avait mentionné la fermeture du terminal et les difficultés de transport qui allaient en découler.
+
+— Ils disent qu'ils ne savent pas quand ça va reprendre.
+
+Dante ne répondit pas.
+
+Dans sa première vie, il avait vu ce reportage sans y accorder beaucoup d'attention. Il s'en souvenait surtout à cause d'un collègue dont les marchandises étaient restées bloquées dans ce port.
+
+Adam consulta d'autres sources. Il chercha si des articles avaient annoncé la fermeture plusieurs jours auparavant.
+
+Au bout d'un moment, il posa son téléphone.
+
+— Et maintenant, qu'est-ce qui va se passer ?
+
+Dante le regarda.
+
+Depuis son retour, son frère lui avait demandé à plusieurs reprises comment il était capable de connaître certains événements. C'était la première fois qu'il lui demandait ce qui allait arriver ensuite.
+
+— Ça va s'étendre.
+
+— À d'autres ports ?
+
+— Pas seulement.
+
+Adam retira sa veste.
+
+— Il nous reste combien de temps ?
+
+— Quelques jours avant que ça commence vraiment.
+
+Son frère s'assit.
+
+— Quelques jours ?
+
+Il regarda autour de lui, comme s'il cherchait à vérifier que les murs étaient toujours à leur place.
+
+— Et tu le savais depuis le début.
+
+Dante hocha la tête.
+
+***
+
+Ils restèrent dans le salon une grande partie de la soirée.
+
+Adam posa d'abord des questions sur les premières semaines. Quand les magasins s'étaient-ils vidés ? Est-ce que les autorités avaient distribué de la nourriture ? Les hôpitaux avaient-ils continué à fonctionner ?
+
+Dante lui répondit du mieux qu'il put.
+
+Il dut parfois reconnaître qu'il ne se souvenait plus du jour exact. Il avait vécu les événements, pas étudié un calendrier. Une fois les communications interrompues, il n'avait même plus su ce qui se passait dans les autres régions du pays.
+
+Adam s'interrompait régulièrement pour noter quelque chose.
+
+— Et moi, j'étais où quand l'eau a été coupée ?
+
+— Avec moi, la plupart du temps.
+
+— Je travaillais encore ?
+
+— Tu retournais à l'hôpital quand tu pouvais.
+
+Adam resta silencieux un instant.
+
+— Les patients ?
+
+— Je sais pas, Adam. Tu ne me racontais pas tout.
+
+Il lui parla ensuite de Martin.
+
+Son frère cessa de prendre des notes.
+
+— Martin ? Celui qui habite au-dessus de chez toi ?
+
+— Oui.
+
+— Mais il ne ferait de mal à personne.
+
+— Il essayait de trouver à manger.
+
+Adam se leva pour aller chercher un verre d'eau. Il revint avec deux verres.
+
+Dante lui raconta ce qu'Elias avait accompli pour les habitants de l'immeuble. Puis il lui expliqua comment il était mort.
+
+— Et le type qui lui a tiré dessus, tu sais où il est ?
+
+— Non. Je connais son nom. Marcus Vale.
+
+— Pourquoi il a fait ça ?
+
+— Pour des provisions.
+
+Adam le fixa.
+
+Dante baissa les yeux.
+
+Il lui parla de Victor et de la manière dont cet homme avait obtenu le pouvoir sur ceux qui n'avaient plus rien. Il évoqua les mois de faim et les gens qu'ils avaient laissés derrière eux.
+
+Il finit par lui raconter sa maladie.
+
+Adam lui posa aussitôt plusieurs questions auxquelles il n'avait pas de réponse.
+
+— Tu es sûr que j'avais de la fièvre ?
+
+— Oui.
+
+— Combien de temps ?
+
+— Je ne sais plus exactement. Plusieurs jours où tu pouvais à peine te lever.
+
+— Et comment je m'en suis sorti ?
+
+— Des gens nous ont aidés. Tu as fini par aller mieux.
+
+Adam nota encore quelques mots.
+
+— Bon. Au moins, ça, on va pouvoir mieux le préparer.
+
+Dante aurait voulu avoir la même assurance.
+
+Puis son frère lui demanda comment il était mort.
+
+Il hésita.
+
+— On avait trouvé un endroit où vivre avec d'autres personnes. Ça commençait à aller mieux. Victor voulait qu'on se soumette à lui.
+
+— Et on a refusé ?
+
+— Oui.
+
+Il lui raconta l'attaque, la disparition de Lina et le moment où il avait été touché en essayant de la retrouver.
+
+Adam ne l'interrompit plus.
+
+— J'étais là ? demanda-t-il enfin.
+
+— Oui.
+
+— Quand tu es mort ?
+
+Dante regarda son verre.
+
+— Tu me tenais la main.
+
+Adam se frotta les yeux.
+
+— Et après ?
+
+— Après, je me suis réveillé chez moi.
+
+Son frère resta longtemps immobile.
+
+— Donc tu sais pas ce qui m'est arrivé.
+
+— Non.
+
+Adam hocha lentement la tête. Il avait l'air de chercher une autre question, mais aucune ne lui vint.
+
+Il se leva et passa les bras autour de Dante.
+
+— T'aurais pu me dire que c'était aussi grave.
+
+Dante sourit tristement.
+
+— Je savais pas comment.
+
+Ils restèrent ainsi quelques instants.
+
+Adam retourna finalement s'asseoir.
+
+— On fait quoi, maintenant ?
+
+***
+
+Le lendemain, Adam demanda à voir tout le matériel médical que Dante avait acheté.
+
+Il s'installa à la table de la cuisine. Dante sortit les cartons de l'inventaire les uns après les autres.
+
+— Ça, c'est bien. Ça aussi. Pourquoi tu en as pris autant ?
+
+— Parce que je savais pas ce qu'il fallait exactement.
+
+Adam examina le contenu des emballages et se mit à dresser une liste.
+
+Il pensa aux maladies, aux blessures, mais aussi à tous les soins ordinaires que les gens ne pourraient plus recevoir. Il pensa aux personnes âgées, aux enfants et aux patients qui dépendaient d'un traitement régulier.
+
+— On pourra pas remplacer un hôpital, dit-il.
+
+— Je sais.
+
+— Non, je veux dire même avec ton inventaire. Il y a des choses qu'on ne peut pas faire tout seuls.
+
+Il identifia les fournitures accessibles qui leur manquaient. Pour le reste, il réfléchit à ce qu'il pouvait demander à des professionnels, sans se procurer de produits dont l'usage ou la conservation exigeraient des moyens qu'ils ne possédaient pas.
+
+Il fit plusieurs achats dans la journée.
+
+Dante lui proposa de régler les commandes. Adam refusa d'abord, puis accepta de partager les frais lorsqu'il comprit l'ampleur des besoins.
+
+Le soir, il arriva avec ses propres réserves.
+
+— T'as prévu de quoi t'occuper des dents ?
+
+Dante le regarda.
+
+— Des dents ?
+
+— Oui, des dents. Tu fais quoi si t'as mal pendant trois semaines et qu'il y a plus de dentiste ?
+
+Dante se mit à rire.
+
+— J'avais pas pensé à ça.
+
+— Je me disais bien.
+
+Adam reprit sa liste.
+
+— Et les lunettes ? Les gens qui ont besoin de matériel pour marcher ? On a quoi pour les aider ?
+
+Ils passèrent une partie de la soirée à compléter les catégories que Dante avait négligées.
+
+Adam lui demanda plusieurs fois ce dont ils avaient le plus souffert autrefois.
+
+Il lui arriva aussi de poser la même question sous une autre forme, comme s'il attendait une réponse différente.
+
+Dante ne lui en fit pas la remarque.
+
+Il était presque soulagé de ne plus devoir porter seul la connaissance de ce qui les attendait.
+
+***
+
+Ils retournèrent voir Elias le lendemain.
+
+Dante lui proposa de venir à la maison avec sa famille pour quelques jours. Il n'avait pas trouvé de manière convaincante d'expliquer pourquoi cela devait se faire aussi rapidement.
+
+— On a prévu des choses ce week-end, répondit Elias. Et les enfants ont école lundi.
+
+Adam prit la parole.
+
+— À l'hôpital, on commence déjà à avoir des difficultés d'approvisionnement. Ce serait pas une mauvaise idée de prévoir un peu plus que d'habitude à la maison.
+
+Elias regarda les deux frères.
+
+— Vous vous êtes donné le mot ?
+
+— Disons qu'on préfère être prudents, répondit Dante.
+
+Ils obtinrent au moins la promesse qu'Elias ferait quelques courses supplémentaires.
+
+Avant de partir, Dante lui rappela que l'invitation à la maison restait valable.
+
+Ils croisèrent ensuite Martin dans le hall. Il leur annonça qu'il avait écouté Dante et acheté de quoi tenir un moment.
+
+— Ma femme pense que je me fais avoir par les infos.
+
+— Tant mieux si elle a raison, répondit Adam.
+
+Martin rit.
+
+Dante lui demanda de l'appeler s'il avait un problème, même si cela concernait seulement les courses.
+
+En quittant l'immeuble, Adam lui posa une nouvelle question.
+
+— Et lui, on pourra vraiment le sauver ?
+
+— J'espère.
+
+— Mais tu sais comment il est mort.
+
+— Oui. Je ne sais pas comment tout va se passer cette fois.
+
+Ils marchèrent jusqu'à la voiture.
+
+— On pourrait partir tous les deux, dit Adam.
+
+Dante le regarda.
+
+Son frère désigna vaguement la direction de la campagne.
+
+— Maintenant que je te crois, on pourrait prendre nos affaires et aller là-bas. Avant que les routes deviennent compliquées.
+
+Dante observa les fenêtres de l'immeuble.
+
+Il avait rêvé de cette possibilité pendant des semaines.
+
+— Pas encore.
+
+Adam suivit son regard.
+
+— À cause d'eux ?
+
+— En partie.
+
+Son frère réfléchit.
+
+— Alors on reste un peu. Mais je veux qu'on sache quand on doit partir.
+
+Dante accepta.
+
+Ils ne disposaient d'aucune garantie concernant la maison. Chaque jour passé en ville pourrait rendre le retour plus difficile. Ils convinrent de réévaluer leur décision au fur et à mesure des événements.
+
+Pour la première fois, Dante n'avait pas eu besoin de convaincre Adam de rester près de lui.
+
+***
+
+Le matin où les premières livraisons devaient manquer, Dante se réveilla avant le réveil.
+
+Il était encore en congé. Il ne recevrait donc pas le même appel que dans l'autre vie.
+
+Il savait pourtant ce que cette journée représentait.
+
+Il alla jusqu'à la cuisine.
+
+Adam dormait encore. Dante prépara du café, fit griller du pain et sortit du beurre du réfrigérateur.
+
+Il avait fait ce geste des dizaines de fois depuis son retour. Il s'était habitué à la facilité avec laquelle tout fonctionnait.
+
+Il s'approcha du robinet.
+
+L'eau coula.
+
+Il pensa à la maison, à la terrasse sur laquelle ils avaient déjeuné le dimanche précédent. Il aurait pu y emmener Adam tous les week-ends. Faire venir Elias et ses enfants, planter des arbres avec son frère, continuer à travailler et à se plaindre de son salaire.
+
+Pendant presque deux mois, il avait retrouvé le monde qu'il avait cru perdu à jamais.
+
+Il n'avait cessé de se préparer à sa disparition. Mais il s'apercevait maintenant qu'une partie de lui avait commencé à croire qu'il pourrait le garder.
+
+Il s'assit avec son café.
+
+Il aurait accepté de perdre une grande partie de ce qu'il avait acheté si cela avait suffi à empêcher la catastrophe.
+
+À huit heures dix-sept, il regarda son téléphone.
+
+Aucun appel.
+
+Un peu plus tard, il envoya un message à un collègue pour savoir comment se passait la matinée.
+
+La réponse arriva presque aussitôt.
+
+Des transporteurs manquaient à l'appel. Une commande importante ne serait pas livrée.
+
+Dante posa son téléphone.
+
+Il aurait voulu se tromper.
+
+***
+
+Adam rentra de l'hôpital en fin de journée.
+
+— Ils ont commencé à déprogrammer des opérations.
+
+Dante reconnut la phrase.
+
+— Déjà ?
+
+— Oui.
+
+Adam déposa son sac.
+
+— Tu m'avais dit que ça arrivait au début. Ça veut dire qu'on en est là ?
+
+— Ça en a l'air.
+
+Ils allumèrent la télévision.
+
+Les reportages se succédaient. Des images de files de camions, des gares saturées, des déclarations de gouvernements. Des responsables évoquaient des perturbations temporaires et promettaient un retour à la normale.
+
+Adam écouta attentivement.
+
+— Ils vont vraiment rien réussir à faire ?
+
+— Dans l'autre vie, ça n'a pas suffi.
+
+À vingt et une heures passées, les lumières s'éteignirent.
+
+Le réfrigérateur s'arrêta.
+
+Adam tourna la tête vers son frère.
+
+— Ça aussi ?
+
+— Oui.
+
+Dante n'avait plus besoin de regarder l'heure.
+
+Il resta assis dans l'obscurité quelques secondes. Il avait oublié à quel point cette première coupure avait été insignifiante pour lui autrefois.
+
+Adam chercha son téléphone.
+
+Dante sortit une lampe de l'inventaire et la posa sur la table.
+
+Son frère l'alluma.
+
+— Au moins, on va pouvoir finir de manger.
+
+Dante hocha la tête.
+
+Le courant revint quelques minutes plus tard.
+
+Il ne ressentit aucun soulagement.
+
+***
+
+Quatre jours après les premières perturbations, Adam accompagna Dante dans un supermarché.
+
+Ils n'avaient rien de particulier à y acheter. Dante voulait observer l'évolution de la situation.
+
+À l'intérieur, plusieurs rayons étaient déjà dégarnis. Une employée tentait de faire respecter les limites de quantité. Deux clients discutaient bruyamment devant les derniers packs de lait.
+
+Adam s'arrêta devant un rayon vide.
+
+— C'est allé vite.
+
+Dante se souvenait de l'endroit. C'était là qu'il avait pris les dernières conserves de poisson, en faisant semblant de ne pas remarquer une vieille dame.
+
+Il passa devant sans ralentir.
+
+Il n'avait rien à prendre à ces gens.
+
+Sur le chemin du retour, ils virent des automobilistes attendre devant une station-service.
+
+— Ça va durer combien de temps, ça ? demanda Adam.
+
+— Les files ? Pas très longtemps. Après, il n'y aura plus forcément de carburant.
+
+Son frère regarda les voitures.
+
+— Et l'eau ?
+
+— Bientôt.
+
+Adam ne posa plus de question jusqu'à leur arrivée.
+
+Dante sortit de l'inventaire un carton de jus de fruits. Il en prit deux bouteilles et en tendit une à son frère.
+
+Adam la regarda, puis se mit à sourire.
+
+— On vient de passer devant des centaines de personnes en train de faire des courses, et nous, on n'a même pas de sac.
+
+Dante but une gorgée.
+
+Il se souvint de la colère qu'il avait ressentie dans ce magasin, de la peur de rentrer chez lui avec trop peu de choses.
+
+Cette fois, il pouvait rentrer les mains vides.
+
+***
+
+Le neuvième jour, Adam appela Dante depuis la salle de bains.
+
+— Il y a plus d'eau.
+
+Dante se leva.
+
+Il ouvrit le robinet de la cuisine.
+
+Le bruit qu'il produisit lui rappela instantanément la première vie.
+
+Il le referma.
+
+— Attends.
+
+Il sortit plusieurs bouteilles et un récipient d'eau de l'inventaire. Il en versa dans la bouilloire et remplit un verre.
+
+Adam observa le récipient.
+
+— On en a combien ?
+
+— Plusieurs milliers de litres.
+
+— Plusieurs milliers ?
+
+— Oui. Et de quoi compléter plus tard, si on peut finir les installations de la maison.
+
+Adam but un verre d'eau.
+
+Ils prirent leur petit-déjeuner sans se presser. Dante sortit du pain, des fruits et des portions de leur restaurant préféré qu'ils réchauffèrent tant que le courant fonctionnait.
+
+Son frère posa sa fourchette.
+
+— J'ai passé des semaines à me demander pourquoi tu achetais tout ça.
+
+Dante le regarda.
+
+— Maintenant, je comprends.
+
+Adam désigna la table.
+
+— Dans l'autre vie, on mangeait quoi, aujourd'hui ?
+
+— Je crois qu'on avait ouvert une conserve. On essayait de garder l'eau qui nous restait.
+
+Adam baissa les yeux vers son assiette.
+
+Dante mordit dans un morceau de pain.
+
+Il n'avait pas faim de cette manière-là. Il n'avait pas besoin de calculer la quantité qu'il pourrait laisser à son frère, ni de se demander ce qu'ils mangeraient demain.
+
+Il sourit.
+
+Pendant quelques instants, les semaines d'achat, les rendez-vous et les cartons empilés lui parurent avoir pris tout leur sens.
+
+Puis son téléphone vibra.
+
+C'était Martin.
+
+Il voulait savoir si la coupure concernait aussi l'immeuble d'Adam. L'eau ne coulait plus chez lui depuis le matin. Il avait quelques bouteilles, mais il se demandait s'il devait aller en chercher davantage avant que les magasins ouvrent.
+
+Dante lui répondit qu'il passerait le voir.
+
+Adam le regarda.
+
+— Il est mort combien de temps après ça ?
+
+— Plusieurs semaines.
+
+— Alors on a encore le temps.
+
+Dante se leva.
+
+Il sortit un sac et y plaça de l'eau ainsi que quelques produits alimentaires. Il n'avait aucune intention de révéler ce qu'il possédait réellement.
+
+Il pensa à l'homme qui avait prononcé ses dernières paroles sur le palier, en essayant de s'excuser d'avoir voulu nourrir ses enfants.
+
+Il ne pouvait pas empêcher le robinet de se tarir.
+
+Mais cette fois, Martin n'aurait pas à chercher de quoi nourrir ses enfants tout seul.
+
+— Viens, dit-il à Adam.
+
+Son frère prit sa veste.
+
+Ils sortirent ensemble.
