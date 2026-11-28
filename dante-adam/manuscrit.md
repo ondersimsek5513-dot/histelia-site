@@ -1337,3 +1337,487 @@ Il contempla la liste en pensant à tout ce qu'il avait été incapable d'emport
 Il avait encore des magasins pleins, des routes ouvertes et de l'argent qui avait de la valeur.
 
 Il n'avait pas l'intention de perdre une seule journée.
+
+## Tome 1 — Chapitre 4 : Une longueur d'avance
+
+L'agent immobilier fit le tour de la dernière pièce, puis rejoignit Dante dans le salon.
+
+— À ce prix-là, vous n'aurez aucune difficulté à trouver des gens intéressés. Mais je pense sincèrement que nous pouvons en obtenir davantage.
+
+— Combien de temps ?
+
+— Difficile à dire. Quelques semaines pour trouver un acquéreur, peut-être moins. Ensuite, il y a les formalités habituelles.
+
+— Et si on trouve quelqu'un qui a déjà l'argent ?
+
+L'agent referma son dossier.
+
+— Vous avez besoin de vendre rapidement ?
+
+— Oui.
+
+— Vous avez trouvé autre chose ?
+
+— Pas encore.
+
+L'homme lui expliqua qu'il serait préférable d'attendre, qu'une vente précipitée pouvait lui faire perdre plusieurs dizaines de milliers d'euros.
+
+Dante regarda par la fenêtre. Une entreprise avait envoyé deux ouvriers repeindre les balcons de l'immeuble d'en face. Ils discutaient en travaillant.
+
+Il essaya de se souvenir de ce bâtiment après les premières semaines du chaos. Certaines fenêtres étaient restées ouvertes pendant des mois. On avait fini par brûler des meubles dans une cour voisine pour se réchauffer.
+
+— Je préfère une offre ferme à un prix plus bas, dit-il. Pourvu que l'acheteur puisse conclure rapidement.
+
+L'agent lui conseilla de ne pas accepter la première proposition sans vérifier le financement de l'acquéreur. Ils convinrent d'un prix et organisèrent les premières visites.
+
+En raccompagnant l'homme, Dante croisa Martin sur le palier.
+
+— Tu déménages ?
+
+— C'est prévu.
+
+— Tu pars loin ?
+
+— Pas pour l'instant.
+
+Martin portait un petit sac en papier. Il en dépassait une baguette et deux brioches.
+
+— Dommage. Les petits vont encore perdre quelqu'un à qui dire bonjour.
+
+Dante regarda le sac.
+
+Il se rappela le visage de cet homme au troisième étage, et les mots qu'il avait prononcés avant de mourir.
+
+— Passe me voir avant que je parte, dit-il.
+
+— Avec plaisir.
+
+Martin monta chez lui.
+
+Dante resta quelques secondes devant sa porte avant de rentrer.
+
+***
+
+— Tu vends ton appartement ?
+
+Adam regarda son frère comme s'il venait de lui annoncer qu'il abandonnait son travail pour partir à l'autre bout du monde.
+
+— Oui. Et j'aimerais bien rester chez toi quelque temps.
+
+— Bien sûr que tu peux rester chez moi. Mais depuis quand tu veux vendre ?
+
+Ils étaient assis dans le salon de Dante. Adam avait accepté de venir dîner après son service.
+
+— Il va se passer quelque chose de grave, répondit Dante.
+
+— Quoi ?
+
+— Dans environ deux mois, les livraisons vont commencer à poser problème. Ensuite, les magasins vont se vider. On aura des coupures de courant, des problèmes d'eau. Et ça ne s'arrangera pas.
+
+Adam attendit la suite.
+
+— Tu as appris quelque chose au travail ?
+
+— Non. Enfin, pas cette fois.
+
+— Cette fois ?
+
+Dante comprit qu'il venait de mal commencer.
+
+— Je sais que ça paraît complètement dingue. Mais j'ai déjà vécu ce qui va arriver.
+
+Son frère posa sa fourchette.
+
+Dante lui raconta qu'il s'était réveillé chez lui après avoir vécu plusieurs mois dans un monde qui s'effondrait. Il lui dit qu'il avait été blessé, qu'il était certain d'être mort et qu'il ignorait comment il était revenu.
+
+Adam ne l'interrompit pas.
+
+— Depuis le matin où tu es venu chez moi, tu penses à ça ?
+
+— Oui.
+
+— Tu dors normalement ?
+
+Dante soupira.
+
+— Regarde.
+
+Il prit une tasse sur la table. Il voulut la ranger dans l'inventaire.
+
+Rien ne se produisit.
+
+Il réessaya.
+
+[Accès refusé.]
+
+Dante fronça les sourcils.
+
+— Quoi ?
+
+— Qu'est-ce qu'il y a ? demanda Adam.
+
+[La démonstration à un tiers non parrainé est interdite.]
+
+Dante reposa la tasse.
+
+— Comment je fais pour le parrainer ?
+
+[Une seule personne peut être désignée.]
+
+— Adam. Je choisis Adam.
+
+[Confirmer le parrainage ?]
+
+— Oui.
+
+[Parrainage confirmé.]
+
+Adam se redressa sur sa chaise.
+
+— Attends. Tu vois ça, toi aussi ?
+
+Il regardait devant lui, légèrement au-dessus de la table.
+
+Dante prit la tasse et la fit disparaître.
+
+Son frère baissa les yeux.
+
+— Où elle est ?
+
+Dante la fit réapparaître dans sa main.
+
+Adam se leva, lui prit la tasse et l'examina. Il passa ensuite sa main sous la table.
+
+— Refais-le.
+
+Dante obéit.
+
+Adam s'approcha de lui. Il lui demanda de retirer sa veste et de vider ses poches. Dante le laissa faire.
+
+— Choisis quelque chose, lui dit-il.
+
+Son frère désigna le fauteuil.
+
+Dante le rangea dans l'inventaire.
+
+Adam fixa le sol à l'endroit où il se trouvait encore un instant auparavant.
+
+— Non.
+
+Dante sourit.
+
+— Tu veux que je le remette ?
+
+— Attends.
+
+Adam alla jusqu'à l'emplacement du fauteuil et se baissa, comme s'il s'attendait à toucher quelque chose. Il se releva, regarda Dante, puis l'espace vide.
+
+— Remets-le.
+
+Le fauteuil réapparut.
+
+Adam s'assit dessus.
+
+Pendant un moment, aucun des deux ne parla.
+
+— Depuis quand tu sais faire ça ?
+
+— Quelques jours.
+
+— Et tu sais pourquoi ?
+
+— Non.
+
+— Ça peut faire autre chose ?
+
+— Je sais pas encore.
+
+Adam se frotta le visage.
+
+— Bon. D'accord. Je sais pas ce que c'est, mais je peux pas te dire que je n'ai rien vu.
+
+Dante s'assit en face de lui.
+
+— Maintenant, tu comprends pourquoi je veux vendre ?
+
+Le sourire que son frère avait commencé à esquisser disparut.
+
+— Je comprends que tu possèdes quelque chose que je n'arrive pas à expliquer. Ça ne veut pas forcément dire que tout ce que tu as vécu va se produire.
+
+— Adam...
+
+— Si tu as raison, tu vas avoir besoin de moi. Si tu te trompes, j'aimerais autant que tu ne perdes pas tout ce que tu as.
+
+Dante eut envie de lui répondre sèchement. Il se retint. Quelques jours auparavant, lui-même avait eu besoin de toucher des objets, de vérifier la date, de voir ce dont l'inventaire était capable.
+
+Il ne pouvait pas reprocher à son frère de vouloir des preuves.
+
+— D'accord. Mais promets-moi au moins de garder ça pour toi.
+
+Adam regarda de nouveau le fauteuil.
+
+— À qui tu veux que je raconte un truc pareil ?
+
+***
+
+Deux jours plus tard, une affiche attira l'attention de Dante dans la vitrine d'un bar.
+
+Le match de la semaine.
+
+Il reconnut les maillots des deux équipes.
+
+Il s'arrêta.
+
+Dans sa première vie, il avait regardé cette rencontre chez Adam. Il s'en souvenait parce que l'équipe que tout le monde donnait perdante avait infligé une défaite improbable au favori. Le lendemain, ses collègues en parlaient encore au déjeuner. Les images du dernier but étaient passées plusieurs jours à la télévision.
+
+Il avait oublié des dizaines de rencontres bien plus importantes. Celle-ci lui était restée en mémoire.
+
+Il rentra chez lui et vérifia que le match n'avait pas encore eu lieu.
+
+Il réfléchit longtemps.
+
+Il possédait déjà de quoi commencer ses préparatifs, mais une maison autonome, des équipements durables et des réserves pour plusieurs personnes allaient lui coûter bien plus que ses économies. Quant à son appartement, il ne pouvait pas compter sur l'argent tant que la vente n'était pas terminée.
+
+Il se souvint aussi des paroles d'Adam, qui craignait de le voir perdre tout ce qu'il possédait.
+
+Il décida de ne risquer qu'une fraction de ses économies. Le reste demeurerait disponible, quel que soit le résultat.
+
+Le soir, il téléphona à son frère.
+
+— Tu regardes le match samedi ?
+
+— Je pensais le regarder chez moi.
+
+— Je viens.
+
+— Tu veux aussi faire disparaître la télé ?
+
+— Non. Je vais te dire le score à l'avance.
+
+***
+
+Adam ouvrit deux boissons et posa un bol de chips sur la table.
+
+— Alors, monsieur connaît l'avenir ?
+
+Dante lui donna le résultat dont il se souvenait.
+
+— Trois à zéro.
+
+— Pour les favoris ?
+
+— Non.
+
+Adam éclata de rire.
+
+— Arrête.
+
+Dante ne répondit pas.
+
+Lorsque la rencontre commença, il découvrit qu'il était beaucoup moins détendu qu'il ne l'avait imaginé.
+
+Il se souvenait du score final, mais pas de chaque minute de jeu. Il n'avait aucun moyen de savoir si tout allait se dérouler exactement comme la première fois.
+
+L'équipe favorite domina les premières actions. Elle se procura une occasion nette et manqua le cadre.
+
+Dante sentit son cœur accélérer.
+
+Il pensa à l'argent qu'il avait engagé. Il aurait pu acheter beaucoup de choses avec cette somme. Il n'était soudain plus certain d'avoir pris la bonne décision.
+
+Puis l'autre équipe marqua.
+
+Adam tourna la tête vers lui.
+
+— Bon début.
+
+Dante ne quitta plus l'écran.
+
+Le deuxième but arriva après la pause. Adam posa son verre.
+
+— Tu vas quand même pas me sortir un trois-zéro.
+
+Dante commençait à reconnaître certaines images. Le visage de l'entraîneur favori, les supporters qui se tenaient la tête, les joueurs adverses qui couraient vers les tribunes.
+
+Lorsque le troisième but fut inscrit, il se leva du canapé.
+
+Adam le regarda, puis regarda l'écran.
+
+— Mais attends, là.
+
+Les dernières minutes parurent interminables à Dante. Il n'avait plus envie que personne marque. Lorsque l'arbitre siffla la fin, il s'adossa au mur et laissa échapper un grand rire.
+
+Adam éteignit le son de la télévision.
+
+— Tu avais vraiment parié ?
+
+Dante hocha la tête.
+
+Il lui montra le montant affiché sur son téléphone.
+
+— C'est une blague ?
+
+Dante lui tendit l'appareil.
+
+Adam relut le chiffre.
+
+— Tu te rends compte de ce que ça représente ?
+
+— Oui.
+
+Il avait gagné de quoi changer entièrement l'échelle de ses préparatifs.
+
+Adam lui rendit le téléphone.
+
+— Je reconnais que ça commence à faire beaucoup de coïncidences.
+
+Dante s'assit à côté de lui.
+
+— Alors aide-moi.
+
+— À quoi ?
+
+— À faire en sorte qu'on soit prêts.
+
+Adam resta silencieux un moment.
+
+— Je peux commencer à mettre quelques affaires de côté, dit-il. Mais je vais pas abandonner mon boulot parce que tu as deviné un match.
+
+— C'est déjà ça.
+
+Dante lui donna une petite tape sur l'épaule.
+
+Il aurait aimé le convaincre davantage. Pourtant, pour la première fois, Adam n'avait pas simplement écarté la possibilité qu'il puisse avoir raison.
+
+***
+
+Le gain fut versé après les vérifications de l'opérateur. Dante consulta son compte plusieurs fois dans la journée.
+
+Il disposait désormais de cent quatre-vingt mille euros supplémentaires, déduction faite de sa mise.
+
+Il n'avait jamais possédé une telle somme.
+
+Il n'acheta ni voiture de luxe ni montre. Il ne réserva pas de vacances.
+
+Il passa ses soirées à examiner des annonces de terrains et de maisons, des équipements et des marchandises. Il notait les prix, comparait les offres et écartait ce qui lui semblait inutile.
+
+Au travail, quelques jours plus tard, il entendit un collègue parler d'un grossiste dont une commande destinée à l'exportation venait d'être annulée.
+
+— Ils ont un entrepôt plein et ils ne savent plus quoi en faire.
+
+— C'est quoi comme marchandise ? demanda Dante.
+
+— De l'épicerie. Essentiellement du sec. Ils essaient de trouver des acheteurs.
+
+Dante connaissait l'entreprise. Il avait déjà traité avec elle.
+
+Il demanda à son collègue les coordonnées de la personne chargée du stock. Le soir, à titre personnel, il appela le grossiste.
+
+On lui expliqua que la marchandise était disponible immédiatement. Elle était en bon état, mais le client qui devait la recevoir s'était désisté. Une partie des produits était conditionnée pour un autre marché, ce qui compliquait leur revente habituelle.
+
+Le grossiste devait en outre libérer de l'espace.
+
+— Vous cherchez à reprendre quelques palettes ? demanda son interlocuteur.
+
+— Ça dépend du prix de l'ensemble.
+
+— De l'ensemble ?
+
+— Oui.
+
+L'homme lui envoya un inventaire et l'invita à venir voir les marchandises.
+
+Dante passa une partie de la soirée à étudier le document.
+
+Trois tonnes de riz. Deux tonnes de pâtes. De la farine, des légumes secs, du sucre, de l'huile et des milliers de conserves.
+
+Il fit défiler les lignes.
+
+Il y avait même du café.
+
+Il repensa au nombre de fois où il avait ouvert des placards vides, en espérant trouver une boîte oubliée derrière une autre.
+
+Il appela le grossiste dès le lendemain.
+
+***
+
+Les palettes occupaient une partie importante de l'entrepôt.
+
+Dante accompagna le responsable entre les rangées. Il examina les emballages, les dates et les références, puis compara ce qu'il voyait au document transmis la veille.
+
+C'était son métier. Il connaissait la différence entre un lot véritablement intéressant et un stock dont quelqu'un cherchait simplement à se débarrasser.
+
+Celui-ci était intéressant.
+
+— Si je reprends tout, combien ?
+
+Le responsable lui proposa un prix. Dante lui fit remarquer qu'il devait encore organiser et payer l'enlèvement. Il était disposé à régler rapidement les marchandises si l'entreprise lui accordait une remise suffisante.
+
+Ils discutèrent un moment. Le responsable consulta son directeur.
+
+Ils finirent par s'entendre sur vingt-cinq mille euros.
+
+Dante s'assura qu'il pouvait acheter en son nom propre et recevoir la facture correspondante. Il loua un espace de stockage indépendant pour la livraison, le temps de faire reprendre la marchandise par ses propres moyens.
+
+Quelques jours plus tard, les véhicules du grossiste déposèrent les dernières palettes dans le local.
+
+Dante signa les documents de réception.
+
+— Vous allez en avoir pour un moment, dit l'un des livreurs.
+
+— Je crois, oui.
+
+Lorsque les hommes furent partis, Dante resta seul.
+
+Il fit le tour de ce qu'il venait d'acheter.
+
+Les sacs de riz étaient empilés sur des palettes. Il y avait douze mille boîtes de conserve, des centaines de kilos de légumineuses, des cartons de bouteilles d'huile. Il trouva des biscuits dans une rangée et prit un paquet pour regarder l'emballage.
+
+Il ne pouvait pas s'empêcher de sourire.
+
+Il posa la main sur un carton et le fit entrer dans l'inventaire.
+
+Puis un deuxième.
+
+Il essaya avec une palette entière.
+
+Elle disparut.
+
+Il vérifia la liste. La marchandise était bien là.
+
+Il recommença.
+
+L'espace vide devant lui s'agrandit progressivement. Les rangées qui auraient nécessité des heures de manutention disparaissaient l'une après l'autre.
+
+Dante s'arrêta au milieu du local.
+
+Il revit Adam, dans le dépôt de la première vie, ouvrir un carton et découvrir des conserves de pêches. Ils avaient ri avant de comprendre qu'ils ne pourraient emporter qu'une infime partie de ce qu'ils avaient trouvé.
+
+Il se rappelait encore la frustration ressentie lorsqu'il avait refermé le coffre de leur voiture.
+
+Il regarda les dernières palettes.
+
+Cette fois, il ne laissa rien.
+
+Quand il eut terminé, il n'y avait plus devant lui que les marques laissées par les marchandises sur le sol.
+
+Il fit revenir un carton de riz, le vérifia, puis le rangea.
+
+Il reprit le paquet de biscuits.
+
+Assis sur une marche près de la porte, il en mangea quelques-uns en regardant son inventaire.
+
+Il venait de mettre à l'abri des tonnes de nourriture. Personne ne pourrait les lui voler en forçant sa porte. Il n'aurait pas à regarder ses réserves se détériorer faute d'électricité.
+
+Et il lui restait encore de l'argent.
+
+Il pensa à la casserole d'Elias.
+
+Combien de fois aurait-il pu la remplir avec tout ce qu'il venait d'acquérir ?
+
+Il referma le paquet de biscuits.
+
+Dans quelques semaines, cet homme aurait peut-être besoin de lui.
+
+Dante se leva, éteignit la lumière et ferma la porte du local vide.
+
+Pour la première fois depuis son retour, il avait le sentiment d'avoir véritablement changé quelque chose.
