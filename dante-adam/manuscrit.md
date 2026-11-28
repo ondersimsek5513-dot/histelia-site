@@ -48,7 +48,7 @@ Il fit semblant de lire la composition d'un autre produit.
 
 Dehors, il vit des gens attendre devant la station-service. La file occupait une bonne partie du boulevard. À la radio, un journaliste annonçait que plusieurs pays limitaient désormais leurs exportations de produits essentiels. Des manifestations avaient éclaté dans différentes capitales. Les autorités promettaient encore des mesures d'urgence.
 
-Dante vérifia son compte en banque. Il avait économisé plus de trente-deux mille euros pour acheter un appartement.
+Dante vérifia son compte en banque. Il était propriétaire de son appartement et avait économisé plus de trente-deux mille euros.
 
 Pour le moment, il préférait les deux sacs qu'il venait de placer dans son coffre.
 
@@ -939,3 +939,401 @@ Dante essaya de répondre lorsqu'il l'entendit prononcer son prénom.
 Il n'y arriva pas.
 
 La voix de son frère s'éloigna. Puis Dante ne sentit plus rien.
+
+## Tome 1 — Chapitre 3 : La seconde chance
+
+Dante inspira brusquement.
+
+Il porta la main à son flanc. Sous ses doigts, il ne trouva ni le sang ni la déchirure de son vêtement. Il était allongé dans un lit, en caleçon, avec une couverture sur les jambes.
+
+Il souleva la couverture.
+
+Aucune blessure.
+
+— Adam ?
+
+Personne ne répondit.
+
+Il se redressa trop vite. Il s'attendait à avoir mal, à devoir appeler son frère pour l'aider à se lever. Il posa pourtant les deux pieds par terre sans difficulté.
+
+Il reconnut la chambre.
+
+La petite armoire dont une poignée ne tenait plus correctement. Les rideaux qu'il avait promis de changer depuis trois ans. Les chaussures de ville au pied du lit.
+
+Son appartement.
+
+Il ouvrit la porte. Dans le salon, le canapé était exactement à sa place. La télévision, les photographies de ses parents, les livres qu'il avait laissés derrière lui lorsqu'ils avaient quitté l'immeuble. Tout était là.
+
+Il s'approcha de la fenêtre.
+
+Un autobus s'arrêta au carrefour. Des gens en descendirent. Une femme attendait devant la boulangerie avec une poussette. De l'autre côté de la rue, un homme nettoyait la terrasse d'un café.
+
+Dante chercha des traces d'incendie. Il n'y en avait pas.
+
+Il recula et heurta la table.
+
+Son téléphone était en charge à côté du canapé. Il le débrancha. La batterie était pleine.
+
+Des messages de son travail. Une publicité. Un rappel de rendez-vous chez le dentiste.
+
+Il regarda la date.
+
+Puis il la regarda une seconde fois.
+
+Il se souvenait de ce rendez-vous. Il l'avait annulé parce qu'un fournisseur lui avait proposé de venir visiter un entrepôt le même jour. C'était bien avant les premières livraisons manquées.
+
+Il chercha le numéro d'Adam.
+
+— Allô ?
+
+Dante ferma les yeux.
+
+— T'es où ?
+
+— Chez moi. Pourquoi ?
+
+— Tu vas bien ?
+
+— Oui. Attends, t'as vu l'heure ?
+
+Dante ne répondit pas.
+
+— Dante ?
+
+— J'arrive.
+
+Il raccrocha avant que son frère puisse lui demander autre chose.
+
+***
+
+Adam ouvrit en t-shirt, une tartine à la main.
+
+— Qu'est-ce qu'il y a ?
+
+Dante lui passa les bras autour des épaules.
+
+Son frère resta immobile, la tartine levée derrière son dos.
+
+— Eh. Qu'est-ce qui t'arrive ?
+
+Dante le serra plus fort.
+
+Il avait passé des mois à surveiller cet homme. À essayer de savoir s'il avait suffisamment mangé, suffisamment dormi. À se demander s'il reviendrait de ses déplacements. Il se souvenait de son visage lorsqu'il avait cessé de pouvoir se tenir debout, et de sa voix dans la cour, au moment où tout avait pris fin.
+
+Il venait de le retrouver en train de prendre son petit-déjeuner.
+
+— Rien, dit-il.
+
+— Tu rigoles ?
+
+Adam posa sa tartine sur une assiette. Il lui demanda de s'asseoir, lui prit le poignet, puis lui demanda s'il avait une douleur quelque part.
+
+Dante secoua la tête.
+
+— J'ai fait un cauchemar.
+
+— Sur quoi ?
+
+Il aurait voulu le lui raconter. Lui dire qu'il les avait vus manquer de tout, qu'il avait assisté à la mort d'Elias, qu'il ne savait même pas ce qui lui était arrivé après les derniers instants dans la cour.
+
+Mais comment expliquer cela ?
+
+— Toi, répondit-il simplement.
+
+Adam le regarda un moment.
+
+— Tu veux un café ?
+
+— Oui.
+
+Il le regarda remplir la cafetière. Adam laissa couler un peu d'eau avant de placer le récipient sous le robinet.
+
+Dante dut se retenir de lui dire de ne pas la gaspiller.
+
+Son frère sortit du beurre, de la confiture et du jus d'orange. Dante prit une tartine. Il en prit une deuxième, puis une troisième.
+
+Le café était chaud.
+
+Il n'avait plus faim depuis son réveil, pourtant il continua de manger.
+
+— T'as pas dîné hier ? demanda Adam.
+
+Dante sourit.
+
+— Tu sais pas la chance qu'on a.
+
+— D'avoir du pain de mie ?
+
+— Entre autres.
+
+Adam rit.
+
+Dante se surprit à rire avec lui.
+
+Son frère devait partir travailler un peu plus tard. Il lui proposa néanmoins de rester avec lui jusqu'à son départ. Dante accepta. Ils parlèrent de choses ordinaires, d'une série qu'Adam regardait, de son planning à l'hôpital, d'un collègue dont il se plaignait depuis longtemps.
+
+Dante aurait pu écouter cette conversation toute la journée.
+
+Lorsqu'il se leva enfin, Adam lui demanda de l'appeler s'il ne se sentait pas bien.
+
+— Promis.
+
+Dans l'escalier, Dante s'arrêta.
+
+Il pensa aux gens qui étaient encore vivants. À Elias, à ses enfants, à Martin.
+
+Il avait envie de frapper à leurs portes.
+
+Il ne savait même pas encore si ce monde était réel.
+
+***
+
+Une fois chez lui, Dante passa plusieurs minutes à chercher une explication.
+
+Il avait peut-être rêvé de tout ce qui s'était passé. Mais il se souvenait de trop de choses. Des visages, des conversations, des semaines entières. Du goût d'une conserve de pêches dans un hangar. Du bruit de la casserole qu'Elias tenait à la main lorsqu'il était venu lui demander à manger.
+
+Il ouvrit ses messages professionnels. Certains échanges lui revinrent en mémoire dès qu'il lut les premières lignes.
+
+Il se dirigeait vers la cuisine lorsqu'il aperçut des mots devant lui.
+
+[Initialisation terminée.]
+
+Il s'arrêta.
+
+Les mots n'étaient pas sur le mur. Ils restaient dans son champ de vision lorsqu'il tournait la tête.
+
+Il ferma les yeux. Lorsqu'il les rouvrit, ils étaient toujours là.
+
+— C'est quoi, ça ?
+
+Une autre ligne apparut.
+
+[Système individuel.]
+
+Dante tendit la main. Ses doigts ne rencontrèrent rien.
+
+— C'est un rêve ?
+
+[Non.]
+
+Il attendit. La réponse ne disparut pas immédiatement.
+
+— Ce qui s'est passé... C'était réel ?
+
+[Retour temporel confirmé.]
+
+Dante s'assit sur une chaise.
+
+Il avait espéré cette réponse. Il ne s'était pas préparé à la recevoir.
+
+Il posa les mains à plat sur la table.
+
+— Pourquoi moi ?
+
+[Une seconde chance vous a été accordée.]
+
+— Mais pourquoi ?
+
+Il n'obtint pas de réponse tout de suite. Il allait répéter sa question lorsqu'une nouvelle phrase apparut.
+
+[Vous n'avez pas terminé.]
+
+Dante ne bougea plus.
+
+Il revit le visage d'Adam penché au-dessus de lui. Il se souvint de la dernière chose qu'il lui avait dite.
+
+J'ai pas fini.
+
+— Tu m'as entendu ?
+
+Le système ne répondit pas.
+
+— Qui es-tu ?
+
+Toujours rien.
+
+Il se leva et fit quelques pas. Il aurait voulu savoir où se trouvait cette chose, ce qu'elle attendait de lui et ce qui allait arriver aux gens qu'il avait laissés derrière lui. Il posa plusieurs questions. Aucune autre réponse ne lui parvint.
+
+Au bout d'un moment, les mots disparurent.
+
+Il resta seul dans le salon, avec le bruit des voitures de l'autre côté de la fenêtre.
+
+Il avait une seconde chance.
+
+Cette fois, il ne pouvait pas prétendre qu'il ignorait ce qui allait arriver.
+
+***
+
+Les mots revinrent lorsqu'il chercha à faire réapparaître le système.
+
+[Inventaire — disponible.]
+
+Dante regarda la ligne. Il s'attendait à voir d'autres informations, une explication quelconque. Rien ne vint.
+
+— Inventaire ?
+
+Une liste vide apparut.
+
+Il regarda le téléphone posé sur la table. Il pensa à le ranger dans cet inventaire.
+
+Le téléphone disparut.
+
+Il passa la main sur la table.
+
+— Attends !
+
+Il retrouva le mot « Téléphone » dans la liste. Il voulut le récupérer.
+
+L'appareil réapparut dans sa main.
+
+Dante vérifia l'écran. Il fonctionnait toujours.
+
+Il répéta l'expérience avec une cuillère, puis avec un paquet de biscuits. Il rangea les trois objets avant de les récupérer dans un ordre différent. Il pouvait choisir ce qu'il voulait reprendre sans devoir ressortir le reste.
+
+Il se tourna vers une caisse de livres qu'il avait repoussée contre le mur quelques mois plus tôt.
+
+Il essaya de la soulever. Elle était lourde, malcommode à tenir.
+
+Il la reposa, puis la fit entrer dans l'inventaire.
+
+Il ne sentit aucun poids supplémentaire.
+
+Il ouvrit de nouveau la liste. La caisse y figurait. Il la fit réapparaître au sol, à l'endroit où il l'avait prise.
+
+Dante se mit à sourire.
+
+Il se rappela le dépôt alimentaire, les rayonnages qui montaient presque jusqu'au plafond. Il avait dû choisir entre des cartons de conserves parce qu'il ne restait plus assez de place dans sa voiture.
+
+Il regarda son canapé.
+
+— Même ça ?
+
+Il s'approcha, posa la main sur l'accoudoir et essaya.
+
+Le canapé disparut.
+
+Il resta devant l'espace vide. Il voyait maintenant une multiprise qu'il avait perdue derrière le meuble depuis longtemps.
+
+Il fit revenir le canapé, puis le rangea de nouveau.
+
+Il éclata de rire.
+
+Il venait de déplacer en un instant un meuble qu'il avait autrefois dû faire monter à deux avec Adam, en s'arrêtant à chaque étage.
+
+Il ne connaissait pas encore les limites de l'inventaire. Il n'en avait pas atteint une seule.
+
+Il s'assit sur le sol et regarda la liste.
+
+Dans la première vie, quelqu'un avait forcé sa porte et emporté de quoi les nourrir pendant des semaines. Il s'était souvent demandé ce qu'il aurait pu faire pour éviter cela. Rester chez lui ? Ne plus sortir ? Renoncer à chercher de nouvelles provisions ?
+
+Cette fois, même si on vidait son appartement, il pouvait garder ses réserves avec lui.
+
+Il fit revenir le canapé à sa place, puis rangea la caisse de livres et quelques petits objets dans l'inventaire.
+
+Il eut soudain envie de faire des courses.
+
+***
+
+Au supermarché, Dante prit un chariot.
+
+Il n'était venu que pour acheter quelques produits frais et poursuivre ses expériences. Il se retrouva devant un rayon entier de bouteilles d'eau.
+
+Il resta un moment à les regarder.
+
+Il prit un pack. Puis un deuxième. Il en plaça quatre dans le chariot avant de repartir vers les autres rayons.
+
+Il acheta du lait, des œufs, de la viande, des fruits, du pain, des biscuits, quelques conserves. Il ajouta du savon dont il n'avait pas besoin.
+
+Il aurait volontiers pris beaucoup plus, mais il se rappela qu'il ne savait pas encore ce qu'il pouvait conserver dans l'inventaire ni combien il pourrait y placer.
+
+Devant la caisse, il sortit sa carte bancaire avec une appréhension ridicule.
+
+Le paiement fut accepté.
+
+— Bonne journée, monsieur.
+
+— Merci.
+
+Il revint chez lui avec ses achats. Il posa les packs dans la cuisine et les rangea un à un dans l'inventaire. Il pouvait tous les emporter. Il pouvait emporter aussi les aliments frais, sans avoir à faire de place dans ses placards.
+
+Il voulut savoir ce qui arriverait à la nourriture.
+
+[Altération des aliments suspendue pendant le stockage.]
+
+Il relut la phrase.
+
+— Ça veut dire que ça ne périme pas ?
+
+Le système ne précisa rien de plus.
+
+Il coupa une pomme en deux. Il plaça une moitié sur une assiette et rangea l'autre dans l'inventaire. Il fit la même chose avec une tranche de pain.
+
+Il n'était pas disposé à se fier uniquement à une phrase apparue devant ses yeux.
+
+Le lendemain matin, la pomme restée dans la cuisine avait bruni. L'autre, lorsqu'il la récupéra, avait gardé l'aspect qu'elle avait au moment où il l'avait coupée. Le morceau de pain conservé dans l'inventaire n'avait pas durci.
+
+Il mordit dedans.
+
+Dante pensa aux réfrigérateurs de l'hôtel, à l'odeur de la nourriture perdue lorsque l'électricité avait cessé de fonctionner.
+
+Il pouvait désormais mettre de côté autre chose que du riz et des conserves. Il pouvait constituer des réserves de produits frais et ne pas être contraint de les consommer avant qu'ils se gâtent.
+
+Il prit son téléphone et ouvrit une note.
+
+Eau.
+
+Nourriture.
+
+Médicaments.
+
+Il s'arrêta.
+
+Pour la première fois, ces trois mots ne lui donnaient pas le sentiment de devoir choisir.
+
+***
+
+Il consulta son compte bancaire. Plus de trente-deux mille euros.
+
+Dans quelques mois, dans l'autre vie, il aurait été prêt à tout donner pour pouvoir acheter de la nourriture, de l'eau propre ou de quoi soigner son frère. Il était encore en mesure de le faire.
+
+Il chercha les annonces de vente dans son quartier.
+
+Il était propriétaire de son appartement. Il avait mis des années à se constituer ce qu'il possédait. Il avait prévu d'y vivre longtemps, et il connaissait presque chaque voisin de son étage.
+
+Mais il se souvenait aussi du jour où il en était parti avec quelques photographies, en laissant derrière lui une grande partie de ce qu'il avait acheté.
+
+Il ne voulait plus avoir autant d'argent immobilisé dans ces murs.
+
+Il faudrait vendre vite, quitte à accepter un prix nettement inférieur à celui des biens comparables. Il irait vivre chez Adam. Il trouverait bien une manière de lui expliquer sa décision.
+
+Il consulta le calendrier de son travail. Il retrouva des réunions dont il se souvenait, des opérations commerciales prévues longtemps à l'avance. En les rapprochant de ses souvenirs, il estima qu'il lui restait environ deux mois avant les premières perturbations.
+
+Deux mois.
+
+Il regarda les mots qu'il avait écrits sur son téléphone. Il ajouta :
+
+Un endroit où vivre.
+
+Il resta un instant sur cette dernière ligne. Il pensa à la pièce qu'il avait voulu aménager pour Adam, à celle qu'il avait imaginée pour les enfants. Il n'avait jamais eu le temps ni les moyens de les terminer.
+
+Il n'allait pas commencer par construire une ville. Il devait d'abord s'assurer qu'Adam et lui ne manqueraient de rien. Mais cette fois, il pouvait aussi prévoir de la place pour d'autres.
+
+Il appela une agence immobilière.
+
+— Bonjour. Je voudrais vendre mon appartement.
+
+La personne au bout du fil lui proposa un rendez-vous pour évaluer le bien.
+
+— Le plus tôt possible, s'il vous plaît.
+
+Il nota le rendez-vous.
+
+Puis il ouvrit de nouveau l'inventaire.
+
+Quelques packs d'eau, des aliments, une caisse de livres et des objets ordinaires.
+
+Il contempla la liste en pensant à tout ce qu'il avait été incapable d'emporter la première fois.
+
+Il avait encore des magasins pleins, des routes ouvertes et de l'argent qui avait de la valeur.
+
+Il n'avait pas l'intention de perdre une seule journée.
