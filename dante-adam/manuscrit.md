@@ -746,6 +746,66 @@ Ce n'était pas grand-chose. Dante le savait. Ils risquaient encore de manquer d
 
 Mais il avait envie que cet endroit existe.
 
+Adam le retrouva dans la cour alors qu'Erik venait de rentrer. Il s'assit près de lui.
+
+— Qu'est-ce que tu regardes ?
+
+— Rien. Les fenêtres.
+
+Il y avait encore de la lumière chez Vera. Lina et Milo devaient se préparer à dormir.
+
+— Tu sais, Elias est venu me demander à manger deux jours avant de mourir.
+
+Adam tourna la tête.
+
+— Tu me l'avais pas dit.
+
+— Je l'ai envoyé se débrouiller.
+
+Dante se frotta les yeux.
+
+— J'en avais marre. Chaque fois que je sortais, j'avais peur de pas rentrer. Et lui, il venait frapper chez nous. J'avais l'impression que sa vie était plus importante que la mienne.
+
+— Je comprends.
+
+— Le pire, c'est que j'avais de quoi lui donner. Pas énormément, mais j'en avais. Et le soir même, je suis descendu remplir ma bouteille grâce à lui. J'ai même pas pensé à le remercier.
+
+Adam resta silencieux un moment.
+
+— Tu sais, sans toi, je sais pas comment j'aurais tenu non plus. J'ai aidé beaucoup de gens avec des choses que tu ramenais. C'est facile de donner quand quelqu'un d'autre se charge d'aller chercher le reste.
+
+Dante eut un léger sourire.
+
+— T'aurais pu t'en rendre compte un peu plus tôt.
+
+— T'aurais râlé quand même.
+
+Le sourire de Dante disparut.
+
+— Quand je vois ses petits, j'aimerais tellement qu'il soit là.
+
+Une fenêtre se referma à l'étage. Dante suivit le bruit des pas qui s'éloignaient.
+
+— J'ai pas envie de passer le reste de ma vie comme ces derniers mois, reprit-il. À rentrer chez moi en espérant que les autres auront eu moins de chance que moi. À me demander si ça vaut le coup de perdre une heure pour quelqu'un.
+
+— Alors, qu'est-ce que tu veux faire ?
+
+— Construire quelque chose. Ici, ou ailleurs si on trouve mieux. Un endroit où t'auras de quoi soigner les gens. Où Erik pourra travailler. Où les enfants pourront grandir sans avoir peur chaque fois que leur père sort chercher à manger.
+
+— Ça va être difficile.
+
+— Je sais. Mais regarde ce qu'on a déjà réussi à faire avec presque rien. Imagine si on arrive à tenir jusqu'au prochain hiver. On pourrait améliorer les logements, accueillir d'autres gens. Apprendre à faire des choses qu'on sait pas encore faire.
+
+Il réfléchit un instant.
+
+— Je crois que j'en suis capable, Adam. Pas tout seul. Mais avec vous, oui.
+
+Adam posa sa main sur son épaule.
+
+— Alors on essaiera.
+
+Dante regarda de nouveau les fenêtres. Il aurait voulu avoir cette conversation quelques mois plus tôt.
+
 Quelques jours plus tard, une mère et son fils vinrent demander s'ils pouvaient rester. Elle avait entendu parler d'Adam.
 
 Dante discuta avec les autres. Ils n'avaient pas suffisamment de place pour accueillir tous ceux qui en auraient besoin. Il voulait savoir ce que la femme pouvait faire et comment ils parviendraient à nourrir deux personnes de plus.
