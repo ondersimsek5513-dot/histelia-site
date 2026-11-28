@@ -2749,3 +2749,521 @@ Mais cette fois, Martin n'aurait pas à chercher de quoi nourrir ses enfants tou
 Son frère prit sa veste.
 
 Ils sortirent ensemble.
+
+## Tome 1 — Chapitre 7 : Changer le cours des choses
+
+Martin ouvrit la porte en chaussettes.
+
+— Vous êtes venus tous les deux ?
+
+Dante lui tendit le sac.
+
+— Tiens.
+
+Martin regarda à l'intérieur. Il sortit une bouteille d'eau, puis aperçut le reste des provisions.
+
+— Je t'avais pas demandé de m'apporter tout ça.
+
+— Je sais.
+
+— Tu veux combien ?
+
+— Rien.
+
+Martin les invita à entrer. Sa femme avait disposé plusieurs récipients sur le plan de travail de la cuisine. Elle avait réussi à en remplir quelques-uns avant la coupure.
+
+— On a appelé le service des eaux, expliqua-t-elle. Impossible d'avoir quelqu'un.
+
+Dante regarda les deux enfants qui jouaient dans le salon. Ils avaient encore leurs affaires d'école sur la table.
+
+— Vous devriez envisager de partir quelques jours.
+
+Martin releva la tête.
+
+— Partir où ?
+
+— J'ai acheté une maison à la campagne. Il y a de la place.
+
+— Pour nous quatre ?
+
+— Oui.
+
+Sa femme regarda Martin.
+
+— On a quand même nos emplois, dit-elle. Et les enfants...
+
+— Prenez quelques jours. Si tout rentre dans l'ordre, je vous ramènerai.
+
+Martin posa la bouteille sur la table.
+
+— C'est gentil, Dante. Mais on ne va pas déménager chaque fois qu'il y a une coupure d'eau.
+
+— Ce n'est pas juste une coupure d'eau.
+
+Dante avait parlé plus fort qu'il ne le souhaitait.
+
+Martin cessa de sourire.
+
+— Qu'est-ce que tu sais que nous, on ne sait pas ?
+
+Dante se tourna vers Adam.
+
+— Ce qu'on voit à l'hôpital n'est pas rassurant, répondit son frère. On ne peut pas savoir combien de temps ça va durer. Avec deux enfants, ça vaut le coup d'avoir une autre solution.
+
+Martin les remercia. Il promit d'en discuter avec sa femme.
+
+Avant de partir, Dante lui demanda une dernière chose.
+
+— Si tu n'as plus rien à manger, tu m'appelles. Même si tu crois que c'est trop tard pour m'appeler.
+
+— D'accord.
+
+— Je suis sérieux.
+
+Martin lui posa une main sur l'épaule.
+
+— J'ai compris.
+
+Dans l'escalier, Dante descendit plusieurs marches avant de s'apercevoir qu'Adam s'était arrêté.
+
+— Tu lui en veux ?
+
+— Non.
+
+— On dirait.
+
+Dante regarda la porte de Martin.
+
+— J'arrive pas à lui faire comprendre.
+
+Adam le rejoignit.
+
+— Tu te rappelles combien de temps il m'a fallu, à moi ?
+
+Dante ne répondit pas.
+
+***
+
+Elias avait ressorti des documents concernant les installations de l'immeuble. Il essayait de savoir ce qui restait utilisable sans l'alimentation habituelle en eau.
+
+Dante le trouva en pleine conversation avec Alex, le gardien.
+
+— Vous en êtes où ?
+
+— On essaie de comprendre ce qu'on a à notre disposition, répondit Elias. Si ça dure, il va falloir trouver autre chose que les packs d'eau du supermarché.
+
+Dante reconnut le dossier posé sur la table.
+
+Dans la première vie, Elias avait attendu que plusieurs habitants soient presque à court d'eau avant d'entreprendre ce travail.
+
+— Si vous avez besoin de matériel, dites-le-moi.
+
+Alex releva la tête.
+
+— Tu as encore des contacts chez les fournisseurs ?
+
+— Quelques-uns.
+
+Elias lui montra une liste de fournitures. Dante reconnut des choses qu'il avait achetées pour les travaux de la maison. Pour les autres, il ne pouvait rien promettre.
+
+Il lui proposa de lui apporter ce dont il disposait.
+
+— Mais je voudrais aussi que tu viennes voir la propriété, dit-il. Avec Vera et les enfants.
+
+Elias soupira.
+
+— Dante, je peux pas partir maintenant. Regarde autour de toi. Les gens ont besoin d'aide.
+
+— Et tes enfants, ils vont boire quoi dans une semaine ?
+
+Elias resta silencieux.
+
+— J'essaie justement de faire quelque chose pour ça.
+
+Dante regarda les documents.
+
+Il se rappela le jour où l'installation avait cessé de fonctionner après la mort d'Elias. Il avait fallu du temps aux habitants pour comprendre qu'ils dépendaient d'un homme dont ils n'avaient même pas réussi à assurer la survie.
+
+— Tu peux travailler sur les deux, dit-il. Ici, tant que c'est possible. Et à la maison, pour ta famille.
+
+— Je vais y réfléchir.
+
+— Réfléchis vite.
+
+Elias lui lança un regard surpris.
+
+Dante se détourna, conscient qu'il venait de lui parler comme s'il lui devait quelque chose.
+
+— Excuse-moi. Je voudrais vraiment que vous veniez.
+
+— Je sais.
+
+Elias replia les documents.
+
+— Je passerai voir la maison avec Vera. Dès qu'on aura avancé ici.
+
+Ce n'était pas la réponse que Dante espérait.
+
+Mais c'était mieux qu'un nouveau refus.
+
+***
+
+Les jours suivants, le quartier changea.
+
+Des commerces fermèrent faute de marchandises. Certains employés continuaient de venir travailler sans savoir s'ils seraient payés. Des habitants descendaient dans la rue dès qu'une distribution était annoncée.
+
+Adam se rendit encore plusieurs fois à l'hôpital. Il rentrait avec des questions auxquelles Dante ne savait pas toujours répondre.
+
+— Dans l'autre vie, tu te souviens du moment où ils ont commencé à manquer de personnel ?
+
+— Non. Tu rentrais de moins en moins souvent, c'est tout ce que je sais.
+
+— Et les pharmacies ?
+
+— Certaines sont restées ouvertes un moment.
+
+Adam passa la main sur son front.
+
+— J'aimerais bien savoir ce qu'on peut encore sauver là-bas.
+
+Dante lui demanda ce qui serait réellement utile au refuge.
+
+Son frère pensa un instant.
+
+— Il y a des choses qu'on a déjà. Mais il nous manque de quoi installer correctement une pièce de soins.
+
+Une connaissance d'Adam, qui travaillait dans un cabinet paramédical en train de suspendre son activité, accepta de leur céder une partie du mobilier dont elle ne savait que faire. Elle conservait ce qui lui serait nécessaire pour poursuivre les soins.
+
+Ils récupérèrent notamment une table d'examen et des fournitures encore emballées. Dante transporta le matériel jusqu'à leur voiture, puis le rangea dans l'inventaire une fois seuls.
+
+Adam regarda l'intérieur du véhicule, désormais presque vide.
+
+— Tu te rends compte de ce qu'on aurait dû faire pour emmener tout ça ?
+
+Dante sourit.
+
+— Et maintenant, on n'a même pas besoin de le déposer tout de suite à la maison.
+
+Adam referma le coffre.
+
+— On pourrait y faire quelque chose de bien.
+
+Le mot « quelque chose » resta un instant dans l'esprit de Dante.
+
+Il se souvint de la petite pièce qu'ils avaient commencé à aménager pour son frère dans la première vie. À l'époque, ils avaient été heureux de trouver une table en bon état.
+
+Cette fois, ils n'auraient pas à commencer avec presque rien.
+
+Sur le chemin du retour, ils passèrent devant une boulangerie fermée.
+
+Dante reconnut la vitrine. Quelques semaines auparavant, il avait commandé des dizaines de pâtisseries à cet endroit.
+
+Le propriétaire avait accroché un mot pour remercier ses clients de leur compréhension. Il espérait rouvrir dès que les livraisons reprendraient.
+
+Dante ralentit.
+
+Il avait tout ce qu'il fallait pour retrouver le goût de ce qu'on vendait ici.
+
+Il ne pouvait pas, pour autant, faire rouvrir la boulangerie.
+
+***
+
+Un après-midi, Adam reçut un appel de Vera.
+
+Elias n'était pas chez lui. Elle avait emmené les enfants chercher de l'eau au point de distribution, et la file devenait de plus en plus agitée.
+
+Ils les rejoignirent.
+
+Une dispute avait éclaté entre plusieurs personnes. Un homme reprochait à Vera de garder sa place alors que son fils avait renversé un récipient. Lina tenait la manche de sa mère. Milo pleurait.
+
+— On s'en va, dit Dante.
+
+Vera secoua la tête.
+
+— Ça fait presque deux heures qu'on attend.
+
+L'homme qui venait de lui parler voulut prendre sa place. Il heurta Vera en passant.
+
+— Vous voyez pas qu'il y a des enfants ? dit Adam.
+
+— Occupe-toi de tes affaires.
+
+Dante s'interposa.
+
+Il sentit monter une colère disproportionnée. Cet homme ne ressemblait pas à Marcus. Il n'avait pas tué Elias. Pourtant, en voyant Lina reculer, Dante eut beaucoup de mal à se rappeler qu'il ne se trouvait pas dans la cour de leur ancien refuge.
+
+— Laisse-les tranquilles.
+
+L'homme lui répondit par une insulte.
+
+Dante ne recula pas.
+
+Deux personnes dans la file prirent alors la parole. L'une d'elles avait vu ce qui s'était passé et demanda à l'homme de cesser de bousculer les autres.
+
+Celui-ci finit par s'écarter.
+
+Dante aurait voulu lui en dire davantage.
+
+Adam lui toucha le bras.
+
+— Viens.
+
+Ils emmenèrent Vera et les enfants jusqu'à leur immeuble.
+
+— Et l'eau ? demanda Vera.
+
+— Je vais vous en apporter.
+
+— Tu peux en trouver ?
+
+— Oui.
+
+De retour à l'appartement d'Adam, Dante sortit de l'inventaire plusieurs packs d'eau. Adam l'aida à les transporter jusqu'à la famille.
+
+Vera les regarda déposer les bouteilles.
+
+— Vous êtes sûrs que vous en avez assez pour vous ?
+
+— Oui, répondit Dante.
+
+Elle s'assit près de la table.
+
+Milo s'était calmé. Lina lui expliquait qu'ils n'auraient plus besoin de refaire la queue aujourd'hui.
+
+Dante s'agenouilla près d'eux.
+
+— Ça vous dirait de passer quelques jours dans une maison avec un jardin ?
+
+Milo leva les yeux.
+
+— On pourra jouer dehors ?
+
+— Bien sûr.
+
+Vera regarda les enfants, puis Dante.
+
+— Il faut que j'en parle à Elias.
+
+— Parle-lui ce soir.
+
+Il se releva.
+
+— S'il te plaît.
+
+***
+
+Le lendemain, Elias vint voir la maison avec Vera et les enfants.
+
+Adam leur fit visiter les pièces. Lina et Milo coururent jusqu'aux arbres fruitiers dès qu'ils en eurent la permission.
+
+Elias examina les installations concernant l'eau et les travaux qui avaient été commencés.
+
+Il posa beaucoup de questions.
+
+Dante lui montra les documents des professionnels et les équipements qu'il avait pu faire installer. Il lui expliqua qu'il disposait également de matériel qu'il n'avait pas encore mis en service.
+
+— C'est pas terminé, dit Elias.
+
+— Je sais.
+
+— Mais il y a de bonnes possibilités ici.
+
+Il lui expliqua ce qui pourrait être remis en fonctionnement avec des interventions raisonnables, et ce qui demanderait plus de temps ou l'aide d'autres personnes.
+
+Dante l'écouta avec une attention qu'il n'aurait jamais accordée à un tel sujet avant la catastrophe.
+
+Elias finit par se tourner vers lui.
+
+— Pourquoi tu as fait tout ça ?
+
+— Pour ne pas être obligé de dépendre de ce qui se passe en ville.
+
+— Tu pensais vraiment que ça allait en arriver là ?
+
+Dante hésita.
+
+— J'avais peur que ça arrive.
+
+Dans le jardin, Adam avait trouvé un ballon. Il jouait avec les enfants, tandis que Vera faisait le tour des arbres.
+
+Elias observa sa famille.
+
+— Ils seraient bien ici.
+
+— Alors restez.
+
+— Il faudrait récupérer des affaires. Et je voudrais expliquer à Alex ce qu'on a commencé à faire dans l'immeuble.
+
+Dante sentit son cœur accélérer.
+
+— Tu peux le faire demain ?
+
+Elias sourit.
+
+— Tu lâches jamais, toi.
+
+— Non.
+
+Vera les rejoignit. Elle regarda son mari.
+
+— On pourrait essayer. Au moins le temps que les choses se calment.
+
+Elias prit quelques secondes pour répondre.
+
+— D'accord.
+
+Dante se retourna vers les enfants.
+
+Il avait imaginé cette scène des dizaines de fois. Il s'était demandé quels arguments employer, quelles promesses faire, comment les convaincre que leur vie était en danger.
+
+Au bout du compte, il avait suffi que Vera et Elias voient un endroit où leurs enfants pouvaient courir sans se faire bousculer pour quelques bouteilles d'eau.
+
+— Vous ne manquerez de rien, dit-il.
+
+Il s'aperçut seulement après avoir parlé qu'il venait de prendre un engagement considérable.
+
+Il n'en regretta pas un mot.
+
+***
+
+De retour en ville, Dante appela Martin.
+
+Il lui annonça qu'Elias et sa famille envisageaient de s'installer quelques jours à la maison. Il lui demanda de nouveau de venir.
+
+— Ma femme est partante, répondit Martin. C'est moi qui hésite encore.
+
+— Qu'est-ce qui te retient ?
+
+— Notre appartement. Nos affaires. Tu crois qu'on va retrouver tout ça en revenant ?
+
+Dante comprenait mieux que personne cette peur.
+
+— Je ne peux pas te le promettre. Mais tes enfants seront avec toi.
+
+Il y eut un long silence.
+
+— Il y aura vraiment assez de place ?
+
+— Oui. On se serrera s'il le faut.
+
+Martin lui demanda jusqu'à quand il pouvait réfléchir.
+
+— Demain matin, si possible. Je voudrais qu'on soit partis avant le soir.
+
+— D'accord. Je te rappelle.
+
+Dante raccrocha.
+
+Adam était assis dans le salon. Il avait préparé ses affaires. Il demanda à son frère s'ils avaient pensé aux besoins des enfants, au chauffage et aux couchages.
+
+— On en a assez pour commencer, répondit Dante. Il faudra s'organiser sur place.
+
+— Et si Martin ne vient pas ?
+
+Dante se laissa tomber sur une chaise.
+
+— Je vais encore essayer.
+
+— Et après ?
+
+Il ne répondit pas immédiatement.
+
+— Après, on part quand même.
+
+Adam hocha la tête.
+
+Il n'avait pas l'air satisfait. Mais il avait besoin de savoir qu'ils avaient fixé une limite.
+
+Dante aussi.
+
+***
+
+Le soir, Martin leur annonça qu'il viendrait avec sa famille.
+
+Adam eut un grand sourire.
+
+— Eh ben. Deux familles.
+
+Dante relut le message.
+
+Il pensa à Elias, à Martin, aux quatre enfants qui n'auraient peut-être jamais à connaître les épreuves dont il se souvenait.
+
+Pendant un instant, il se sentit plus riche qu'au jour où son gain avait été versé.
+
+Il aurait dû se réjouir sans réserve.
+
+Pourtant, un autre nom lui revint.
+
+Marcus Vale.
+
+Il avait prononcé ce nom devant Adam quelques jours auparavant. Il l'avait écrit dans ses notes, à côté de celui de Victor.
+
+Depuis son retour, il avait passé presque tout son temps à préparer leur survie. Il s'était dit qu'il réfléchirait au reste lorsqu'il aurait mis ses proches à l'abri.
+
+Ce moment approchait.
+
+— Adam.
+
+— Quoi ?
+
+— Tu te souviens des deux hommes dont je t'ai parlé ?
+
+Le sourire de son frère disparut.
+
+— Victor et Marcus ?
+
+— Oui.
+
+Adam attendit.
+
+— On va partir, reprit Dante. Et eux, ils vont rester ici.
+
+— Tu sais où ils sont ?
+
+— Non.
+
+Il regarda la fenêtre. La lumière des immeubles voisins s'éteignait par intermittence.
+
+Il imaginait Victor entouré de gens qui auraient besoin de lui. Marcus capable de recommencer ce qu'il avait fait.
+
+— Si on part, on les laisse faire ?
+
+Adam s'adossa au canapé.
+
+— Tu veux faire quoi, exactement ?
+
+Dante ne répondit pas.
+
+— Tu veux les empêcher de faire du mal aux gens, ou tu veux leur faire payer ce qu'ils t'ont fait ?
+
+Dante ouvrit la bouche, puis la referma.
+
+Il pensa à Elias vivant dans le jardin, à Martin qui venait d'accepter de partir. Il pensa aussi à la cour, au sang et à la voix d'Adam.
+
+— Les deux, dit-il.
+
+Adam baissa les yeux.
+
+— Ils ont déjà fait quelque chose, cette fois ?
+
+— Je sais pas.
+
+— Et tu voudrais rester pour eux ?
+
+Dante regarda son frère.
+
+Il avait enfin obtenu ce pour quoi il s'était battu depuis le premier jour de son retour.
+
+Les gens qu'il voulait protéger allaient le suivre.
+
+Il ne lui restait plus qu'à partir.
+
+Pourtant, à l'idée de quitter cette ville sans avoir rien fait contre Victor et Marcus, il éprouvait une colère qu'il ne parvenait pas à ignorer.
+
+— Je ne sais pas, répondit-il.
+
+Adam ne lui demanda rien de plus.
+
+Les affaires étaient prêtes près de la porte.
+
+Dante regarda longtemps les deux noms sur son téléphone.
