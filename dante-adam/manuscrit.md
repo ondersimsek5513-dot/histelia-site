@@ -6485,3 +6485,455 @@ Il savait désormais qu'un homme pouvait recevoir une force qu'il n'avait jamais
 Il venait lui-même de transmettre une telle capacité.
 
 Et il se demandait qui avait donné la sienne à Marcus.
+
+## Tome 1 — Chapitre 14 : Les graines de l'avenir
+
+— Essaie celui-là.
+
+Elias tourna le robinet.
+
+Un filet d'eau s'écoula dans l'évier, puis le débit augmenta jusqu'à devenir presque régulier.
+
+Dante passa ses mains sous le jet.
+
+— Et dans les autres bâtiments ?
+
+— Ça fonctionne aussi. Pour l'instant, on garde l'eau destinée à boire à part, le temps de terminer le traitement et les contrôles.
+
+Adrian, qui tenait encore un tournevis, désigna le mur.
+
+— J'ai terminé le raccordement des nouveaux logements hier. Ils auront de la lumière ce soir.
+
+Dante sourit.
+
+Dix jours s'étaient écoulés depuis le sauvetage de la résidence. Les deux hommes avaient travaillé avec Leon pour remettre en service plusieurs installations. Soren avait fabriqué les pièces manquantes et Mila avait adapté une partie des commandes électriques.
+
+Le groupe électrogène restait nécessaire. Adrian avait toutefois commencé à installer les panneaux solaires que Dante avait achetés avant l'effondrement. Ils ne suffiraient pas à faire tourner les grosses machines de l'atelier, mais ils permettraient de réduire leur consommation de carburant.
+
+Dans la maison, un rire retentit.
+
+Finn et Milo se disputaient une voiture miniature que Soren leur avait réparée.
+
+Dante traversa la cour.
+
+Il aperçut Maya et Helena derrière les fenêtres de leur atelier. Sur une table étaient empilés des vêtements, des rideaux et plusieurs sacs qu'elles avaient fabriqués à partir de tissus récupérés.
+
+Plus loin, Nathan faisait courir un groupe de personnes autour des bâtiments.
+
+Owen était en tête, suivi de Liam. Simon attendait près du portail.
+
+Quatre autres volontaires venaient de rejoindre leur entraînement : Iris, Tess, Felix et Adrian. Ce dernier participait lorsqu'il pouvait se libérer de l'atelier.
+
+Nathan aperçut Dante et leva la main.
+
+— Tu veux les voir ?
+
+Il siffla la fin de l'exercice.
+
+— On est huit avec moi, maintenant. Owen, Simon et Liam savent assurer les rondes et m'accompagner si nécessaire. Les quatre autres viennent de commencer.
+
+— Et les ateliers ?
+
+— Simon continue d'y travailler. Pareil pour Adrian. Je ne vais pas te prendre tous tes techniciens.
+
+Nathan observa ses nouvelles recrues.
+
+— Pour le moment, je veux surtout que tout le monde soit capable de défendre cet endroit si on est dehors. Plus tard, j'aimerais avoir deux groupes distincts. Ceux qui restent ici et ceux qui m'accompagnent.
+
+— Tu penses pouvoir en trouver davantage ?
+
+— Avec trente personnes, on va vite manquer de volontaires. Mais oui, à mesure qu'on grandira.
+
+Owen lui tendit une caisse d'outils qu'il fallait rapporter à l'atelier.
+
+Nathan la prit d'une main.
+
+Dante remarqua la facilité du geste.
+
+— Tu maîtrises mieux ta capacité ?
+
+— Je commence à comprendre comment l'activer. Si j'en abuse, j'ai les bras qui tremblent pendant un moment.
+
+Il reposa la caisse devant la porte.
+
+— Et je préférerais ne pas avoir à m'en servir pour transporter les affaires de Leon toute la journée.
+
+Dante rit.
+
+Une notification apparut tandis qu'il retournait vers la maison.
+
+[Installation de six nouveaux résidents confirmée.]
+
+[Population du refuge : 30.]
+
+[Récompense : 300 CR.]
+
+[Crédits disponibles : 500 CR.]
+
+Henrik, dont l'état s'était stabilisé, demeurait dans la pièce de soins. Il parlait encore de retourner chez lui lorsqu'il aurait suffisamment récupéré. Adam n'avait pas cherché à le faire changer d'avis.
+
+Dante ouvrit la boutique.
+
+Il se souvenait d'une compétence qu'il avait hésité à acheter quelques semaines auparavant.
+
+Cette fois, il ne passa pas à la rubrique suivante.
+
+[Croissance accélérée des cultures — 400 CR.]
+
+[Acquisition confirmée.]
+
+[Crédits restants : 100 CR.]
+
+La représentation du territoire se déploya devant lui.
+
+[Veuillez désigner une surface cultivée compatible.]
+
+Dante sélectionna le rectangle de terre derrière la grange, où Vera et plusieurs habitants avaient déjà commencé à semer des légumes.
+
+[Activation possible après préparation du sol et mise en culture.]
+
+Il se dirigea vers le potager.
+
+Vera était accroupie devant une rangée de jeunes pousses. Selene retirait des pierres d'une parcelle voisine.
+
+— Ça avance ? demanda Dante.
+
+— On se débrouille. Mais si tu veux nourrir trente personnes avec ça, il faudra un peu plus que nos trois rangées de salades.
+
+Il examina les semis.
+
+Dans son inventaire, il possédait suffisamment de nourriture pour tenir longtemps. Il avait aussi acheté des graines, des outils, des engrais et du matériel de jardinage.
+
+Mais il ne savait pas organiser une exploitation agricole.
+
+Il ne savait pas non plus combien de terres seraient nécessaires lorsque leur population aurait doublé.
+
+— Vous connaissez quelqu'un qui sait vraiment faire pousser tout ça ?
+
+Selene se redressa.
+
+— Pas ici. Mais Liam m'a parlé de fermes à l'ouest. Il passait par là pour aller voir sa sœur.
+
+Dante regarda les terres au-delà de la clôture.
+
+Il avait accumulé de quoi survivre à la faim.
+
+Il était temps d'apprendre à produire de quoi ne plus la craindre.
+
+***
+
+Adam avait disposé des boîtes de médicaments sur la table lorsqu'il entendit Dante entrer.
+
+Erin prenait des notes à côté de lui. Avant l'effondrement, elle avait travaillé dans un cabinet dentaire. Elle n'était pas infirmière, mais elle connaissait une partie du matériel et savait accueillir les patients.
+
+Tess apprenait à les assister en dehors des périodes où Nathan avait besoin d'elle.
+
+— Je vais aller voir Alex demain, annonça Adam.
+
+Dante s'arrêta.
+
+— Il y a un problème ?
+
+— Il a plusieurs personnes malades chez lui. Rien ne dit que ce soit grave. Mais il y a sûrement d'autres gens qui n'osent plus sortir pour chercher des soins.
+
+— Tu veux que je vienne ?
+
+— Non. J'en ai parlé à Nathan. Owen et Liam m'accompagneront.
+
+Dante regarda les sacs que son frère avait préparés.
+
+— Tu as pensé à tout ?
+
+— C'est ce que j'essaie de faire depuis ce matin.
+
+Adam referma une trousse.
+
+— J'aimerais trouver d'autres soignants. Des gens qui pourront prendre le relais là-bas. Je ne veux pas que les malades soient obligés de venir jusqu'ici pour chaque problème.
+
+Dante hocha la tête.
+
+Dans sa première vie, ils avaient parcouru plusieurs quartiers pour trouver des médicaments. Il se souvenait de la frustration d'Adam, chaque fois qu'il savait ce dont quelqu'un avait besoin sans pouvoir le lui procurer.
+
+Cette fois, son frère disposait de réserves et d'une capacité que personne n'aurait pu lui offrir autrefois.
+
+Il n'avait plus à attendre que Dante décide de les employer.
+
+— Prends ce dont tu as besoin, dit-il.
+
+Adam sourit.
+
+— J'ai déjà demandé à Martin.
+
+***
+
+Le lendemain, Dante quitta le refuge avec Elias et Leon.
+
+Liam leur avait dessiné un itinéraire vers des exploitations agricoles, de l'autre côté d'une petite agglomération. Dante avait repéré plusieurs bâtiments sur les cartes qu'il avait sauvegardées avant la disparition d'Internet.
+
+Les premières fermes qu'ils trouvèrent étaient désertes.
+
+Dans l'une d'elles, la porte du hangar pendait de travers. Il restait un tracteur privé de sa batterie et plusieurs outils rouillés. Leon récupéra quelques pièces abandonnées avec l'aide de Dante.
+
+Plus loin, ils découvrirent des champs dont les cultures n'avaient manifestement pas été entretenues depuis plusieurs semaines.
+
+Elias ralentit devant une longue serre.
+
+— Regarde.
+
+Des traces récentes de roues traversaient la boue.
+
+Une silhouette apparut entre les bâtiments. L'homme leur fit signe de s'arrêter.
+
+Dante gara la voiture.
+
+— Bonjour. On cherche des agriculteurs.
+
+— Pour quoi faire ?
+
+L'homme était accompagné d'une femme qui les observait depuis le hangar. Dante activa brièvement sa perception.
+
+Aucune hostilité détectée chez les deux. Il referma l'interface.
+
+— On a une communauté à quelques kilomètres d'ici. On essaie de produire notre nourriture. On aurait besoin de conseils et de matériel.
+
+L'homme regarda Elias, puis Leon.
+
+— Vous êtes les premiers à venir nous demander des conseils.
+
+— Les autres voulaient quoi ?
+
+— Manger.
+
+La femme s'approcha.
+
+— Moi, c'est Nora. Et lui, c'est Magnus.
+
+Magnus leur expliqua que trois familles vivaient encore sur les terres. Elles avaient regroupé une partie de leur matériel et de leurs animaux, mais les réserves de carburant diminuaient.
+
+— On pourrait continuer à travailler, dit-il. Seulement, il nous manque des choses qu'on commandait avant. Et maintenant, personne ne livre.
+
+Il les conduisit jusqu'à un bâtiment où une pompe était démontée.
+
+Elias s'accroupit.
+
+Leon examina l'installation à son tour.
+
+— Vous avez gardé les anciennes pièces ?
+
+Magnus lui montra une caisse.
+
+— Tout est là.
+
+Leon fouilla un instant, puis sortit son téléphone. Il prit des photographies et nota plusieurs dimensions.
+
+— On a de quoi reproduire une partie de ça à l'atelier. Il faudra voir ce qui est récupérable sur le moteur.
+
+Magnus le dévisagea.
+
+— Vous avez un atelier qui fonctionne ?
+
+— Depuis peu, répondit Leon.
+
+L'homme les regarda avec un intérêt nouveau.
+
+Nora fit visiter les cultures à Dante. Elle lui montra des légumes qu'ils espéraient encore pouvoir récolter et des serres dont certaines étaient inutilisées. Derrière une clôture, plusieurs poules picoraient.
+
+— Celles-là, on a réussi à les garder, dit-elle. Mais on ne sait pas combien de temps on pourra continuer comme avant.
+
+Dante posa quelques questions sur l'alimentation des animaux, les semences et les surfaces cultivables.
+
+Nora lui répondit longuement, parfois en riant de son ignorance.
+
+— Vous pensiez qu'il suffisait de mettre une graine en terre ?
+
+— J'espérais que ce serait un peu plus simple.
+
+Elle sourit.
+
+— Venez quelques jours travailler avec nous, et vous changerez d'avis.
+
+Dante songea à sa nouvelle compétence.
+
+Il aurait aimé savoir jusqu'à quel point elle pourrait modifier le rendement de ces terres. Mais elles ne faisaient pas partie de son territoire, et il ne voulait ni imposer ses conditions ni dévoiler ce qu'il possédait.
+
+— On pourrait vous fournir du matériel, proposa-t-il. Des pièces pour les machines, des outils, quelques réserves de carburant. En échange, j'aimerais que vous nous aidiez à démarrer notre propre production.
+
+Magnus croisa les bras.
+
+— Vous voulez qu'on vienne habiter chez vous ?
+
+— Non. Pas si vous n'en avez pas envie.
+
+Il désigna les champs.
+
+— Vous savez faire des choses que nous ne savons pas faire. Nous avons des équipements dont vous avez besoin. Autant travailler ensemble.
+
+Nora échangea un regard avec Magnus.
+
+— Et vous payez avec quoi ?
+
+— Avec ce qui vous sera utile.
+
+Pour la première fois depuis leur arrivée, Magnus sourit franchement.
+
+— Alors on peut discuter.
+
+Ils passèrent une partie de l'après-midi à examiner les installations. Elias identifia une autre réparation possible sur le réseau d'eau de la ferme. Leon demanda à Magnus de conserver les pièces démontées jusqu'à son retour.
+
+Nora prépara plusieurs sachets de semences et dressa une liste des équipements nécessaires pour aménager les terres du refuge. Elle proposa de venir elle-même expliquer les premiers travaux.
+
+Dante accepta.
+
+Ils convinrent aussi de l'achat futur d'une partie de leur production, lorsque les récoltes le permettraient, ainsi que de quelques volailles une fois qu'un enclos adapté serait prêt.
+
+Avant de repartir, Dante alla chercher dans son véhicule une caisse de produits courants, dont plusieurs étaient devenus difficiles à trouver.
+
+Nora la posa sur le banc de l'entrée.
+
+Elle y découvrit du savon, des produits d'hygiène et quelques aliments.
+
+— Vous en avez encore beaucoup, de tout ça ?
+
+— De quoi commencer.
+
+Magnus lui tendit la main.
+
+— Revenez quand vous voulez.
+
+Dante la serra.
+
+Il venait de quitter une communauté sans emmener personne avec lui.
+
+Pourtant, en remontant dans sa voiture, il eut le sentiment d'avoir agrandi quelque chose.
+
+***
+
+Le retour d'Adam précéda le leur de quelques heures.
+
+Son frère était assis dans la cour, une tasse à la main. Owen et Liam déchargeaient le véhicule.
+
+— Alors ? demanda Dante.
+
+— J'ai trouvé une ancienne aide-soignante, Leona. Elle s'occupe déjà de plusieurs personnes dans l'immeuble d'Alex. Elle connaît aussi un pharmacien qui est toujours dans le quartier.
+
+Adam posa sa tasse.
+
+— On a pu examiner une dizaine de personnes. Il faudra y retourner. Leona aimerait avoir de quoi faire davantage sur place.
+
+— Tu comptes l'amener ici ?
+
+— Elle préfère rester avec sa famille. Je vais voir ce qu'on peut lui fournir.
+
+Dante acquiesça.
+
+Owen passa près d'eux en portant un sac.
+
+— La prochaine fois, c'est moi qui conduis, dit-il.
+
+— Tu peux toujours rêver, répondit Adam.
+
+Liam éclata de rire.
+
+Nathan les rejoignit. Il demanda à ses hommes de lui raconter la sortie et de lui signaler les difficultés rencontrées. Dante les laissa discuter.
+
+Le soir, Martin étala quelques feuilles sur la table de la cuisine.
+
+Elias lui expliqua ce qu'il fallait préparer pour les agriculteurs. Leon dressa la liste des pièces à fabriquer. Helena proposa de confectionner des sacs destinés aux récoltes.
+
+Adam, de son côté, demanda qu'une partie du prochain chargement soit réservée à Leona.
+
+Les échanges durèrent une vingtaine de minutes.
+
+Dante intervint peu.
+
+Il regardait des personnes qui, quelques semaines auparavant, ne se connaissaient pas, organiser des projets auxquels il n'avait même pas pensé.
+
+Une fois la réunion terminée, il rejoignit Adam dans le potager.
+
+— Regarde ça.
+
+Il ouvrit la représentation du territoire et lui montra la parcelle.
+
+[Surface cultivée compatible détectée.]
+
+[Croissance accélérée des cultures — activation autorisée.]
+
+Dante confirma.
+
+[Effet actif sur la surface sélectionnée.]
+
+Rien ne jaillit de la terre.
+
+Les petites pousses avaient exactement la même apparence qu'une seconde auparavant.
+
+Adam se pencha.
+
+— Je m'attendais à voir une tomate.
+
+— Moi aussi.
+
+Ils rirent.
+
+Dante consulta la description. L'effet serait progressif et dépendrait toujours des conditions de culture. Il pouvait suivre l'état de la parcelle, mais il n'avait encore aucune estimation fiable du temps qu'il leur ferait gagner.
+
+— On verra bien, dit-il.
+
+***
+
+Deux jours plus tard, Nora vint au refuge.
+
+Elle passa la matinée avec Vera et Selene, leur expliqua comment organiser les cultures et corrigea plusieurs erreurs de préparation du sol. Elle fut surtout impressionnée par le réseau d'eau qu'Elias avait aménagé.
+
+Magnus, qui l'avait accompagnée, découvrit l'atelier.
+
+Leon lui présenta une pièce qu'ils venaient de terminer. L'agriculteur la tourna entre ses doigts.
+
+— Si ça correspond, on pourra remettre la pompe en état.
+
+— Je viens avec vous demain pour vérifier, répondit Leon.
+
+Ils poursuivirent leur visite.
+
+Au moment de partir, Nora s'arrêta devant Dante.
+
+— Au fait, il y a quelqu'un que vous devriez peut-être rencontrer.
+
+— Un autre agriculteur ?
+
+— Non. Un marchand. On a réussi à lui acheter des pièces et des médicaments il y a quelques jours.
+
+— Il en a encore ?
+
+— Apparemment. Et des choses qu'on ne trouve plus nulle part. Je lui ai demandé un article qu'il n'avait pas. Il me l'a rapporté deux jours après.
+
+Dante se retourna vers elle.
+
+— Où est-ce qu'il les trouve ?
+
+— Aucune idée. Il vient régulièrement dans une petite localité, près de l'ancienne gare de marchandises. Il accepte presque tout ce qui peut servir à quelqu'un.
+
+Nora leur donna le nom de la localité.
+
+Dante le nota.
+
+Dans sa première vie, il n'avait jamais entendu parler d'un homme capable de fournir des marchandises de cette manière.
+
+Il pensa à Rowan et à la barrière qui était apparue devant lui au complexe industriel.
+
+Il se demanda combien d'autres personnes avaient reçu un système.
+
+Nora remonta dans le véhicule d'Magnus.
+
+Dante les regarda s'éloigner, puis ouvrit son inventaire.
+
+Il disposait de réserves que beaucoup auraient été prêts à échanger contre ce qui leur manquait. Jusqu'ici, il avait surtout envisagé de les conserver ou de les distribuer.
+
+Il n'avait pas imaginé qu'elles pourraient également lui permettre de développer des relations avec des communautés entières.
+
+Derrière lui, Nathan appelait ses recrues.
+
+Dans l'atelier, les machines venaient de redémarrer.
+
+Dante referma l'interface et se dirigea vers la maison.
+
+— Adam ! J'ai quelque chose à te raconter.
