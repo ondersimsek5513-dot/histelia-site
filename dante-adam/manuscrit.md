@@ -8385,3 +8385,385 @@ Il éclata de rire.
 Dante sentit son bras trembler.
 
 Il n'avait détourné qu'une seule attaque.
+
+## Tome 1 — Chapitre 19 : Deux fronts
+
+Darius ramena son épée devant lui.
+
+— Et toi, qu'est-ce que tu sais faire ?
+
+Dante ne répondit pas.
+
+Rowan fit signe aux deux Sentinelles de reculer. L'une d'elles avait du mal à maintenir son bras levé.
+
+— Occupez-vous des blessés.
+
+Darius s'élança.
+
+Une protection apparut devant Rowan. Dante concentra son pouvoir sur la lame qui venait à leur rencontre.
+
+L'épée glissa sur le bord du bouclier.
+
+Rowan profita de l'ouverture pour libérer une impulsion lumineuse. Darius fut repoussé si violemment qu'il dut poser un genou à terre.
+
+Felix laissa échapper un cri de satisfaction.
+
+Dante n'eut pas le temps de partager son enthousiasme.
+
+Darius se releva.
+
+Du sang coulait le long de sa tempe. Il essuya son visage du revers de la main et contempla ses doigts.
+
+— Ça faisait longtemps.
+
+Il souriait toujours.
+
+Rowan forma une nouvelle protection. La lueur de son pouvoir était désormais plus faible que lors de la première frappe de Darius.
+
+— On ne va pas tenir éternellement, dit-il.
+
+— Il faut gagner du temps.
+
+Dante jeta un regard vers les bâtiments.
+
+D'autres civils rejoignaient le local du portail. Il devait retourner leur donner accès au refuge.
+
+Darius remarqua son hésitation.
+
+— Tu as quelque chose de plus important à faire ?
+
+Il abattit son épée.
+
+Dante disparut.
+
+Il réapparut quelques mètres plus loin, tandis que la chaussée se fendait à l'endroit qu'il venait de quitter.
+
+Darius écarquilla les yeux.
+
+— Intéressant.
+
+Rowan se plaça entre lui et Dante.
+
+Cette fois, le choc traversa sa protection. Rowan fut projeté au sol.
+
+Dante se précipita vers lui.
+
+— Qu'est-ce qui se passe ?
+
+— Plus je lui résiste, plus ses coups deviennent puissants.
+
+Darius leva son arme. Les fissures rouges s'étendaient désormais presque jusqu'à sa garde.
+
+— Tu commences à comprendre, Rowan.
+
+***
+
+Au refuge, une voix s'éleva devant l'enceinte.
+
+— On vient de la part de Victor !
+
+Nathan regarda Simon.
+
+Les inconnus exigeaient de parler au responsable de la communauté. Ils prétendaient que les ressources échangées au marché devaient désormais être déclarées à leur organisation.
+
+— Vous allez repartir, répondit Nathan.
+
+L'homme qui avait pris la parole eut un rire.
+
+— Vous êtes combien, là-dedans ?
+
+Nathan ne répondit pas.
+
+Un premier coup de feu retentit.
+
+Plusieurs habitants crièrent avant que Vera ne leur demande de poursuivre vers les abris.
+
+Nathan vit apparaître de nouveaux signaux sur le panneau de surveillance.
+
+Les mines spatiales venaient de reconnaître des signatures hostiles.
+
+Une lumière bleue jaillit dans le territoire protégé. Deux hommes furent projetés au sol par une force invisible. Un troisième abandonna son arme en reculant.
+
+— Mais c'est quoi, ça ? cria l'un d'eux.
+
+Les assaillants ouvrirent le feu contre les défenseurs et les installations.
+
+Les murs renforcés supportèrent des impacts qui auraient gravement endommagé une enceinte ordinaire.
+
+Liam regarda les marques laissées sur la maçonnerie.
+
+— Ça tient !
+
+Nathan aurait voulu éprouver le même soulagement.
+
+Une nouvelle alerte venait d'apparaître. Plusieurs des inconnus étaient toujours en état de combattre.
+
+Il appela ses hommes.
+
+Ils avaient répété ensemble les décisions à prendre en cas d'intrusion. Pour autant, aucun d'entre eux n'avait encore vécu une attaque contre leur propre maison.
+
+Simon avait le visage pâle.
+
+— Les enfants sont à l'abri, dit Nathan. On s'occupe du reste.
+
+***
+
+Adam reçut une femme dont le bras était couvert de poussière et de sang.
+
+— Mon fils est encore là-bas.
+
+Erin lui demanda son prénom et celui de l'enfant.
+
+Une autre famille sortit du portail.
+
+Puis un homme soutenu par deux personnes.
+
+Le refuge accueillait des gens qui, quelques minutes auparavant, ignoraient jusqu'à son existence.
+
+Martin tenta de les compter. Il finit par demander à Eva de reprendre la liste avec lui.
+
+Un bruit violent leur parvint de l'extérieur.
+
+La femme blessée se redressa.
+
+— Ils sont ici aussi ?
+
+Adam lui posa la main sur l'épaule.
+
+— Nathan s'occupe de la défense. Venez avec moi.
+
+Il la conduisit vers l'un des abris aménagés par Elias. Des habitants avaient déjà apporté des couvertures et de l'eau. Helena s'occupait d'un enfant qui pleurait sans réussir à expliquer où se trouvaient ses parents.
+
+Adam examina rapidement la blessure de la femme. Son pouvoir lui permit d'écarter une atteinte plus grave qu'il avait redoutée.
+
+Il la confia à Erin.
+
+— Je vais faire venir ton fils, annonça une voix derrière eux.
+
+C'était Leon, qui venait de retraverser le portail.
+
+La femme lui donna le prénom de l'enfant.
+
+Leon repartit.
+
+Adam pensa à Dante.
+
+Il ignorait ce qui se passait exactement de l'autre côté. Mais le nombre de blessés augmentait.
+
+Il retourna chercher du matériel.
+
+***
+
+Dante n'avait plus la force de détourner chacune des attaques de Darius.
+
+Il essaya de se déplacer de nouveau. La douleur qui lui traversa la tête l'obligea à interrompre son effort.
+
+Rowan lui cria de reculer.
+
+Une lueur protectrice enveloppa le bras de Rowan, puis se concentra devant lui. Darius frappa. Rowan résista quelques secondes avant de perdre sa protection.
+
+Silas surgit à leurs côtés.
+
+Son corps était entouré d'une lumière blanche. Il repoussa un homme qui tentait de rejoindre Darius, puis aida Rowan à se dégager.
+
+— Les autres ont réussi à faire sortir presque tout le monde !
+
+Dante regarda Felix.
+
+— Retourne au portail. Dis à Owen que j'arrive.
+
+Le jeune homme hésita.
+
+— Et vous ?
+
+— Va !
+
+Darius laissa échapper un soupir.
+
+— Tu vas encore partir, Rowan ?
+
+— Tu veux quoi, exactement ?
+
+— Ce que tu me prends depuis deux semaines. Et que tu arrêtes de te mettre en travers de mon chemin.
+
+Rowan serra les poings.
+
+— Alors on risque de se revoir souvent.
+
+Darius s'avança.
+
+Les deux hommes entrèrent de nouveau en collision.
+
+Rowan libéra toute la force dont il disposait encore. Dante, qui avait attendu de pouvoir mobiliser son pouvoir une dernière fois, perturba le mouvement de l'épée.
+
+La protection de Rowan éclata.
+
+Darius perdit l'équilibre sous la contre-impulsion et heurta violemment une structure déjà endommagée.
+
+Il se releva en grimaçant.
+
+Cette fois, il ne riait plus.
+
+Son manteau était déchiré et sa main gauche tremblait. Il tenait toujours son épée, mais la lumière de la lame avait diminué.
+
+Un de ses hommes l'appela. Plusieurs de leurs compagnons avaient cessé de combattre.
+
+Darius considéra Rowan, puis Dante.
+
+Dante tenta de rester debout malgré ses jambes qui ne répondaient presque plus.
+
+Il savait qu'il ne pourrait pas reproduire ce qu'il venait de faire.
+
+Darius fit un pas.
+
+Rowan leva son bras.
+
+Aucune protection n'apparut.
+
+Il y eut un silence.
+
+— La prochaine fois, dit Darius, je veux voir ce que vous aurez appris.
+
+Il abaissa son épée et s'éloigna avec les hommes qui pouvaient encore le suivre.
+
+Rowan attendit de ne plus le voir avant de s'asseoir.
+
+— On a gagné ? demanda Silas.
+
+Rowan regarda les bâtiments endommagés, les soldats blessés et la poussière qui flottait au-dessus de la cour.
+
+— Non.
+
+***
+
+Au refuge, les assaillants venaient de comprendre qu'ils ne parviendraient pas à franchir les défenses.
+
+Les mines spatiales avaient perdu une partie de leur lumière. Plusieurs étaient désormais inactives.
+
+Nathan en constata les limites sur le panneau.
+
+Il faudrait que Dante revienne pour les réactiver.
+
+Mais les hommes de Victor n'avaient plus envie de poursuivre.
+
+Les derniers échanges de tirs cessèrent. Plusieurs assaillants prirent la fuite. Deux blessés parmi les assaillants étaient restés sur place.
+
+Nathan demanda à Simon de vérifier que la menace s'éloignait.
+
+Liam s'approcha de lui. Il tenait son bras contre sa poitrine.
+
+— Ça va ? demanda Nathan.
+
+— Je crois que je vais avoir besoin d'Adam.
+
+Nathan le confia aux soins d'Erin, puis fit venir les deux assaillants blessés qui avaient abandonné leurs armes.
+
+L'un d'eux répétait qu'il n'avait pas voulu rester.
+
+— Pourquoi vous êtes venus ? demanda Nathan.
+
+— On devait savoir qui vous fournissait. Au marché, des gens nous ont parlé de vos ateliers. Un type nous a indiqué la propriété.
+
+— Victor vous a envoyés ?
+
+L'homme acquiesça.
+
+— On était censés regarder. Mais le chef voulait rentrer et repartir avec quelque chose.
+
+Nathan regarda les dégâts.
+
+— Et vous comptiez lui rapporter quoi ?
+
+L'homme baissa la tête.
+
+Nathan demanda qu'on fasse examiner leurs blessures.
+
+Il ne savait pas encore ce que Dante déciderait de faire d'eux.
+
+Mais il ne comptait pas laisser des hommes mourir devant leur maison simplement parce qu'ils avaient perdu.
+
+***
+
+La nuit commençait à tomber sur la base de Rowan lorsque Dante retourna au local du portail.
+
+Il autorisa les dernières familles qui souhaitaient partir ainsi que plusieurs blessés dont l'état nécessitait des soins supplémentaires.
+
+Leon avait retrouvé le fils de la femme blessée. L'enfant avait été recueilli par Kira avec d'autres personnes sorties du gymnase.
+
+Owen et Felix restèrent auprès de Dante jusqu'à la fin des départs.
+
+Rowan les rejoignit.
+
+— On a perdu un homme, dit-il.
+
+Dante regarda son visage.
+
+— Tu viens avec nous ?
+
+— Non. Il reste du monde ici. Je vais voir ce qu'on peut sauver.
+
+Dante lui tendit la main.
+
+— Le portail reste disponible. On va vous aider.
+
+Rowan la serra.
+
+— Je sais.
+
+Il regarda la lumière bleue.
+
+— Sans ça, je ne sais pas comment on aurait fait.
+
+***
+
+Lorsque Dante retrouva Adam, son frère lui demanda de s'asseoir immédiatement.
+
+— Nathan ? demanda Dante.
+
+— Il va bien. Il a repoussé les hommes de Victor.
+
+Dante releva les yeux.
+
+— Victor ?
+
+Adam acquiesça.
+
+Il lui montra Liam, dont le bras avait été soigné, puis reprit son examen.
+
+— Et toi, tu as failli faire quoi ?
+
+Dante eut un rire douloureux.
+
+— Me faire tuer.
+
+Martin entra avec ses feuilles.
+
+Soixante-quatre civils et cinq combattants blessés de Rowan étaient arrivés au refuge. Avec le retour de Dante et de ses trois compagnons, cent quinze résidents et évacués se trouvaient désormais sur la propriété, sans compter les deux assaillants retenus.
+
+Toutes ne comptaient pas y rester.
+
+Mais ce soir, il fallait les nourrir, les soigner et leur trouver un endroit où dormir.
+
+Nathan apparut à la porte.
+
+Dante se leva malgré les protestations d'Adam.
+
+— Merci.
+
+Nathan secoua la tête.
+
+— C'était pas moi tout seul.
+
+Il lui raconta ce qu'il avait vu des nouvelles défenses.
+
+Dante avait passé des semaines à chercher comment rendre son pouvoir plus efficace au combat. Quelques heures auparavant, il avait cru mourir devant un homme que deux détenteurs ne parvenaient pas à arrêter.
+
+Pendant ce temps, six de ses défenseurs avaient protégé leur communauté.
+
+Il regarda Adam, qui avait déjà repris ses soins.
+
+Puis Martin, Nathan et les habitants qui s'occupaient des familles.
+
+Il avait enfin construit quelque chose qui pouvait tenir debout sans lui.
+
+Pourtant, il n'avait jamais été aussi conscient de tout ce qu'il risquait de perdre.
