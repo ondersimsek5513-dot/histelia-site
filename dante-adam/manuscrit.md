@@ -5412,7 +5412,7 @@ Sa balise vibra.
 
 Un second message suivit.
 
-[Ils ont fermé la distribution. Ils demandent aux habitants qui était avec l'homme qui a tué Marcus. La mère qu'on a fait sortir a bien fait de partir avec vous.]
+[Ils ont fermé la distribution. Ils demandent aux habitants qui était avec l'homme qui a tué Marcus. Le couple qu'on a fait sortir a bien fait de partir avec vous.]
 
 Dante relut le message.
 
@@ -6856,7 +6856,7 @@ Dante serra les dents.
 
 — Ils ont parlé de Victor. Je ne sais pas si c'était vrai.
 
-Adam posa ses deux mains sur la table.
+Adam regarda ses mains.
 
 — Ce qui m'inquiète, c'est la prochaine fois. Je ne veux pas que les patients aient à choisir entre aller se faire soigner et risquer de perdre leurs affaires.
 
@@ -7694,7 +7694,7 @@ Oscar ressortit son carnet et ouvrit une page barrée de plusieurs traits.
 
 Dante regarda les lignes rayées.
 
-Dante avait imaginé qu'avec le marchand et les portails, les approvisionnements deviendraient beaucoup plus simples.
+Il avait imaginé qu'avec le marchand et les portails, les approvisionnements deviendraient beaucoup plus simples.
 
 Oscar pouvait obtenir des marchandises que personne d'autre ne trouvait. Dante pouvait les transporter en un instant. Cela ne changeait rien au sort d'un fournisseur dont les réserves venaient d'être confisquées.
 
