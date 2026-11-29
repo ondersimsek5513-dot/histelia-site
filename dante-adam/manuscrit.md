@@ -4313,3 +4313,657 @@ Il n'avait aucune idée de ce qu'il découvrirait en retournant là-bas.
 Mais il savait désormais ce qu'il voulait faire de cet endroit.
 
 Et pour la première fois, cela lui paraissait possible.
+
+## Tome 1 — Chapitre 10 : Le premier affrontement
+
+— Tu crois qu'ils sont encore nombreux dans l'immeuble ?
+
+Dante ralentit devant une voiture abandonnée en travers de la rue.
+
+— On va le savoir.
+
+Ils avaient quitté le refuge peu après le lever du jour. Elias avait préparé deux caisses de matériel pour Alex, accompagnées de quelques dessins suffisamment précis pour que le gardien puisse poursuivre les travaux sans lui.
+
+Plus ils approchaient de leur ancien quartier, moins Dante reconnaissait les rues.
+
+Des commerces avaient été vidés. Devant une pharmacie, quelqu'un avait écrit sur un morceau de carton qu'il n'y avait plus rien à prendre.
+
+Il y avait pourtant encore du monde dehors.
+
+Une femme poussait une poussette remplie de bouteilles vides. Deux hommes transportaient un meuble sur un chariot de supermarché. Un peu plus loin, des habitants avaient installé des chaises devant leur immeuble.
+
+La ville n'était pas morte.
+
+Elle apprenait à vivre autrement.
+
+Dante aperçut Alex devant la porte de son ancienne résidence.
+
+Le gardien mit quelques secondes à les reconnaître.
+
+— Ah, vous êtes venus !
+
+Il s'avança vers eux avec un sourire fatigué.
+
+— J'ai cru que vous aviez changé d'avis.
+
+Adam lui tendit la première caisse.
+
+— Cadeau d'Elias.
+
+Alex souleva le couvercle.
+
+— Il a trouvé tout ça ?
+
+— Presque tout ce que tu demandais.
+
+Dante ouvrit le coffre. Il avait préparé plusieurs sacs de nourriture et des packs d'eau avant de quitter la propriété.
+
+Alex les regarda, puis regarda Dante.
+
+— Ça, c'était pas sur la liste.
+
+— Je sais.
+
+Une femme descendit les marches de l'immeuble pour les aider. Derrière elle, Dante aperçut deux enfants qu'il n'avait jamais vus.
+
+— Ils sont arrivés hier, expliqua Alex. Leur père essaie de trouver de quoi manger. Ils dorment chez une dame du deuxième.
+
+— Il y en a beaucoup comme eux ?
+
+— De plus en plus. Le problème, c'est qu'on sait plus où les mettre.
+
+Dante pensa à la réserve qu'il avait construite dans la grange. Puis à l'espace encore disponible dans les bâtiments de la propriété.
+
+— Tu as toujours le local à côté de ta loge ?
+
+— Oui. Pourquoi ?
+
+— Je voudrais qu'on aménage un endroit où les gens pourraient rester quelques jours. Le temps qu'on puisse leur trouver une solution.
+
+Alex reposa la caisse.
+
+— Ici ?
+
+— Ceux qui veulent rester dans le quartier pourront rester. Pour les autres, on pourrait en emmener quelques-uns avec nous à la campagne.
+
+Le gardien le fixa.
+
+— Vous avez autant de place que ça ?
+
+— Pas encore. Mais on peut en faire.
+
+Alex lui montra le local. Il servait autrefois à entreposer du mobilier et quelques fournitures de la résidence. Plusieurs étagères occupaient le fond, mais il restait assez de place pour installer des couchages.
+
+— On en parle aux habitants, dit Alex. Si tout le monde est d'accord, je peux m'occuper de ça.
+
+Dante hocha la tête.
+
+— Je te ravitaillerai quand on viendra. Et tu me diras ce qu'il te manque.
+
+— Tu comptes faire souvent le trajet ?
+
+— Ça dépendra de ce qui se passe ici.
+
+Alex jeta un regard vers la rue.
+
+— Dans ce cas, il va falloir trouver autre chose que le téléphone. Hier soir, j'arrivais même plus à envoyer un message à ma sœur.
+
+Dante acquiesça.
+
+C'était un problème auquel il n'avait pas encore trouvé de solution.
+
+***
+
+Adam avait commencé à examiner les habitants qui en avaient besoin lorsque des cris retentirent dehors.
+
+Alex se précipita vers la porte.
+
+Un homme venait d'arriver en courant. Il portait un manteau trop grand pour lui et saignait du nez.
+
+— Ils ont pris ma femme !
+
+— Qui ça ? demanda Alex.
+
+— Les types du magasin. Elle a voulu récupérer son sac. Ils l'ont emmenée derrière.
+
+Dante se rapprocha.
+
+— Pourquoi ?
+
+— On avait apporté des provisions à échanger. Ils ont tout gardé. Elle a protesté et…
+
+L'homme essuya son visage avec sa manche.
+
+Adam sortit de la loge.
+
+— Assieds-toi. Tu vas m'expliquer.
+
+Mais le blessé refusa de s'asseoir.
+
+— Faut y aller !
+
+Dante se tourna vers Alex.
+
+— Combien ils sont ?
+
+— J'en ai vu trois hier. Peut-être plus.
+
+Il savait ce qui pouvait arriver à des gens qui allaient réclamer leur dû à des hommes armés.
+
+Il le savait trop bien.
+
+— Adam, tu viens avec moi ?
+
+Son frère termina de prendre les affaires dont il avait besoin.
+
+— Oui.
+
+Alex leur proposa de les accompagner.
+
+— Reste avec les enfants, lui dit Dante. Il faut que quelqu'un soit là quand on reviendra.
+
+Ils partirent avec l'homme.
+
+Le commerce se trouvait à quelques rues. Des personnes attendaient devant l'entrée, où deux individus faisaient entrer les clients un par un.
+
+Dante aperçut les rayonnages derrière les vitrines. Il y restait des marchandises, mais plus aucune indication de prix.
+
+Un homme en sortit avec une petite bouteille d'huile. Il tenait l'autre main contre sa joue.
+
+— C'est là, murmura leur compagnon.
+
+Une dispute éclata à l'intérieur.
+
+Puis une voix se fit entendre.
+
+— Tu veux qu'on règle ça dehors ?
+
+Dante s'arrêta.
+
+Il avait déjà entendu cette voix.
+
+Un homme traversa le magasin et apparut sur le seuil.
+
+Marcus Vale.
+
+Pendant quelques secondes, Dante ne vit plus la rue.
+
+Il revit Elias, allongé près de son sac de provisions. Il revit Vera et ses enfants, puis la pièce dans laquelle Adam avait essayé de le maintenir en vie.
+
+— Dante ?
+
+Il sentit la main de son frère sur son épaule.
+
+— C'est lui.
+
+Adam comprit.
+
+Marcus discutait avec l'un de ses hommes. Il ne leur accorda pas le moindre regard.
+
+Dante avait imaginé cette rencontre des dizaines de fois depuis son retour. Il s'était demandé ce qu'il ferait s'il retrouvait l'homme qui avait tué Elias.
+
+Mais Elias était vivant.
+
+Il était chez lui, avec sa femme et ses enfants.
+
+Et la femme de l'homme qui se tenait près de Dante avait encore une chance de rentrer chez elle.
+
+— On est venus chercher quelqu'un, dit Dante en s'avançant.
+
+***
+
+Marcus leva les yeux.
+
+— Qui ?
+
+L'homme blessé tenta de parler. Dante répondit à sa place.
+
+— Sa femme. Elle est venue échanger des provisions.
+
+— Ah. Celle qui a essayé de nous voler.
+
+— Vous avez pris son sac, intervint le mari.
+
+Marcus le reconnut.
+
+— Tu veux recommencer ?
+
+Il fit un pas vers lui. Dante resta entre les deux hommes.
+
+— On veut juste repartir avec elle.
+
+Marcus l'examina un instant, puis sourit.
+
+— Tu la connais ?
+
+— Non.
+
+— Alors pourquoi tu t'en mêles ?
+
+Dante ne répondit pas.
+
+Une femme apparut à l'intérieur du magasin, retenue par un homme. Elle aperçut son mari et l'appela.
+
+Adam s'avança.
+
+— Laissez-la sortir.
+
+— Personne vous a demandé votre avis, répondit Marcus.
+
+Près de la vitrine, un jeune homme attendait avec un sac de courses vide. Il regarda la femme, puis Marcus.
+
+— Elle a rien volé. J'étais là.
+
+Marcus tourna la tête.
+
+— Toi, ferme-la.
+
+Le jeune homme ne bougea pas.
+
+— Vous lui avez pris ses affaires.
+
+Marcus le saisit par son vêtement et le projeta contre la vitrine.
+
+Le bruit fit reculer les personnes qui attendaient.
+
+Dante vit le jeune homme s'effondrer. Il venait d'être soulevé du sol comme s'il ne pesait rien.
+
+Marcus se tourna de nouveau vers eux.
+
+— Quelqu'un d'autre ?
+
+Adam s'agenouilla près du blessé.
+
+Dante sentit un doute l'envahir.
+
+Il connaissait Marcus. Du moins, il croyait le connaître.
+
+Mais ce qu'il venait de voir ne ressemblait pas à un simple geste de colère.
+
+— On s'en va, dit Dante à la femme.
+
+L'homme qui la retenait hésita.
+
+Marcus lui ordonna de ne pas la lâcher.
+
+Puis il s'approcha de Dante.
+
+— T'as pas compris ?
+
+Dante recula d'un pas.
+
+Marcus avança.
+
+— Tu crois que chacun peut venir ici décider de ce qu'il prend ?
+
+— Elle repart avec nous.
+
+Le sourire de Marcus disparut.
+
+Il leva le bras.
+
+Dante eut à peine le temps de se protéger. Le choc lui traversa l'épaule et le fit tomber contre une voiture garée.
+
+Il sentit immédiatement une douleur aiguë.
+
+Marcus n'avait même pas pris son élan.
+
+Dante se redressa, stupéfait.
+
+Il vit Adam se relever à son tour.
+
+— Reste avec lui ! cria-t-il à son frère.
+
+Marcus le rejoignit. Dante tenta de s'écarter, mais une main se referma sur son manteau. Il sentit ses pieds quitter le sol avant de retomber lourdement sur la chaussée.
+
+Les hommes de Marcus riaient.
+
+— Je t'avais dit de partir.
+
+Dante réussit à se relever. Il avait une arme sur lui, mais des habitants se trouvaient encore derrière Marcus.
+
+Il n'avait aucune envie de tirer au milieu d'eux.
+
+— Faites reculer tout le monde ! lança Adam.
+
+Le jeune homme près de la vitrine s'était remis debout. Il vacillait légèrement.
+
+Au lieu de s'éloigner, il aida la femme à sortir. Son gardien, distrait par l'affrontement, voulut la retenir de nouveau. Plusieurs habitants s'interposèrent.
+
+Le mari récupéra enfin sa femme.
+
+— Par ici ! cria le jeune homme.
+
+Il les entraîna à l'écart.
+
+Dante n'eut pas le temps de voir où ils allaient.
+
+Marcus revenait vers lui.
+
+Il ramassa au passage une chaise métallique laissée devant le commerce. Dante crut qu'il allait la lui lancer.
+
+L'homme la plia.
+
+Le métal grinça entre ses mains.
+
+Dante resta figé.
+
+Il savait désormais qu'il ne rêvait pas.
+
+Marcus la jeta par terre.
+
+— Vous allez finir par comprendre.
+
+Il s'avança encore.
+
+Dante sortit son arme.
+
+Les rires cessèrent.
+
+— Arrête-toi.
+
+Marcus regarda l'arme, puis Dante.
+
+Il parut hésiter.
+
+— Tu crois vraiment que ça va te sauver ?
+
+— J'ai dit : arrête-toi.
+
+Marcus fit un nouveau pas.
+
+Dante recula.
+
+Il avait peur. Il ne pouvait pas se permettre de découvrir jusqu'où allait la force de cet homme.
+
+Marcus se précipita vers lui.
+
+La détonation résonna dans la rue.
+
+Marcus trébucha et tomba sur un genou.
+
+Pendant un instant, Dante crut que cela ne suffirait pas.
+
+L'homme essaya de se relever. Il regarda sa jambe, puis Dante, avec une expression d'incrédulité.
+
+Il posa les mains au sol.
+
+Sa force semblait l'abandonner.
+
+— Putain…
+
+Dante resta à distance.
+
+Marcus tenta une nouvelle fois de se redresser, sans succès.
+
+Ses hommes ne riaient plus.
+
+L'un d'eux prit la fuite. Le second recula jusqu'à l'entrée du commerce, abandonna ce qu'il tenait et partit à son tour.
+
+Marcus demeura seul.
+
+Adam se rapprocha de son frère.
+
+— Ça va ?
+
+Dante hocha la tête, incapable de détourner les yeux de l'homme à terre.
+
+Il avait attendu ce moment.
+
+Il avait imaginé lui parler d'Elias, de ses enfants, de toutes les choses qu'il lui avait prises.
+
+Il ne ressentait pourtant rien de ce qu'il avait prévu.
+
+Elias n'avait pas besoin d'être vengé.
+
+Il avait besoin de vivre.
+
+— Adam, occupe-toi de sa jambe.
+
+Son frère le regarda.
+
+Dante acquiesça.
+
+— Il ne faut pas qu'il meure.
+
+Des habitants revinrent lentement. Deux hommes proposèrent de surveiller Marcus le temps qu'Adam le soigne. Personne ne voulait lui rendre la liberté immédiatement.
+
+Le jeune homme au manteau déchiré revint avec le couple.
+
+— Ils sont sortis, annonça-t-il.
+
+Dante rangea son arme lorsqu'il fut certain que Marcus ne pouvait plus les menacer.
+
+Une notification apparut devant lui.
+
+[Accomplissement reconnu.]
+
+[Première menace renforcée neutralisée.]
+
+Il leva les yeux.
+
+[Branche Combat débloquée.]
+
+[Récompense : compétence fondatrice acquise.]
+
+[Domination spatiale.]
+
+Dante relut les mots.
+
+Ce n'était ni un achat ni une récompense qu'il avait recherchée.
+
+Il venait de recevoir un pouvoir qu'il n'avait pas quelques instants auparavant.
+
+Il referma l'interface.
+
+Il fallait d'abord sortir de cette rue.
+
+***
+
+Alex avait trouvé de quoi installer quatre matelas dans le local.
+
+Les deux enfants aperçus le matin étaient venus aider à déplacer quelques chaises. Une habitante avait apporté des couvertures.
+
+Dante revint avec le couple et le jeune homme. Une autre femme les avait suivis depuis le magasin, accompagnée de sa fille.
+
+Adam resta un moment auprès des habitants qui s'étaient chargés de garder Marcus, avant de rejoindre les autres.
+
+— Qu'est-ce qu'ils vont faire de lui ? demanda Dante.
+
+— Je sais pas. Mais il est vivant. Il pourra pas courir avant un moment.
+
+Adam examina l'épaule de son frère.
+
+— Toi non plus, tu vas pas faire grand-chose avec ce bras aujourd'hui.
+
+Le jeune homme leur apporta une chaise.
+
+— Merci pour tout à l'heure, dit Dante.
+
+— J'allais pas la laisser là.
+
+— Comment tu t'appelles ?
+
+— Nathan.
+
+Il travaillait avant l'effondrement dans une entreprise de déménagement. Il avait perdu son emploi, puis son logement, et dormait depuis plusieurs nuits chez une connaissance qui ne pouvait plus le garder.
+
+— On a un endroit où on essaie de s'installer, expliqua Dante. C'est pas encore très grand. Il y a du travail, et on manque de chambres, mais on a de quoi manger.
+
+Nathan le regarda.
+
+— Vous êtes nombreux ?
+
+— Dix pour l'instant.
+
+Dante proposa aussi au couple et à la mère de venir. Le mari voulut d'abord s'assurer que sa femme était d'accord.
+
+La mère demanda si elle pourrait emmener sa fille.
+
+— Bien sûr, répondit Dante.
+
+Le gardien resta auprès d'eux pendant qu'ils récupéraient leurs affaires.
+
+— Si ça continue comme ça, tu vas finir par avoir un village entier, dit-il.
+
+— On en est loin.
+
+Dante ouvrit la boutique du système lorsqu'il se retrouva seul dans la loge. Il voulait savoir si de nouvelles rubriques étaient apparues.
+
+Sous Refuge, une offre jusque-là absente attira son attention.
+
+[Balises de liaison — 100 CR.]
+
+[Lot initial : deux balises associées.]
+
+[Transmission de messages courts entre balises associées, indépendamment des réseaux de télécommunication ordinaires.]
+
+[Portée limitée.]
+
+Il ouvrit la description.
+
+Il n'y était question ni d'un accès au système ni d'une compétence transmissible. Les destinataires utiliseraient simplement les appareils.
+
+Dante pensa immédiatement à Alex.
+
+Il confirma l'achat.
+
+[Crédits restants : 150 CR.]
+
+Deux petits appareils apparurent dans son inventaire.
+
+Il les récupéra en l'absence du gardien. Ils avaient la taille d'un téléphone, avec un écran sobre et quelques commandes.
+
+Lorsque Alex revint, Dante lui en tendit un.
+
+— Essaie ça. Si tu as besoin de me joindre, tu pourras m'envoyer un message avec.
+
+— Ça marche sans carte SIM ?
+
+— Oui. On va voir jusqu'où ça porte.
+
+Alex examina l'appareil.
+
+— T'as trouvé où, ce truc ?
+
+— Je l'avais avec mes réserves.
+
+Le gardien ne posa pas d'autre question. Il écrivit un premier message sous les indications de Dante.
+
+L'autre appareil vibra.
+
+Dante sourit.
+
+— Voilà. Garde-le chargé.
+
+— Et si ça marche jusque chez vous ?
+
+— Tu m'écris quand tu veux organiser un départ. Ou si quelque chose ne va pas.
+
+Alex regarda le local, puis les personnes qui attendaient.
+
+— Ça va changer pas mal de choses.
+
+***
+
+Le mari avait encore sa voiture. Il proposa d'y emmener Nathan et sa femme, tandis que Dante et Adam transporteraient la mère et sa fille.
+
+Ils arrivèrent au refuge en fin d'après-midi.
+
+Elias sortit de l'atelier en entendant les voitures.
+
+Il aperçut les nouveaux venus, puis le bras de Dante.
+
+— Qu'est-ce qui s'est passé ?
+
+— On t'expliquera.
+
+Adam invita les cinq personnes à entrer. Vera et Martin commencèrent à leur préparer de quoi manger.
+
+Dante resta quelques instants dehors.
+
+Il regarda Elias parler à Nathan. Il aurait voulu dire à l'ingénieur qu'il venait de rencontrer l'homme qui l'avait tué.
+
+Mais Elias ignorait tout de cette histoire.
+
+Il était vivant.
+
+C'était le seul résultat qui comptait.
+
+La balise vibra dans sa poche.
+
+[Alex : Vous êtes bien arrivés ?]
+
+Dante répondit aussitôt.
+
+Pour la première fois depuis leur départ de la ville, il disposait d'un moyen de maintenir un lien avec ceux qu'ils y avaient laissés.
+
+Il retrouva Adam dans la grange.
+
+— Tu te souviens du message de tout à l'heure ?
+
+— Celui du combat ?
+
+Dante acquiesça.
+
+Il sélectionna sa nouvelle compétence.
+
+[Domination spatiale.]
+
+[Déviation spatiale — disponible.]
+
+[Altération limitée de la trajectoire d'un objet en mouvement à proximité du détenteur.]
+
+Dante parcourut la description. Les autres possibilités de la compétence restaient indisponibles.
+
+Il regarda son frère.
+
+— Lance-moi un truc.
+
+Adam prit un chiffon sur l'établi.
+
+— T'es sûr ?
+
+— Un truc qui fait pas mal.
+
+Adam lui lança le chiffon.
+
+Dante se concentra.
+
+Le chiffon changea brusquement de direction en plein vol et tomba à côté de lui.
+
+Les deux frères se regardèrent.
+
+— Refais, dit Adam.
+
+Cette fois, Dante échoua. Le chiffon lui arriva sur la poitrine.
+
+Ils recommencèrent.
+
+Au troisième essai, le chiffon dévia de nouveau.
+
+Dante ouvrit la main.
+
+Il sentit une légère fatigue, comme après un effort de concentration trop intense. Il ne savait pas encore ce qu'il pourrait détourner, ni à quelle vitesse, ni combien de fois.
+
+Il ne savait même pas s'il aurait pu utiliser cette faculté contre Marcus.
+
+Mais il pouvait désormais faire dévier quelque chose sans le toucher.
+
+Adam ramassa le chiffon.
+
+— Tu te rends compte de ce que ça pourrait devenir ?
+
+Dante pensa à la chaise que Marcus avait pliée.
+
+— Oui.
+
+Il referma le système.
+
+Depuis son retour, il avait accumulé des provisions, des outils, des matériaux et tout ce qu'il pensait pouvoir utiliser pour leur donner une meilleure vie.
+
+Aujourd'hui, il avait compris autre chose.
+
+Il ne suffisait pas d'avoir les moyens de reconstruire.
+
+Il fallait également être capable de défendre ce qu'on reconstruisait.
