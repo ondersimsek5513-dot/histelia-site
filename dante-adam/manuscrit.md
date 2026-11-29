@@ -3267,3 +3267,481 @@ Adam ne lui demanda rien de plus.
 Les affaires étaient prêtes près de la porte.
 
 Dante regarda longtemps les deux noms sur son téléphone.
+
+## Tome 1 — Chapitre 8 : Ceux que je refuse de perdre
+
+Adam posa deux tasses sur la table.
+
+— On part toujours aujourd'hui ?
+
+Dante leva les yeux de son téléphone.
+
+— Oui.
+
+— D'accord.
+
+Son frère s'assit. Il avait peu dormi.
+
+— J'ai pensé à ce que tu m'as dit hier.
+
+Dante attendit.
+
+— Tu crois que ça te ferait du bien de retrouver Marcus ?
+
+— Je sais pas.
+
+— Tu y penses souvent ?
+
+— Depuis que je suis revenu.
+
+Adam remua son café.
+
+— Quand tu vois Elias, tu penses encore à sa mort ?
+
+— Ça m'arrive.
+
+— Même maintenant ?
+
+Dante hocha la tête.
+
+Il avait vu l'homme allongé par terre, puis il avait passé des mois à côtoyer sa femme et ses enfants. Depuis son retour, chaque conversation avec Elias lui donnait parfois l'impression de parler à quelqu'un qui n'aurait pas dû être là.
+
+— Tu sais, ce que je t'ai raconté, c'est pas arrivé en une journée. J'ai vécu avec ces gens pendant des mois. Il y en a que je connaissais même pas avant que tout s'effondre.
+
+Il but une gorgée.
+
+— Et il y avait ceux qui venaient demander à manger à Victor. Les femmes qui avaient besoin de quelque chose pour leurs enfants. Les types qui se faisaient frapper parce qu'ils avaient un sac de nourriture. On va être bien, nous. Mais eux ?
+
+Adam posa sa cuillère.
+
+— Tu ne pourras pas tous les emmener à la maison.
+
+— Je sais. Je ne te parle pas de tous les emmener.
+
+Il réfléchit un moment.
+
+— Victor, il a commencé par distribuer de la nourriture. Beaucoup de gens étaient contents de le voir arriver. Moi aussi, au début. Si personne ne lui laisse la possibilité de devenir ce qu'il était, peut-être que certaines choses n'arriveront pas.
+
+— Et Marcus ?
+
+Dante regarda sa tasse.
+
+— Lui, c'est différent.
+
+— Pourquoi ?
+
+Il aurait voulu trouver une réponse qui convienne à son frère.
+
+— Parce que je l'ai vu faire.
+
+Adam acquiesça lentement.
+
+— Il faudra quand même qu'on sache ce qui se passe ici, cette fois. Pas uniquement ce qui s'est passé la dernière fois.
+
+Dante le savait.
+
+Il ne pouvait pas exiger d'Adam qu'il ressente la même chose que lui à l'évocation d'un homme qu'il n'avait encore jamais rencontré.
+
+Il ne souhaitait pas davantage faire de ses souvenirs une chose dont il lui faudrait s'excuser.
+
+— On part, dit-il. Pour le reste, on verra.
+
+Adam prit sa tasse.
+
+— Ça me va.
+
+***
+
+Devant l'immeuble, Martin avait ouvert le coffre de sa voiture. Sa femme essayait d'y faire entrer une valise supplémentaire.
+
+— On va devoir laisser des affaires, annonça-t-il.
+
+Dante regarda les sacs posés près du véhicule.
+
+— Prenez surtout ce qui compte pour vous. Il y a déjà de quoi dormir et manger là-bas.
+
+Martin tenait un carton de documents contre lui.
+
+— C'est fou. Tu passes des années à acheter des trucs et, quand tu dois vraiment partir, tu sais même plus ce qui vaut la peine d'être emporté.
+
+Dante se souvenait de cette sensation.
+
+Il avait passé des heures à préparer son départ de l'immeuble dans la première vie. À l'époque, il ne pouvait pas emporter grand-chose. Aujourd'hui, il aurait pu ranger la totalité de ces bagages en quelques instants.
+
+— Tu peux mettre un sac dans notre voiture, proposa-t-il.
+
+Martin le remercia.
+
+Adam aida les enfants à s'installer. Dante remonta chercher Elias.
+
+Il le trouva dans le hall avec Alex.
+
+— J'ai noté tout ce qu'on a regardé, expliquait Elias. Je te laisse mon numéro. Si les communications fonctionnent encore, appelle-moi.
+
+Alex hocha la tête.
+
+Dante s'approcha.
+
+— Tu veux venir avec nous ?
+
+Le gardien le regarda, surpris.
+
+— À ta maison ?
+
+— Oui.
+
+— C'est gentil, mais j'ai encore du monde ici. Et ma sœur doit venir me chercher si elle arrive à se libérer.
+
+Dante eut envie d'insister.
+
+Il avait dit à Adam qu'ils partiraient aujourd'hui. Il ne pouvait pas recommencer à attendre que chacun de ceux qu'il connaissait accepte de le suivre.
+
+— Si ça se complique, appelle-moi, dit-il. Même si c'est juste pour me dire que tu as besoin de quelque chose.
+
+Alex lui serra la main.
+
+— Fais attention à toi.
+
+Dante jeta un dernier regard à la porte de son ancien appartement en remontant aider Elias à descendre ses affaires. Il se souvenait des soirées passées derrière cette porte à compter ses conserves.
+
+Il n'avait plus les clés.
+
+Un autre homme y vivait désormais, avec ses propres affaires et les projets qu'il avait faits en achetant l'appartement.
+
+Dante espéra qu'il s'en sortirait.
+
+***
+
+Ils quittèrent la ville avant midi.
+
+Les trois voitures avancèrent lentement sur les grandes avenues. Plusieurs commerces étaient fermés, et une longue file s'étendait devant une station-service.
+
+Le téléphone d'Adam sonna. C'était un collègue.
+
+Il parla quelques minutes avec lui, puis raccrocha.
+
+— Ils savent que je pars, dit-il. Je leur avais dit que je serais absent quelques jours.
+
+Il regarda par la fenêtre.
+
+— Ça me fait bizarre.
+
+Dante ne lui demanda pas pourquoi.
+
+Adam avait consacré une grande partie de sa vie à son travail. Il venait de prendre la décision de s'en éloigner alors que les patients auraient de plus en plus besoin de lui.
+
+— Tu pourras encore soigner des gens, dit Dante.
+
+— Je sais. Mais je pense à ceux qui restent.
+
+Il resta silencieux un moment.
+
+— Dans l'autre vie, on était partis d'ici quand ?
+
+— Beaucoup plus tard. On n'avait pas de maison où aller.
+
+— Et les routes, elles sont devenues comment ?
+
+— Certaines étaient inutilisables. Ça dépendait des endroits.
+
+Adam regarda les voitures devant eux.
+
+— Heureusement qu'on attend pas.
+
+À la sortie de l'agglomération, la circulation s'immobilisa. Un véhicule en panne gênait le passage et plusieurs conducteurs s'étaient arrêtés pour aider ses occupants. Des klaxons retentirent derrière eux.
+
+Il leur fallut près d'une demi-heure pour repartir.
+
+Martin appela Dante.
+
+— On a assez de carburant pour arriver, mais il faudra qu'on fasse quelque chose si on doit revenir.
+
+— On s'en occupera sur place.
+
+Ils poursuivirent leur route.
+
+Peu à peu, les bâtiments s'espacèrent. Dante aperçut des champs, puis des maisons dont certaines avaient encore leurs volets ouverts.
+
+Adam baissa la vitre.
+
+Un air frais entra dans l'habitacle.
+
+Pour la première fois depuis plusieurs jours, ils n'entendaient presque plus de klaxons.
+
+***
+
+Dante fut soulagé de trouver la maison telle qu'il l'avait laissée.
+
+Il entra avant les autres. Il fit le tour des pièces et constata que rien ne semblait avoir changé depuis leur dernière visite.
+
+Le courant fonctionnait encore.
+
+Derrière lui, les enfants descendirent des voitures.
+
+— C'est là ? demanda l'un des enfants de Martin.
+
+Milo lui montra les arbres.
+
+— Viens, je vais te montrer.
+
+Vera les rappela. Elle voulait d'abord savoir où ils allaient dormir.
+
+Ils répartirent les chambres de l'étage entre les deux familles. Adam et Dante se réservèrent provisoirement le séjour, afin de laisser libre la pièce du rez-de-chaussée destinée aux soins. Il y avait des matelas et des couvertures supplémentaires. Ils pourraient réorganiser les couchages plus tard.
+
+Martin ouvrit un placard de la cuisine.
+
+Il contenait du riz, des pâtes, des conserves, du café et quelques paquets de biscuits.
+
+— Tu avais vraiment prévu notre arrivée.
+
+— J'avais prévu qu'on ne soit pas deux.
+
+Dante avait profité d'un moment seul dans la maison pour compléter les provisions nécessaires aux premiers jours. Il n'avait pas sorti davantage.
+
+Il montra aux adultes les bouteilles d'eau disponibles, les produits d'hygiène et les affaires qu'ils pouvaient utiliser librement.
+
+— Pour aujourd'hui, ne vous inquiétez pas de ce que vous avez apporté. On mangera tous ensemble.
+
+Vera posa son sac sur une chaise.
+
+— On peut préparer quelque chose.
+
+— Avec plaisir.
+
+Dante avait longtemps rêvé du moment où il pourrait dire à plusieurs personnes qu'elles n'avaient pas besoin de s'inquiéter pour le repas suivant.
+
+Il n'avait cependant pas l'intention de leur montrer tout ce qu'il possédait.
+
+***
+
+— Tu n'as sorti que ça ?
+
+Adam le rejoignit dans l'atelier pendant que les autres défaisaient leurs bagages.
+
+— De quoi tenir plusieurs jours, répondit Dante.
+
+— Je sais. Je pensais que tu allais leur montrer qu'on avait largement assez.
+
+Dante posa un carton sur un établi.
+
+— Et après ?
+
+— Après quoi ?
+
+— Si je leur dis qu'on a de quoi remplir les placards pendant des années, tu crois qu'on prendra tous les mêmes précautions ?
+
+Adam réfléchit.
+
+— Ils sont pas venus ici pour profiter de toi.
+
+— Je ne dis pas ça.
+
+Dante baissa la voix.
+
+— Mais on ne sait pas combien de temps tout ça va durer. On est dix aujourd'hui. Si quelqu'un tombe malade, si on accueille d'autres personnes, si on a besoin d'aider quelqu'un dehors, il faudra encore pouvoir le faire.
+
+Il regarda son frère.
+
+— Je veux que les petits mangent à leur faim. Je veux qu'on puisse prendre du café, cuisiner de bons trucs et vivre normalement autant que possible. Mais je veux savoir ce qu'on utilise et ce qu'il nous reste. Je veux pas qu'on commence à vivre comme si rien ne pouvait jamais manquer.
+
+— Et tu vas décider tout seul de ce qu'on sort ?
+
+— Non. J'aimerais bien qu'on en parle tous les deux.
+
+Adam sembla apprécier cette réponse.
+
+— Tant que personne n'a besoin de te demander la permission pour manger.
+
+— Évidemment.
+
+Dante regarda les quelques cartons déjà disposés dans l'atelier.
+
+Il n'avait jamais géré des réserves pour dix personnes dans une situation pareille. Dans son travail, il avait connu des ruptures, des excédents et des produits qui finissaient à la poubelle alors qu'ils avaient coûté beaucoup d'argent.
+
+Cette fois, les conséquences seraient autrement plus importantes.
+
+— On verra avec Martin s'il peut nous aider à suivre ce qu'on consomme, dit-il.
+
+Adam acquiesça.
+
+— Et je veux qu'on garde du matériel médical disponible sans devoir te chercher chaque fois.
+
+— Ça, c'était prévu.
+
+Ils retournèrent vers la maison.
+
+***
+
+Le repas fut prêt en fin d'après-midi.
+
+Les adultes avaient déplacé la table du séjour pour que tout le monde puisse s'asseoir. Il y avait du poulet, du riz, des légumes et du pain. Vera avait préparé une salade.
+
+Dante apporta une assiette de pâtisseries.
+
+— On fête quelque chose ? demanda Martin.
+
+— Notre arrivée, répondit Adam.
+
+Milo réclama une part de gâteau avant même d'avoir terminé son riz. Elias lui demanda de finir son assiette.
+
+Dante sourit.
+
+Il se souvenait d'un repas semblable, dans la cour de leur ancien refuge. Ils avaient partagé une soupe et Adam avait demandé une deuxième portion. Vera avait ri pour la première fois depuis longtemps.
+
+Il regarda cette femme.
+
+Elle discutait avec l'épouse de Martin de ce qu'elles pourraient faire des chambres. À côté d'elle, Elias coupait un morceau de viande pour son fils.
+
+Il était là.
+
+Martin aussi.
+
+Dante posa sa fourchette.
+
+Dans quelques semaines, dans l'autre vie, les enfants de Martin auraient perdu leur père. Quelques mois plus tard, Milo aurait perdu le sien.
+
+Ils étaient tous assis devant lui.
+
+— Tu n'as pas faim ? demanda Elias.
+
+Dante secoua la tête.
+
+— Si.
+
+Il reprit sa fourchette.
+
+Il aurait aimé pouvoir expliquer à cet homme pourquoi le simple fait de le voir couper de la viande dans l'assiette de son fils lui faisait autant de bien.
+
+Adam croisa son regard.
+
+Son frère ne dit rien. Il se contenta de lui tendre le plat de légumes.
+
+Dante se resservit.
+
+À la fin du repas, Martin voulut débarrasser la table. Les enfants sortirent jouer un peu avant la tombée de la nuit.
+
+Dante resta assis quelques secondes de plus.
+
+Il avait réussi.
+
+Pas à tout changer. Pas à garantir leur avenir.
+
+Mais il avait réussi à les emmener jusqu'ici.
+
+***
+
+Elias demanda à voir de nouveau les installations de la maison.
+
+Ils passèrent une partie de la soirée à discuter des travaux. Il proposa de commencer par évaluer les besoins de dix personnes et de déterminer ce qui pourrait fonctionner sans les services extérieurs.
+
+— Je vais avoir du travail, dit-il.
+
+— Tu n'es pas obligé de tout faire seul.
+
+— Je sais. Mais autant commencer pendant qu'on a encore un peu de temps.
+
+Martin les rejoignit.
+
+— Vous avez besoin d'un coup de main ?
+
+Dante lui expliqua qu'il souhaitait suivre la consommation des produits disponibles dans la maison.
+
+— Je peux vous faire un tableau, proposa Martin. On saura ce qu'on utilise chaque semaine. On pourra aussi noter ce qui manque.
+
+— Ça me serait utile.
+
+— Et pour les dépenses ?
+
+Dante réfléchit.
+
+— Pour l'instant, on ne va pas vous demander de payer votre séjour. On en reparlera si la situation dure.
+
+Martin sembla vouloir protester.
+
+— On n'est pas venus pour être entretenus.
+
+— Je sais. Mais pour l'instant, installez-vous. On a tous des choses à faire.
+
+Elias regarda l'atelier.
+
+— Je vais déjà commencer par ranger ça.
+
+Ils rirent.
+
+Adam, de son côté, avait demandé à Vera si elle pouvait l'aider à nettoyer la pièce qu'il souhaitait consacrer aux soins. Il lui expliqua qu'il ne s'agissait pas d'un hôpital, mais qu'il serait utile d'avoir un endroit propre où examiner quelqu'un.
+
+Les adultes n'avaient pas attendu que Dante leur attribue des responsabilités. Ils avaient commencé à chercher ce qu'ils pouvaient faire.
+
+Il en éprouva du soulagement.
+
+Il ne voulait pas avoir à décider de chaque chose dans cette maison.
+
+***
+
+Lorsque les autres furent montés se coucher, Dante retrouva Adam devant la baie vitrée.
+
+— Tu crois qu'ils seraient déjà morts, si on n'avait rien fait ? demanda son frère.
+
+— Non. Pas encore.
+
+— Et maintenant, tu penses que ça change quoi ?
+
+Dante regarda le jardin obscur.
+
+— Pour eux, beaucoup de choses.
+
+— Et pour les gens qui étaient restés avec Elias, dans l'immeuble ?
+
+Il n'y avait pas pensé de cette manière.
+
+Elias avait contribué à rendre de l'eau accessible aux habitants dans la première vie. Il avait transmis à Alex ce qu'il avait commencé à examiner, mais il n'était plus sur place pour poursuivre le travail.
+
+Dante espérait que cela suffirait.
+
+— Je sais pas, répondit-il.
+
+Adam acquiesça.
+
+— Ça veut dire que même si tu te souviens de ce qui va arriver, on peut plus être sûrs que ça se passera pareil.
+
+— Oui.
+
+Dante n'avait pas perdu ses souvenirs. Mais il commençait à modifier le monde auquel ils correspondaient.
+
+Il pensa à Victor.
+
+Il connaissait quelques endroits où il avait vu son organisation s'établir dans la première vie. Il ignorait si elle existait déjà. Il ignorait également ce qui se produisait dans les quartiers qu'il n'avait pas fréquentés.
+
+— Il faudra qu'on garde des nouvelles de la ville, dit-il.
+
+— Pour Alex ?
+
+— Pour lui. Et pour les autres aussi.
+
+Adam le regarda.
+
+— Tu veux toujours retrouver ces deux hommes ?
+
+— Oui.
+
+Il n'avait pas cessé de vouloir que Marcus paie pour ce qu'il avait fait.
+
+Mais il songea aussi à toutes les personnes qui, dans la première vie, avaient accepté les conditions de Victor parce qu'elles n'avaient pas d'autre endroit où aller.
+
+Il ne pouvait pas les accueillir toutes dans cette maison.
+
+Il n'était pas obligé pour autant de considérer leur sort comme inévitable.
+
+— Je voudrais savoir ce qui commence à se passer là-bas, dit-il. Avant qu'on soit de nouveau obligés de choisir entre lui obéir et mourir de faim.
+
+Adam observa son frère.
+
+— Alors on essaiera de comprendre ce qui se passe vraiment.
+
+Dante acquiesça.
+
+Il entendit un rire à l'étage, puis une porte se refermer.
+
+Il resta un moment près de la fenêtre.
+
+Il avait enfin un endroit où revenir.
