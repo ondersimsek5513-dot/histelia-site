@@ -5406,6 +5406,24 @@ Quinze résidents confirmés. Trois personnes supplémentaires venaient d'arrive
 
 Il referma l'interface. Ils auraient le temps de s'installer.
 
+Sa balise vibra.
+
+[Les hommes qui tenaient le magasin de Marcus sont revenus. Pas les mêmes que l'autre jour.]
+
+Un second message suivit.
+
+[Ils ont fermé la distribution. Ils demandent aux habitants qui était avec l'homme qui a tué Marcus. La mère qu'on a fait sortir a bien fait de partir avec vous.]
+
+Dante relut le message.
+
+Alex lui expliqua qu'une voisine avait été refoulée lorsqu'elle avait voulu obtenir de la nourriture. Elle habitait dans le même immeuble que le couple qu'ils avaient aidé.
+
+Il demanda à Alex de ne surtout pas communiquer leur adresse.
+
+Il avait cru qu'en éliminant Marcus, il avait débarrassé ce quartier d'une menace.
+
+Il venait peut-être seulement de donner à ses successeurs une raison de s'en prendre à ceux qui y vivaient encore.
+
 — Tu te rappelles ce que tu m'as dit l'autre jour ? demanda-t-il à Nathan.
 
 — À propos de quoi ?
@@ -6824,6 +6842,32 @@ Adam posa sa tasse.
 
 — Elle préfère rester avec sa famille. Je vais voir ce qu'on peut lui fournir.
 
+Adam baissa la voix.
+
+— Il y a autre chose. En revenant, on nous a arrêtés. Des hommes contrôlaient la rue à la sortie du quartier. Ils voulaient une partie de ce qu'on transportait.
+
+— Ils vous ont fait quelque chose ?
+
+— Ils ont pris une caisse de pansements que je comptais lui apporter à notre prochain passage. Owen voulait intervenir. Je lui ai demandé de ne pas bouger. Il y avait des familles autour de la voiture.
+
+Dante serra les dents.
+
+— Ils ont dit pour qui ils travaillaient ?
+
+— Ils ont parlé de Victor. Je ne sais pas si c'était vrai.
+
+Adam posa ses deux mains sur la table.
+
+— Ce qui m'inquiète, c'est la prochaine fois. Je ne veux pas que les patients aient à choisir entre aller se faire soigner et risquer de perdre leurs affaires.
+
+— On peut remplacer cette caisse.
+
+— Oui. Mais pas régler le problème en achetant davantage de pansements.
+
+Dante n'eut rien à lui répondre.
+
+Dans sa première vie, à ce stade de l'effondrement, il n'avait pas encore vu les hommes de Victor contrôler les déplacements dans ce quartier. Il ne pouvait plus compter sur les mêmes délais.
+
 Dante acquiesça.
 
 Owen passa près d'eux en portant un sac.
@@ -7639,6 +7683,20 @@ Dante se retourna.
 Oscar rangea son carnet.
 
 — Le problème, c'est qu'ils ont de plus en plus de choses à échanger. Et ça ne vient pas toujours de ce qu'ils produisent eux-mêmes.
+
+Oscar ressortit son carnet et ouvrit une page barrée de plusieurs traits.
+
+— Tu vois cette commande ? J'avais trouvé quelqu'un qui pouvait me fournir du carburant régulièrement. Je lui avais avancé des marchandises. Hier, il est venu me dire que ses réserves avaient été réquisitionnées. Il ne pourra ni me livrer ni me rendre ce que je lui ai donné.
+
+— Par Victor ?
+
+— C'est le nom qu'il m'a donné. Je vais devoir annuler les commandes de mes clients.
+
+Dante regarda les lignes rayées.
+
+Dante avait imaginé qu'avec le marchand et les portails, les approvisionnements deviendraient beaucoup plus simples.
+
+Oscar pouvait obtenir des marchandises que personne d'autre ne trouvait. Dante pouvait les transporter en un instant. Cela ne changeait rien au sort d'un fournisseur dont les réserves venaient d'être confisquées.
 
 Dante se rappela la conversation entendue près de la gare.
 
