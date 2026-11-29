@@ -7721,3 +7721,301 @@ Son regard se posa sur la carte de la région.
 Un jour, il pourrait relier des fermes, des ateliers, des centres de soins et des communautés entières.
 
 Pour la première fois, la distance ne lui semblait plus être la principale limite de ce qu'il pouvait construire.
+
+## Tome 1 — Chapitre 17 : La puissance du territoire
+
+Vingt jours après l'installation du portail, Martin refusa sa première commande.
+
+— Si je leur promets ça, Leon va devoir travailler jour et nuit.
+
+Oscar consulta le carnet que Martin venait de lui tendre.
+
+— Et si on leur livre la moitié maintenant ?
+
+— Ça, c'est possible.
+
+Dante les écoutait depuis l'entrée de l'atelier. Des pièces fabriquées par Soren et Leon attendaient d'être expédiées. En échange, Oscar leur avait fourni des outils, des produits médicaux et des semences que Nora avait eu beaucoup de mal à trouver.
+
+Le refuge produisait encore trop peu pour se passer de ses réserves, mais il pouvait désormais obtenir certaines marchandises sans les entamer.
+
+Dans la cour, Helena distribuait des vêtements de travail. Deux nouveaux habitants aidaient Adrian à préparer l'alimentation électrique d'un logement. Près du potager, des enfants rapportaient des œufs à Vera.
+
+Seize personnes avaient rejoint la communauté au cours des dernières semaines. Certaines avaient entendu parler du refuge grâce à Alex. D'autres étaient venues par l'intermédiaire des agriculteurs. Plusieurs avaient perdu leur logement.
+
+Henrik, lui, avait fini par retrouver sa fille. Adam avait accompagné son départ après avoir constaté une amélioration suffisante de son état.
+
+Quarante-six habitants.
+
+Dante aurait voulu disposer de beaucoup plus de temps pour leur apprendre à vivre ensemble.
+
+Il aperçut une femme qui hésitait devant la remise du portail. Elle s'appelait Sonia et travaillait désormais avec Maya. Elle était arrivée avec ses deux enfants, sans presque aucune affaire.
+
+— Vous cherchez quelqu'un ?
+
+Elle secoua la tête.
+
+— Je regardais juste. On nous a dit qu'on pouvait aller au marché par là.
+
+— Avec une autorisation, oui. Pourquoi ?
+
+— Mon mari y est peut-être passé.
+
+Dante connaissait une partie de son histoire. Son mari avait quitté leur logement pour chercher de quoi manger. Elle ne l'avait plus revu depuis plusieurs jours lorsqu'elle avait décidé de partir.
+
+— Je demanderai à Oscar de se renseigner.
+
+— Merci.
+
+Elle resta devant la porte quelques secondes avant de rejoindre les autres.
+
+Dante pensa aux familles qui s'étaient séparées dans sa première vie. À ceux qui attendaient encore un retour alors que personne n'avait le courage de leur dire ce qui s'était passé.
+
+Il alla trouver Nathan.
+
+***
+
+Les préparatifs de défense avaient commencé dès les premiers jours de commerce avec Oscar.
+
+Nathan lui avait expliqué qu'il pouvait surveiller la propriété avec les hommes dont il disposait, mais qu'il ne pouvait pas garantir leur sécurité contre un groupe nombreux.
+
+Elias avait alors repris les plans du refuge. Avec l'aide des nouveaux habitants, il avait conçu une enceinte continue autour des bâtiments occupés.
+
+Dante leur avait fourni les matériaux et utilisé sa Transformation territoriale pour accélérer les travaux.
+
+Mais une enceinte ordinaire ne lui suffisait pas.
+
+La confirmation de l'installation durable des seize nouveaux résidents, effectuée progressivement, lui avait rapporté huit cents crédits. Il disposait alors de neuf cents crédits.
+
+Il avait pu ouvrir une rubrique qu'il attendait depuis longtemps.
+
+[Amélioration territoriale I — 300 CR.]
+
+[Attribution de propriétés supplémentaires à des infrastructures compatibles du territoire.]
+
+Dante avait acquis la compétence. La première propriété accessible concernait la résistance des ouvrages.
+
+Le lendemain, Elias et Nathan avaient assisté à sa première utilisation.
+
+Une lumière pâle avait parcouru les murs de l'enceinte.
+
+Lorsque l'effet avait disparu, Elias avait examiné les matériaux.
+
+— Ça n'a rien changé en apparence.
+
+— C'est le but, répondit Dante.
+
+Ils avaient comparé deux éléments identiques, dont un seul bénéficiait de l'amélioration. Le second s'était révélé bien plus difficile à endommager.
+
+Le pouvoir ne remplaçait ni les matériaux ni la construction. Il ne rendait pas non plus les murs indestructibles.
+
+Mais Nathan avait immédiatement compris l'intérêt de pouvoir disposer d'une protection de cette nature.
+
+Dante avait ensuite découvert deux équipements dans la branche Défense.
+
+Le premier ressemblait à un petit disque noir, parcouru de la même lumière bleue que les portails.
+
+[Mines de défense spatiale — lot initial : 150 CR.]
+
+[Réaction à une signature hostile confirmée dans le territoire protégé.]
+
+[Effet : projection spatiale.]
+
+Ces objets n'étaient pas des explosifs ordinaires. Leur effet reposait sur une force surnaturelle capable de repousser brutalement un adversaire. Une fois leur énergie épuisée, ils devaient être réactivés par Dante.
+
+Il avait également acquis un panneau de surveillance pour cent crédits, qui permettait à un responsable autorisé de recevoir les alertes territoriales et de consulter l'état des installations.
+
+— Il faut que je puisse arrêter ça, avait dit Nathan lorsqu'il avait découvert les mines.
+
+Dante avait vérifié.
+
+Le panneau permettait effectivement de suspendre leur fonctionnement.
+
+Les signatures inconnues ne suffisaient pas à provoquer leur activation. Pour agir, le système devait détecter une menace hostile. Dante avait cependant prévenu Nathan qu'il ignorait encore les limites de cette faculté.
+
+Ils avaient décidé de garder les nouvelles défenses sous surveillance.
+
+Dante ne voulait pas qu'un pouvoir destiné à protéger les habitants devienne une raison supplémentaire pour eux d'avoir peur de rentrer chez eux.
+
+***
+
+Nathan ouvrit la porte du petit local qu'ils avaient aménagé pour la défense.
+
+Une représentation lumineuse du refuge occupait une partie du panneau mural. Les installations améliorées y étaient signalées.
+
+— J'ai montré à Owen et à Simon comment ça fonctionne, expliqua-t-il. Je veux pas être le seul à pouvoir surveiller tout ça.
+
+Dante acquiesça.
+
+Quatorze personnes participaient désormais à la défense. Huit étaient capables de prendre part à une intervention, les six autres poursuivaient leur formation. Plusieurs conservaient des responsabilités à l'atelier ou dans les logements.
+
+Nathan avait aussi demandé à Dante de lui consacrer quelques séances pour apprendre à mieux utiliser son renforcement physique.
+
+Il progressait, mais il ne supportait toujours pas de maintenir cette capacité longtemps.
+
+— On peut tenir face à quelques types, dit Nathan. Mais je voudrais savoir de combien d'hommes Victor dispose.
+
+— Moi aussi.
+
+Nathan lui tendit une feuille.
+
+— Deux personnes ont vu une voiture s'arrêter près de la propriété hier. Les occupants ont regardé les bâtiments avant de repartir.
+
+— Des gens qui cherchent un refuge ?
+
+— Peut-être. Mais ils n'ont pas demandé à entrer.
+
+Dante regarda le dessin approximatif du véhicule.
+
+Depuis la mort de Marcus, Alex lui avait transmis plusieurs informations sur ceux qui cherchaient à identifier son groupe.
+
+Il avait essayé de préserver l'emplacement du refuge.
+
+Avec les agriculteurs, les nouveaux habitants et les échanges commerciaux, il devenait de plus en plus difficile de le faire.
+
+— Je préfère qu'on garde les gens à l'intérieur si quelque chose se passe, dit-il.
+
+— C'est déjà prévu.
+
+Nathan lui montra la maison sur la représentation lumineuse.
+
+— Vera a proposé de s'occuper des enfants avec Eva. Adam a préparé sa pièce de soins. On a discuté avec les habitants.
+
+Dante leva les yeux vers lui.
+
+— Vous avez fait tout ça sans moi ?
+
+— Tu nous as demandé de nous occuper de la défense, non ?
+
+Dante sourit.
+
+Il se souvenait de la cour de leur ancien refuge, des habitants qui couraient dans tous les sens à l'arrivée des hommes de Victor.
+
+Cette fois, les gens savaient au moins à qui s'adresser.
+
+***
+
+Oscar avait rencontré Kira au marché sans savoir qu'elle connaissait Dante.
+
+Elle était venue chercher des fournitures pour le camp de Rowan. Lorsque le marchand lui avait parlé d'un atelier capable de réparer certains équipements, elle lui avait demandé où il se trouvait.
+
+Quelques heures plus tard, Dante la retrouva dans l'entrepôt de la gare.
+
+— Ça fait un moment, dit-elle.
+
+— Comment va Rowan ?
+
+— Il a beaucoup de travail.
+
+Elle lui raconta que leur groupe avait grandi et qu'ils avaient aménagé des bâtiments autour de leur camp initial. Ils disposaient de davantage de combattants, mais aussi de personnes qui ne souhaitaient pas prendre les armes.
+
+— On commence à manquer de place pour ceux qui restent avec nous, expliqua-t-elle. Et on a besoin de matériel pour améliorer les logements.
+
+Dante repensa à la poignée de main qu'ils avaient échangée après leur rencontre au complexe industriel.
+
+— Je peux peut-être vous aider. Vous cherchez toujours un endroit pour accueillir certaines familles ?
+
+— Oui. Quelques-unes voudraient vivre ailleurs. Il faut d'abord qu'elles puissent voir ce que tu proposes.
+
+— Bien sûr.
+
+Il lui parla également des portails.
+
+Kira le regarda comme s'il venait de lui annoncer qu'il avait trouvé le moyen de remettre en marche les réseaux ferroviaires.
+
+Oscar intervint.
+
+— Je te confirme que ça marche. Je m'en sers tous les jours.
+
+— Tous les jours ?
+
+— Tu veux que je te montre ?
+
+Dante retint Oscar.
+
+— Il faudra que Rowan soit d'accord pour en installer un chez lui. On peut en discuter sur place.
+
+Kira accepta de transmettre la proposition. Elle devait repartir dans la journée.
+
+Deux jours plus tard, Oscar lui annonça qu'elle était revenue au marché.
+
+Rowan les attendait.
+
+Il souhaitait également leur parler d'un problème auquel il avait été confronté récemment. Kira n'en dit pas davantage.
+
+Dante consulta son solde.
+
+[Crédits disponibles : 350 CR.]
+
+[Portail spatial supplémentaire — 350 CR.]
+
+Il confirma l'achat.
+
+[Infrastructure disponible pour installation.]
+
+[Crédits restants : 0 CR.]
+
+Il avait préféré consacrer ses derniers crédits à un moyen de coopérer durablement avec Rowan plutôt qu'à une nouvelle capacité de combat.
+
+Il espérait ne pas avoir à le regretter.
+
+***
+
+Adam choisit de rester au refuge.
+
+Il devait recevoir plusieurs patients envoyés par Alex dans les prochains jours. Le manque de matériel dont souffraient encore les soignants en ville l'avait convaincu de réserver une partie des commandes d'Oscar à leur usage.
+
+— Tu me diras ce qu'il leur faut là-bas, dit-il à Dante. Si Rowan a quelqu'un qui sait soigner les gens, j'aimerais le rencontrer.
+
+— Je lui demanderai.
+
+Nathan désigna Owen et Felix pour accompagner Dante. Les six autres membres opérationnels, lui compris, resteraient au refuge avec les personnes en formation.
+
+Leon partit également avec eux pour examiner les besoins techniques de Rowan.
+
+Ils chargèrent du matériel destiné à leurs premiers échanges.
+
+Avant de monter dans le véhicule, Dante regarda une dernière fois les murs de la propriété.
+
+— Ça va aller ? demanda-t-il à Nathan.
+
+— On est prêts.
+
+Dante lui serra la main.
+
+Il avait connu une époque où partir chercher de la nourriture signifiait laisser Adam sans protection. Désormais, il pouvait confier cette responsabilité à quelqu'un en qui il avait confiance.
+
+Cela ne l'empêchait pas de s'inquiéter.
+
+***
+
+Dans l'après-midi, Nathan fut appelé par Simon.
+
+— La voiture d'hier est revenue.
+
+Ils la virent passer au-delà des bâtiments.
+
+Elle ne s'arrêta pas.
+
+Quelques instants plus tard, une seconde voiture apparut dans la même direction.
+
+Nathan sentit son sourire disparaître.
+
+Il rejoignit le local de surveillance.
+
+Les habitants continuaient leur travail dans la cour. Milo traversa le jardin en courant après Lucas.
+
+Nathan appela Vera.
+
+— Tu peux faire rentrer les enfants, s'il te plaît ?
+
+Elle regarda son visage.
+
+— Il se passe quelque chose ?
+
+— Je ne sais pas encore.
+
+Il attendit qu'elle s'éloigne.
+
+Puis il tourna les yeux vers le panneau lumineux.
+
+Pour la première fois depuis qu'ils l'avaient installé, il espérait vraiment que Dante avait eu raison de lui faire confiance.
