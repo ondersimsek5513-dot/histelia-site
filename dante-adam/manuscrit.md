@@ -5955,3 +5955,533 @@ Ils étaient désormais vingt-quatre.
 Et quelque part, hors de son territoire, un autre homme venait de reprendre la route avec un pouvoir différent du sien.
 
 Le monde avait changé bien davantage qu'il ne l'avait imaginé.
+
+## Tome 1 — Chapitre 13 : La force du collectif
+
+La première pièce fabriquée au refuge tenait dans la paume d'une main.
+
+Elias la montra à Dante avec un sourire qu'il ne lui connaissait pas.
+
+— Tu vois ça ? Il nous en fallait une pour remettre une pompe en service. Soren vient de la fabriquer.
+
+Derrière lui, dans la grange agrandie, Leon et Mila examinaient une machine récupérée au complexe industriel. Le bruit du groupe électrogène se mêlait à celui des outils.
+
+Il avait fallu plusieurs jours pour installer les équipements les plus simples. D'autres attendaient encore qu'Adrian puisse leur fournir une alimentation adaptée.
+
+Mais ils avaient commencé à produire.
+
+Dante regarda les deux nouvelles constructions qui longeaient la grange. Il les avait réalisées avec la Transformation territoriale, à partir des plans d'Elias et des matériaux de son inventaire. Les habitants s'occupaient maintenant de les aménager.
+
+La maison n'était plus le seul endroit où dormir.
+
+[Installation de six nouveaux résidents confirmée.]
+
+[Population du refuge : 24.]
+
+[Récompense : 300 CR.]
+
+[Crédits disponibles : 600 CR.]
+
+Dante referma l'interface.
+
+Dans la cour, Maya venait de recevoir une machine à coudre portative que Leon avait retrouvée parmi les équipements du complexe. Elle avait déjà commencé à réparer plusieurs vêtements avec Helena.
+
+À quelques mètres de là, Nathan discutait avec Owen et Simon.
+
+Dante les rejoignit.
+
+— Alors ?
+
+— Ils veulent nous aider, répondit Nathan.
+
+Simon avait dirigé un atelier avant l'effondrement. Il avait demandé à participer à la surveillance en dehors de ses heures de travail. Owen, lui, souhaitait pouvoir accompagner les prochaines sorties.
+
+Dante activa sa perception.
+
+[Owen — Potentiel : endurance, protection.]
+
+[Simon — Compétences : organisation, coordination.]
+
+Il regarda Nathan.
+
+— On commence avec vous trois ?
+
+— Ouais. Mais je voudrais qu'on apprenne à faire les choses correctement. On n'a pas tous envie de jouer aux héros.
+
+— C'est justement pour ça que je te le demande.
+
+Nathan acquiesça.
+
+Dante ouvrit plus tard la branche Forces du refuge. De nouveaux équipements étaient proposés depuis l'intervention au complexe.
+
+Il acheta une seconde paire de Lunettes de vigilance pour Owen, ainsi qu'une protection corporelle renforcée pour Nathan.
+
+[Équipement acquis : 150 CR.]
+
+[Protection renforcée I : 150 CR.]
+
+[Crédits restants : 300 CR.]
+
+La protection ressemblait à un gilet ordinaire, mais sa description indiquait une meilleure résistance aux chocs. Elle ne garantissait pas l'invulnérabilité.
+
+Dante remit les équipements aux deux hommes sans leur montrer l'inventaire.
+
+Nathan enfila le gilet.
+
+— Je suppose que tu veux qu'on sorte bientôt.
+
+La balise vibra dans la poche de Dante.
+
+— Plus tôt que prévu.
+
+***
+
+Alex avait recueilli plusieurs personnes venues d'une résidence située à l'autre bout du quartier. Selon elles, d'autres habitants y étaient encore bloqués.
+
+Dante lut le dernier message.
+
+[Une quinzaine de personnes. Il y a des enfants. Ils ne peuvent plus sortir par l'escalier. On m'a parlé d'un incendie dans l'immeuble voisin.]
+
+Il montra le message à Adam.
+
+— On y va.
+
+Nathan appela Owen. Simon resta au refuge pour assurer la surveillance avec Martin.
+
+Deux voitures quittèrent la propriété.
+
+Dante était habitué à partir avec son frère. Cette fois, il regarda dans son rétroviseur et aperçut Nathan au volant du second véhicule, Owen à côté de lui.
+
+Ils n'étaient encore que quatre.
+
+Mais il n'était plus seul à prendre les décisions.
+
+Lorsqu'ils arrivèrent en ville, une colonne de fumée s'élevait au-dessus des bâtiments. Alex leur indiqua la résidence.
+
+— Ça a commencé cette nuit. Les gens qui ont réussi à sortir sont venus chez moi. Il y a encore du monde là-dedans.
+
+La façade du bâtiment voisin était noircie. Une partie de la couverture s'était effondrée dans la cour commune, condamnant un accès. Des habitants criaient depuis une fenêtre du premier étage.
+
+Adam aperçut une femme qui respirait difficilement près de l'entrée.
+
+Il se précipita vers elle.
+
+Nathan leva les yeux vers les fenêtres.
+
+— Il faut qu'on sache combien ils sont.
+
+Un homme assis sur le trottoir lui répondit.
+
+— Ma sœur est là-haut. Elle a deux gamins. Il y a aussi un vieux qui marche presque plus.
+
+Dante activa sa perception.
+
+La plupart des personnes présentes étaient signalées en vert ou en gris.
+
+Deux hommes qui se tenaient près d'un véhicule étaient rouges.
+
+Owen les remarqua également.
+
+— Nathan.
+
+Il lui montra les individus.
+
+Ils surveillaient les habitants qui sortaient de la résidence. L'un d'eux tenait un sac qu'une femme essayait de récupérer.
+
+— C'est à moi !
+
+— Tu veux sortir du quartier avec nous ou pas ?
+
+Dante comprit.
+
+Ces hommes n'étaient pas venus porter secours aux habitants. Ils profitaient de la situation pour obtenir ce qui leur restait.
+
+Nathan s'avança vers eux.
+
+— Laissez-lui son sac.
+
+L'homme le regarda de haut en bas.
+
+— T'es qui, toi ?
+
+— Quelqu'un qui vient chercher des gens.
+
+Il ne recula pas lorsque l'autre s'approcha. Owen resta près de lui.
+
+Alex récupéra le sac lorsque l'homme finit par le jeter aux pieds de la femme.
+
+— On se tire, dit son compagnon.
+
+Avant de remonter dans le véhicule, il lança un regard à Dante.
+
+— Vous allez bientôt comprendre qu'ici, les choses ont changé.
+
+Dante le regarda partir.
+
+Il aurait aimé savoir pour qui il travaillait.
+
+Mais un cri retentit au-dessus de lui.
+
+***
+
+La fumée avait diminué. Les secours n'étaient toujours pas arrivés.
+
+Un habitant, Liam, avait travaillé dans l'entretien de la résidence. Il leur expliqua que plusieurs personnes s'étaient réfugiées dans une partie du bâtiment épargnée par l'incendie. L'accès principal était encombré de débris.
+
+Nathan lui demanda de rester auprès d'Alex et de leur signaler les personnes qui avaient déjà quitté les lieux.
+
+Puis il se tourna vers Dante.
+
+— On peut les atteindre depuis la cour. Adam, tu restes avec les blessés ?
+
+Adam acquiesça.
+
+Un garçon venait de sortir, soutenu par sa mère, et toussait sans parvenir à reprendre son souffle.
+
+Dante suivit Nathan et Owen jusqu'à la cour.
+
+Ils aperçurent une femme derrière une fenêtre ouverte. Elle tenait un enfant contre elle.
+
+— On est là ! cria Nathan.
+
+Un autre habitant leur indiqua un passage encore utilisable vers les logements épargnés.
+
+Ils y accédèrent avec lui, sans pénétrer dans la partie incendiée. Plusieurs personnes attendaient dans le couloir, incapables de franchir seules les obstacles qui les séparaient de la sortie.
+
+Nathan prit le plus jeune enfant dans ses bras. Owen aida un homme âgé à se relever.
+
+Dante aperçut une femme qui refusait de quitter son appartement.
+
+— Mon père est encore dedans !
+
+L'homme était allongé près de la porte, conscient mais incapable de marcher.
+
+Dante et Nathan le soulevèrent.
+
+Ils venaient de rejoindre la cour lorsque le vent fit bouger une partie de la structure endommagée du bâtiment voisin.
+
+Un craquement sec retentit.
+
+— Attention ! cria Owen.
+
+Des fragments se détachèrent au-dessus d'eux.
+
+Dante aperçut un morceau de bois qui tombait vers l'enfant que Nathan venait de remettre à sa mère.
+
+Il se concentra.
+
+Le morceau dévia et heurta le sol à quelques pas d'eux.
+
+Un second débris tomba derrière lui. Il n'essaya pas de le détourner. Il entraîna la mère et son enfant vers la sortie.
+
+Nathan et Owen amenèrent l'homme âgé auprès d'Adam.
+
+Dante retourna chercher les dernières personnes avec Liam.
+
+Lorsqu'ils ressortirent, Nathan avait déjà regroupé les habitants à distance des bâtiments endommagés. Il avait demandé à ceux qui le pouvaient d'aider Adam à transporter les blessés.
+
+Dante regarda autour de lui.
+
+— Tout le monde est sorti ?
+
+— Il manque personne, répondit Liam après avoir vérifié avec les habitants.
+
+Dante souffla.
+
+Une notification apparut.
+
+[Accomplissement reconnu.]
+
+[Intervention de secours coordonnée.]
+
+[Première équipe d'intervention constituée.]
+
+[Récompense : 300 CR.]
+
+[Transmission de compétences débloquée.]
+
+Il fixa la dernière ligne.
+
+— Dante ! appela Adam.
+
+Il referma immédiatement le système.
+
+***
+
+Adam était agenouillé près de l'homme âgé.
+
+— Je peux pas le laisser ici.
+
+L'homme répondait à ses questions, mais son état inquiétait Adam. Il aurait eu besoin de moyens d'examen dont il ne disposait pas.
+
+Dante regarda la nouvelle rubrique.
+
+[Transmission de compétences.]
+
+Des catégories étaient désormais accessibles. Certaines concernaient le combat, d'autres la production, les soins ou les activités du territoire.
+
+Il sélectionna la catégorie médicale.
+
+[Diagnostic médical I — 200 CR.]
+
+[Identification des anomalies physiques chez un patient examiné par le bénéficiaire.]
+
+[Bénéficiaire compatible détecté : Adam.]
+
+Il ne réfléchit pas longtemps.
+
+— Adam. Viens voir.
+
+Son frère le rejoignit à quelques pas des autres.
+
+Dante lui montra l'interface.
+
+— Tu veux essayer ?
+
+Adam lut la description.
+
+— Ça me permet de savoir ce qu'il a ?
+
+— C'est ce que ça dit.
+
+— Alors oui.
+
+Dante confirma l'attribution.
+
+[Consentement du bénéficiaire confirmé.]
+
+[Diagnostic médical I transmis.]
+
+[Crédits restants : 400 CR.]
+
+Adam porta une main à son front.
+
+— Ça va ? demanda Dante.
+
+— Oui. Attends.
+
+Il retourna auprès du blessé et reprit son examen.
+
+Il resta silencieux un long moment.
+
+— Tu as mal ici ?
+
+L'homme acquiesça.
+
+Adam posa quelques questions supplémentaires. Il regarda ensuite Dante.
+
+— Il faut le transporter avec précaution. Je crois qu'il a une blessure interne. Je ne peux pas la traiter ici.
+
+Dante sentit un frisson lui parcourir le dos.
+
+Son frère venait d'obtenir une capacité qui pouvait lui permettre de déceler ce que ses seuls moyens ordinaires ne lui permettaient pas de voir.
+
+Cela ne faisait pas de lui un chirurgien.
+
+Mais Adam avait désormais une chance supplémentaire de comprendre ce qui menaçait ses patients.
+
+Ils organisèrent le départ des blessés vers le refuge, où Adam disposait de meilleures conditions de soins. Alex proposa d'accueillir provisoirement les autres dans son local et chez les habitants qui avaient de la place.
+
+Plusieurs familles demandèrent à rejoindre Dante.
+
+Liam souhaitait également quitter le quartier avec sa sœur, Erin, et ses deux enfants, Finn et Ellie.
+
+Ils convinrent d'effectuer plusieurs trajets.
+
+***
+
+Lors du retour suivant, Nathan s'assit près de Dante dans la cour du refuge.
+
+— Je crois que je vais dormir deux jours.
+
+Il avait retiré son gilet. Ses bras portaient plusieurs marques laissées par les débris et les objets qu'il avait déplacés.
+
+Dante ouvrit discrètement la rubrique de transmission.
+
+[Renforcement physique I — 200 CR.]
+
+[Augmentation temporaire des capacités physiques lors de l'activation par le bénéficiaire.]
+
+[Bénéficiaire compatible détecté : Nathan.]
+
+Il avait envie de lui offrir cette compétence.
+
+Mais contrairement à Adam, Nathan ignorait tout de son système.
+
+Il sélectionna l'option.
+
+[La transmission ne confère pas d'accès au système.]
+
+[Le bénéficiaire doit accepter l'attribution.]
+
+Dante releva les yeux.
+
+— Nathan, il faut que je te parle d'un truc.
+
+Le jeune homme le regarda.
+
+— Encore un équipement bizarre ?
+
+— Pas exactement.
+
+Dante chercha ses mots.
+
+— Tu te souviens de Marcus ? De sa force ?
+
+Nathan cessa de sourire.
+
+— Je risque pas d'oublier.
+
+— Il existe des capacités que certaines personnes peuvent recevoir. Je peux t'en proposer une. Ça devrait te permettre de devenir plus fort pendant un court moment. Mais ça ne remplacera pas l'entraînement.
+
+Nathan le dévisagea.
+
+— Tu plaisantes ?
+
+— Non.
+
+— Et tu peux faire ça ?
+
+— Oui. Si tu acceptes.
+
+Nathan regarda ses mains.
+
+— Ça va me rendre comme lui ?
+
+— Ce n'est pas ta personnalité que ça va changer.
+
+Nathan demeura silencieux quelques secondes.
+
+— D'accord.
+
+Une notification apparut devant Dante.
+
+[Consentement du bénéficiaire confirmé.]
+
+[Renforcement physique I transmis.]
+
+[Crédits restants : 200 CR.]
+
+Nathan se redressa brusquement.
+
+— Qu'est-ce que...
+
+Il ouvrit et referma les mains.
+
+— T'as fait quoi ?
+
+— Essaie de te lever.
+
+Nathan se leva.
+
+Il ramassa une caisse de matériel qui se trouvait près du mur. Il la souleva avec une facilité qui le surprit visiblement, puis la reposa.
+
+— Elle est vide ?
+
+Dante secoua la tête.
+
+Nathan la souleva une seconde fois.
+
+Il éclata de rire.
+
+Puis son sourire disparut. Il venait de réaliser ce que cela signifiait.
+
+— Attends. Tu peux faire ça avec d'autres personnes ?
+
+— Pas avec n'importe qui. Et ça me coûte quelque chose.
+
+Nathan regarda la caisse.
+
+— Marcus avait reçu un truc comme ça ?
+
+Dante pensa à la force de l'homme, puis au message qu'il n'avait pas reçu en l'affrontant.
+
+Il n'avait toujours pas de certitude.
+
+— C'est possible.
+
+Nathan s'assit.
+
+— Et toi ?
+
+— On en reparlera.
+
+Dante ne lui montra ni l'interface ni ses propres capacités. Il voulait que Nathan comprenne d'abord ce qu'il venait d'accepter.
+
+Quelques instants plus tard, le jeune homme essaya de soulever la caisse à nouveau.
+
+Cette fois, elle lui parut bien plus lourde.
+
+— C'est déjà fini ?
+
+— Apparemment.
+
+Nathan sourit.
+
+— Ça va demander du travail.
+
+Dante sourit à son tour.
+
+— Exactement.
+
+***
+
+Le dernier trajet ramena Liam, Erin, Finn et Ellie, ainsi que deux autres adultes, Tess et Felix.
+
+Six personnes avaient choisi de s'installer au refuge. Les autres avaient préféré demeurer auprès de leurs proches ou trouver un hébergement provisoire chez Alex.
+
+Maya et Vera préparèrent des couchages. Eva aida Martin à répartir les provisions. Helena prit en charge l'accueil avec Selene.
+
+Dans l'atelier, les machines tournaient encore.
+
+Dante passa devant la pièce de soins. Adam y examinait l'homme âgé, Henrik, qui était resté au refuge pour être soigné sans avoir encore décidé s'il souhaitait s'y installer.
+
+Son frère leva les yeux.
+
+— Tu sais ce que ça change, ton truc ?
+
+— Quoi ?
+
+— Je vois des choses que j'aurais jamais pu repérer ici. Mais il me manque toujours du matériel et des gens formés.
+
+Dante acquiesça.
+
+Ils n'avaient pas fini de progresser.
+
+La balise vibra.
+
+Alex venait d'envoyer un message.
+
+[Les deux types de ce matin sont revenus dans le quartier. Ils proposent de la nourriture aux gens qui acceptent de travailler pour eux.]
+
+Un second message suivit.
+
+[Ils disent que plusieurs immeubles sont désormais sous la protection de Victor.]
+
+Dante relut le prénom.
+
+Pendant un instant, le bruit des machines sembla s'éloigner.
+
+Il revit les files d'attente devant les distributions. Les hommes chargés de surveiller les sacs. Les habitants qui baissaient la tête pour obtenir de quoi nourrir leurs enfants.
+
+Dans sa première vie, Victor avait attendu que la faim fasse son travail.
+
+Ensuite, il avait pris le contrôle de ce qui restait.
+
+Dante regarda Nathan, qui expliquait à Owen comment ils allaient organiser la prochaine sortie.
+
+Il regarda Adam, puis les ateliers et les nouvelles constructions.
+
+Cette fois, Victor ne trouverait pas devant lui les mêmes personnes désespérées.
+
+Dante répondit à Alex.
+
+[Ne prends aucun risque. Dis-moi seulement ce que tu apprends.]
+
+Il rangea la balise.
+
+Il savait désormais qu'un homme pouvait recevoir une force qu'il n'avait jamais possédée auparavant.
+
+Il venait lui-même de transmettre une telle capacité.
+
+Et il se demandait qui avait donné la sienne à Marcus.
