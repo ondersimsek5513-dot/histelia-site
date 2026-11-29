@@ -7311,3 +7311,355 @@ Il posa la pièce sur la table.
 Puis il se tourna vers Dante.
 
 — Je crois que nous avons des choses à nous dire.
+
+## Tome 1 — Chapitre 16 : Le marchand de l'impossible
+
+— Oscar, dit l'homme en lui tendant la main.
+
+— Dante.
+
+Le marchand demanda à ses clients de revenir dans une dizaine de minutes, puis l'invita à le suivre dans l'entrepôt.
+
+Nathan et Felix restèrent près de l'entrée.
+
+À l'intérieur, plusieurs étagères occupaient un espace délimité par des cloisons de bois. Des cartons soigneusement étiquetés étaient empilés contre les murs.
+
+— Vous êtes le premier comme moi que je rencontre, déclara Oscar.
+
+— Le deuxième pour ma part.
+
+— Il fait quoi, l'autre ?
+
+— Il protège des gens.
+
+Oscar parut surpris.
+
+— Et toi ?
+
+— Je reconstruis.
+
+Le marchand regarda sa table de travail, couverte de factures manuscrites.
+
+— Moi, je vends.
+
+Il sourit.
+
+Dante lui tendit la liste d'Adam.
+
+Oscar parcourut les premières lignes.
+
+— Du matériel de perfusion, des pansements stériles, des appareils pour mesurer la saturation... Tu as un hôpital ?
+
+— Un infirmier. Mon frère. Il essaie aussi d'aider d'autres soignants.
+
+Oscar posa le papier.
+
+— J'ai une partie de ça ici. Pour le reste, je peux obtenir certaines références à la demande.
+
+— Même si elles ne sont plus fabriquées ?
+
+— C'est justement ce qui fait mon intérêt.
+
+Il ouvrit un carton et en sortit un tensiomètre neuf, encore emballé.
+
+Dante examina la boîte. Il connaissait ce modèle. Adam en avait utilisé un pendant ses années de service.
+
+— Et tes prix ?
+
+— Ça dépend de ce qu'on me propose.
+
+— Des aliments non périssables, des produits d'hygiène, des outils. Je peux aussi faire fabriquer des pièces dans notre atelier.
+
+Oscar se redressa.
+
+— Vous avez des machines qui tournent ?
+
+— Quelques-unes.
+
+Le marchand prit un carnet et nota quelque chose.
+
+— Depuis trois semaines, on me demande des roulements, des pièces pour réparer des pompes, des courroies... Les gens qui savent encore faire fonctionner un atelier valent presque autant que moi.
+
+Il désigna les étagères.
+
+— Je peux trouver des marchandises. Mais les livrer, les stocker, les revendre et disposer de quelque chose à échanger, c'est une autre histoire.
+
+— Tu voudrais t'installer quelque part ?
+
+— J'aimerais surtout pouvoir faire des affaires dans dix endroits différents sans passer ma vie sur la route.
+
+Dante eut un rire.
+
+— Je comprends.
+
+Ils passèrent aux choses sérieuses.
+
+Oscar avait besoin de produits courants dont il connaissait déjà les acheteurs. Dante, lui, pouvait fournir en quantité plusieurs articles acquis avant l'effondrement.
+
+Ils convinrent d'un premier échange : du matériel médical, un lot de raccords et de composants électriques contre des réserves de savon, de conserves et de produits d'entretien.
+
+Dante rejoignit seul son véhicule, sortit discrètement de son inventaire les caisses nécessaires, puis appela Felix pour l'aider à les transporter.
+
+Oscar vérifia les marchandises avant de lui remettre le matériel.
+
+— Si tout le monde négociait comme toi, dit-il, je pourrais fermer une heure plus tôt.
+
+— Tu fermes à quelle heure ?
+
+— Quand j'ai fini de gagner de l'argent.
+
+Dante éclata de rire.
+
+Une notification apparut devant lui.
+
+[Accomplissement reconnu : première transaction entre détenteurs de systèmes.]
+
+[Complémentarité économique et territoriale établie.]
+
+[Récompense exceptionnelle : infrastructure de transport spatial.]
+
+Dante cessa de rire.
+
+***
+
+[Portail spatial — infrastructure physique permanente.]
+
+[Transport de personnes et de marchandises entre deux portails reliés.]
+
+[Deux portails attribués.]
+
+[De nouveaux portails sont disponibles à l'achat.]
+
+Dante relut chaque ligne.
+
+Il s'écarta de quelques pas, prétextant avoir besoin de vérifier son chargement.
+
+Une représentation de deux cadres métalliques apparut dans son interface. Il pouvait les installer séparément, sur des emplacements qu'il avait visités, à condition d'obtenir l'accord des responsables des lieux.
+
+Le propriétaire du réseau contrôlait les autorisations de passage. Aucune personne non autorisée ne pouvait traverser la surface d'un portail, même si celui-ci était en fonctionnement.
+
+Dante contempla les deux symboles.
+
+Il venait de trouver la solution à l'un des plus gros problèmes de la reconstruction.
+
+— Oscar !
+
+Le marchand sortit de l'entrepôt.
+
+— Tu as toujours envie de faire des affaires dans dix endroits différents ?
+
+— Évidemment.
+
+— Il faudrait qu'on reparle de ton problème de transport.
+
+***
+
+Oscar possédait un petit local indépendant à l'arrière de l'entrepôt. Il en avait obtenu l'usage en échange de fournitures au groupe qui administrait le marché.
+
+Le bâtiment était sec et suffisamment grand pour y déposer plusieurs palettes. La porte pouvait être fermée et le groupe qui gérait les lieux assurait une surveillance commune.
+
+Dante proposa d'y installer une infrastructure qui permettrait de relier le marché à son refuge.
+
+— Relier comment ? demanda Oscar.
+
+— Tu vas voir.
+
+Ils obtinrent l'accord des responsables, qui exigèrent que les marchandises transportées restent soumises aux mêmes règles d'échange que celles des autres commerçants.
+
+Oscar déplaça quelques caisses pour libérer un espace.
+
+Dante posa la main contre le mur.
+
+Une structure métallique apparut sur le sol, puis se dressa lentement devant eux.
+
+Oscar fit un bond en arrière.
+
+Le cadre, haut d'un peu plus de deux mètres, était traversé de fines lignes bleues. Il ressemblait à l'entrée d'une porte sans battant, solidement fixée à son socle.
+
+— Tu viens de fabriquer ça ?
+
+— Oui.
+
+Oscar passa derrière la structure.
+
+— Et c'est censé faire quoi ?
+
+— Pour l'instant, rien. Il faut que j'installe l'autre.
+
+Dante lui expliqua qu'il reviendrait autrement que par la route.
+
+Le marchand le regarda avec une expression incrédule.
+
+— Si j'ai bien compris, tu veux me faire croire que je pourrai passer de ce bâtiment à chez toi en franchissant cette porte ?
+
+— C'est l'idée.
+
+Oscar regarda de nouveau le cadre.
+
+Il ne plaisantait plus.
+
+— Si ça fonctionne, viens me chercher dès que tu peux.
+
+***
+
+Le retour au refuge se fit en voiture.
+
+Dante trouva Adam dans sa pièce de soins et déposa le matériel médical devant lui.
+
+Son frère ouvrit les cartons avec l'aide d'Erin.
+
+— C'est exactement ce qu'il nous fallait.
+
+Il prit le tensiomètre, vérifia les accessoires, puis chercha la liste qu'il avait confiée à Dante.
+
+— Il peut en avoir d'autres ?
+
+— Oui. Mais attends de voir ce que j'ai à te montrer.
+
+Dante lui présenta les nouvelles possibilités de son système lorsqu'ils furent seuls.
+
+Adam resta silencieux quelques secondes.
+
+— Tu te rends compte ? Si on en met un chez Alex, je pourrais aller soigner les gens là-bas sans mobiliser une voiture et deux personnes à chaque fois.
+
+— J'y ai pensé.
+
+— Et chez les agriculteurs ?
+
+— Aussi.
+
+Ils se mirent à rire. Ils énuméraient déjà les endroits qu'ils auraient aimé relier avant de se rappeler qu'ils ne disposaient que de deux portails.
+
+Nathan leur conseilla de choisir un local dont l'accès pourrait être surveillé sans perturber le reste du refuge. Elias proposa une ancienne remise attenante à la cour, débarrassée de son contenu la veille.
+
+Dante fit installer le deuxième cadre.
+
+Les deux symboles s'illuminèrent dans son interface.
+
+[Connexion établie : deux portails actifs.]
+
+[Destination disponible.]
+
+Il autorisa son frère, Nathan, Martin et Oscar. Il pouvait modifier les permissions à tout moment. Il choisit de limiter les premiers passages à ce petit groupe, le temps d'organiser l'utilisation de la machine.
+
+La surface vide du cadre se couvrit d'un voile bleu.
+
+Maya, Vera et les enfants s'étaient rapprochés. Elias observait le socle, cherchant d'où provenait l'énergie nécessaire.
+
+— Tu vas vraiment entrer là-dedans ? demanda Adam.
+
+— Oui.
+
+Dante franchit le seuil.
+
+Il retrouva instantanément le petit local de la gare.
+
+Oscar, assis sur une caisse, se leva si vite que son carnet tomba au sol.
+
+— Non...
+
+Dante lui sourit.
+
+— Tu viens ?
+
+Le marchand ramassa son carnet et franchit le portail à son tour.
+
+***
+
+— Il était à la gare il y a une seconde, annonça Dante.
+
+Martin regarda Oscar, puis le portail.
+
+— Une seconde ?
+
+Oscar fit quelques pas dans la cour. Il regarda les logements, le potager, les panneaux solaires et l'atelier.
+
+— C'est donc ça, ton refuge ?
+
+Dante acquiesça.
+
+Milo s'approcha du portail.
+
+— Moi aussi, je veux y aller !
+
+Vera le retint par la main.
+
+— Plus tard.
+
+Oscar retourna chercher une caisse de marchandises et la transporta au refuge dans un chariot. Le passage ne prit que quelques instants.
+
+Martin éclata de rire.
+
+— On peut vraiment faire venir du matériel comme ça ?
+
+— Tant qu'on a un portail à l'autre bout, répondit Dante.
+
+Martin regarda les caisses.
+
+— Et on peut en installer d'autres ?
+
+— Pas tout de suite. Mais oui.
+
+Elias n'avait pas quitté le cadre des yeux.
+
+— Je ne vois ni alimentation extérieure ni mécanisme qui expliquerait ce qui vient de se passer.
+
+— Pour une fois, tu n'es pas obligé de tout comprendre, lui lança Leon.
+
+— C'est précisément pour ça que ça m'énerve.
+
+Oscar visita l'atelier avec eux. Il découvrit les pièces que Soren et Leon avaient commencé à fabriquer pour les agriculteurs.
+
+Il sortit son carnet.
+
+— J'ai déjà trois personnes qui pourraient avoir besoin de vos services.
+
+Martin lui proposa de prendre en charge les échanges courants avec lui. Ils pourraient fixer des commandes sans solliciter Dante à chaque transaction.
+
+Adam demanda également au marchand de rechercher quelques appareils supplémentaires.
+
+Oscar accepta d'étudier leurs demandes.
+
+Il avait toujours l'intention de commercer pour son propre compte. Dante, de son côté, ne lui réclamait aucune exclusivité. Il bénéficiait simplement d'un accès au portail tant que leur accord était respecté.
+
+Avant de repartir, Oscar demanda à Dante de lui accorder quelques minutes.
+
+— Il y a quelque chose que tu devrais savoir. Les hommes de Victor m'ont déjà proposé un marché.
+
+Dante se retourna.
+
+— Quel genre de marché ?
+
+— Ils veulent que je leur réserve une partie de mes marchandises. Ils disent qu'ils peuvent me garantir un accès à plusieurs quartiers en échange.
+
+— Tu as accepté ?
+
+— J'ai refusé l'exclusivité. Mais j'ai déjà vendu des produits à leurs représentants.
+
+Oscar rangea son carnet.
+
+— Le problème, c'est qu'ils ont de plus en plus de choses à échanger. Et ça ne vient pas toujours de ce qu'ils produisent eux-mêmes.
+
+Dante se rappela la conversation entendue près de la gare.
+
+Les habitants qui travaillaient pour obtenir de la nourriture. Les commerçants à qui l'on voulait imposer des conditions.
+
+— Fais attention, dit-il.
+
+— À toi aussi, Dante.
+
+Oscar franchit le portail.
+
+De l'autre côté du cadre, la silhouette du marchand disparut.
+
+Dante resta seul devant la lumière bleue.
+
+Il ouvrit la liste des infrastructures disponibles.
+
+[Portail spatial supplémentaire — disponible à l'achat.]
+
+Son regard se posa sur la carte de la région.
+
+Un jour, il pourrait relier des fermes, des ateliers, des centres de soins et des communautés entières.
+
+Pour la première fois, la distance ne lui semblait plus être la principale limite de ce qu'il pouvait construire.
