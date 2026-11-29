@@ -8019,3 +8019,369 @@ Il attendit qu'elle s'éloigne.
 Puis il tourna les yeux vers le panneau lumineux.
 
 Pour la première fois depuis qu'ils l'avaient installé, il espérait vraiment que Dante avait eu raison de lui faire confiance.
+
+## Tome 1 — Chapitre 18 : Le domaine de Rowan
+
+Dante reconnut Kira devant l'entrée d'un ancien centre de formation professionnelle.
+
+— Vous avez pris votre temps !
+
+— On a dû faire un détour, répondit Felix.
+
+Derrière les grilles, plusieurs bâtiments entouraient une grande cour. Un homme en tenue de travail réparait une camionnette. Des soldats équipés d'armes à feu surveillaient les entrées, tandis que d'autres accompagnaient un groupe de personnes chargées de sacs.
+
+Rowan vint à leur rencontre.
+
+— Dante !
+
+Ils se serrèrent la main.
+
+— C'était ça, ton camp ? demanda Dante en regardant autour de lui.
+
+— Non. On a déménagé. L'autre endroit était devenu trop petit.
+
+Rowan salua Owen, Felix et Leon avant de les inviter à le suivre.
+
+Ils traversèrent un ancien gymnase transformé en dortoir. Des familles y occupaient des espaces séparés par des cloisons légères. Dans les anciens ateliers de formation, plusieurs personnes réparaient des équipements.
+
+Dante aperçut des enfants qui suivaient un cours improvisé.
+
+— Combien vous êtes ?
+
+— Cent trente-deux. Quarante combattants, dont certains ont encore beaucoup à apprendre.
+
+Dante ralentit.
+
+Quarante.
+
+Nathan disposait de quatorze volontaires, lui compris, et seule une partie d'entre eux était réellement prête à intervenir.
+
+Rowan lui montra une cour réservée aux entraînements.
+
+— Regarde.
+
+Un soldat leva son bras. Une plaque lumineuse apparut devant lui. L'homme qui lui faisait face portait un gilet de protection ordinaire et tenait un bâton d'entraînement.
+
+Le bâton frappa la plaque et rebondit.
+
+— Attends, dit Owen. Lui aussi, il a un pouvoir ?
+
+Rowan sourit.
+
+— Lui et vingt-trois autres.
+
+Dante observa un deuxième groupe. Une femme franchit une distance considérable en quelques foulées. Plus loin, deux soldats maintenaient ensemble une protection translucide que ni l'un ni l'autre n'aurait pu produire seul.
+
+Certains portaient des équipements ordinaires. D'autres disposaient de protections traversées de fines lignes lumineuses. Rowan lui montra également une arme à feu dont son système avait amélioré la résistance.
+
+Le contraste avec son propre refuge était saisissant.
+
+Rowan demanda à Dante de venir un peu à l'écart.
+
+— J'ai débloqué une faculté qui permet à des volontaires d'éveiller une spécialisation militaire. Je les appelle les classes.
+
+— Ils peuvent tous faire la même chose ?
+
+— Non. Lui, là-bas, c'est une Sentinelle. Kira est devenue Éclaireuse. Silas a choisi l'Avant-garde.
+
+Il désigna les soldats qui maintenaient leur protection commune.
+
+— Ils progressent en s'entraînant et en accomplissant certaines choses. Je n'ai pas besoin de leur transmettre une nouvelle compétence chaque fois qu'ils évoluent.
+
+Dante regarda Kira.
+
+Il comprenait mieux pourquoi Rowan disposait d'autant de combattants capables d'utiliser des pouvoirs.
+
+Là où Dante attribuait des capacités spécialisées à des personnes dont les talents pouvaient concerner aussi bien la médecine que la construction, Rowan formait de véritables soldats dotés d'une progression propre.
+
+— Tu as fait du chemin, dit Dante.
+
+— Toi aussi, apparemment. Kira m'a raconté une histoire de portes magiques.
+
+— J'en ai apporté une.
+
+Rowan éclata de rire.
+
+— J'espère que tu as aussi apporté de quoi réparer mon installation électrique.
+
+Leon leva la main.
+
+— Ça, c'est pour moi.
+
+***
+
+Ils passèrent une partie de l'après-midi à examiner les besoins de la base.
+
+Rowan disposait de véhicules, d'équipements récupérés au cours de ses interventions et de personnes capables de les entretenir. En revanche, il lui manquait des installations adaptées pour fabriquer certaines pièces et loger convenablement tous les civils.
+
+Leon prit des notes pendant que Dante et Rowan convenaient de leurs premiers échanges.
+
+Ils rencontrèrent ensuite plusieurs familles intéressées par le refuge de Dante. Celui-ci leur expliqua qu'ils pourraient le visiter avant de prendre une décision.
+
+Une femme lui demanda si son fils serait obligé de travailler dans les ateliers.
+
+— Non. On a besoin de monde, mais ce n'est pas une condition pour accueillir votre famille.
+
+Elle sembla rassurée.
+
+Rowan leur proposa un ancien local de rangement pour accueillir le portail.
+
+Dante examina la pièce, puis ouvrit discrètement la représentation de l'infrastructure.
+
+Le lieu était compatible.
+
+— Ça ira, dit-il.
+
+— Tu peux l'installer ici, confirma Rowan.
+
+Leon demanda qu'on termine d'abord de dégager les affaires entreposées dans la pièce. Deux personnes vinrent l'aider.
+
+Rowan emmena Dante dehors.
+
+— Il faut que je te parle de quelque chose.
+
+Son expression avait changé.
+
+Il lui montra un bâtiment à l'autre bout de la cour. Une partie de sa façade avait été reconstruite récemment.
+
+— Il y a deux semaines, on a récupéré des familles qui fuyaient un groupe. Un homme voulait leur prendre leurs véhicules et leurs réserves. Quand on est intervenus, il s'est mis à nous attaquer.
+
+— Un homme ?
+
+— Un seul.
+
+Rowan souleva légèrement sa manche. Une cicatrice récente parcourait son avant-bras.
+
+— J'ai cru que ma protection allait tenir. Elle a cédé.
+
+— Un détenteur ?
+
+Rowan acquiesça.
+
+— Son système s'appelle Destruction. Il m'a lui-même donné son nom. Darius.
+
+Il regarda ses soldats.
+
+— Je l'ai revu quelques jours après. Il voulait que je lui rende ce qu'on avait récupéré. Je lui ai dit qu'il pouvait toujours essayer.
+
+— Et il a essayé ?
+
+— Oui.
+
+Rowan eut un sourire sans joie.
+
+— J'ai dû battre en retraite. Deux de mes hommes sont encore incapables de reprendre leur service.
+
+Dante pensa à la force de Marcus. Il avait découvert depuis plusieurs semaines ce que pouvait faire un détenteur spécialisé dans un autre domaine que le sien.
+
+Mais Rowan n'était plus l'homme qu'il avait rencontré dans les ateliers industriels.
+
+Si quelqu'un pouvait lui imposer un tel recul...
+
+Une sirène retentit.
+
+Rowan se tourna brusquement.
+
+***
+
+Des cris s'élevèrent dans la cour.
+
+Dante aperçut des soldats qui accouraient vers les bâtiments.
+
+Un choc sourd secoua le sol. Les vitres d'un ancien atelier éclatèrent.
+
+Puis un pan de maçonnerie s'effondra.
+
+Au milieu de la poussière apparut un homme vêtu d'un manteau de combat sombre, le visage découvert. Il portait une grande épée dont la lame était parcourue de fissures rouge sombre.
+
+Derrière lui, quelques hommes armés s'avançaient.
+
+— Rowan ! cria-t-il.
+
+Dante vit son compagnon pâlir.
+
+— C'est lui.
+
+Les soldats ouvrirent le feu. Darius recula, son manteau déchiré à l'épaule. Il ne semblait pas apprécier davantage les balles qu'un autre homme.
+
+Mais lorsqu'il abattit son épée, une lueur rouge se propagea devant lui.
+
+Le sol se fendit.
+
+Plusieurs défenseurs furent projetés en arrière. Une Sentinelle parvint à protéger un camarade avec sa plaque lumineuse, qui se brisa sous l'impact.
+
+Rowan courut vers eux.
+
+Un large écran translucide apparut devant les soldats.
+
+Darius le reconnut immédiatement.
+
+— Encore ça ?
+
+Il frappa.
+
+La protection résista.
+
+Un deuxième impact fit apparaître des lignes rouges dans la surface lumineuse. Rowan serra les dents. Il tenta de repousser son adversaire par une impulsion de son bouclier.
+
+Darius recula de quelques pas.
+
+Puis il sourit.
+
+— Voilà. C'est mieux.
+
+Il leva de nouveau son épée.
+
+Dante vit la protection se fissurer avant même que le troisième choc ait complètement résonné.
+
+[Signature de système détectée à proximité.]
+
+Il regarda la lame de Darius. La lumière rouge qui y circulait semblait s'intensifier à chaque affrontement contre la protection de Rowan.
+
+Ce n'était pas seulement la force de ses coups.
+
+Quelque chose dans cette arme s'attaquait directement à ce qui leur résistait.
+
+Un hurlement le ramena à la réalité.
+
+Des familles sortaient du gymnase. Une femme tenait deux enfants par la main. D'autres couraient sans savoir où aller.
+
+— Dante ! appela Leon.
+
+Une partie du plafond venait de céder dans le bâtiment voisin.
+
+Dante regarda le local qu'ils avaient visité.
+
+Le portail.
+
+— Rowan ! Je peux sortir les civils d'ici !
+
+— Fais-le !
+
+***
+
+Au refuge, Nathan observait les indications qui venaient d'apparaître sur le panneau de surveillance.
+
+Les deux voitures s'étaient immobilisées à proximité de la propriété. Plusieurs personnes en étaient descendues.
+
+Il demanda aux habitants de rejoindre les abris.
+
+Durant les travaux des dernières semaines, Elias avait fait aménager et agrandir deux anciens espaces semi-enterrés de la propriété, dont les structures avaient été renforcées par Dante. Ils avaient prévu des réserves d'eau, des éclairages et suffisamment de place pour accueillir temporairement bien plus de personnes que les quarante-six résidents actuels.
+
+Vera et Eva y conduisirent les enfants.
+
+Adam préparait son matériel lorsqu'il entendit Martin l'appeler depuis la remise du portail.
+
+— Viens voir ! Il se passe quelque chose !
+
+Une nouvelle destination venait d'apparaître sur la surface lumineuse.
+
+***
+
+Dante confirma l'installation.
+
+Le cadre métallique se dressa dans le local de Rowan.
+
+[Connexion au réseau établie.]
+
+[Destination sélectionnée : refuge principal.]
+
+Owen arriva avec plusieurs civils. Felix soutenait un homme qui avait du mal à marcher.
+
+— On peut passer ?
+
+— Donnez-moi un instant.
+
+Dante ouvrit les autorisations du nouveau portail. Il désigna les personnes qu'Owen et Kira, revenue prêter main-forte, lui présentaient. Les premières familles purent traverser.
+
+Une petite fille refusa de lâcher la main de sa mère.
+
+— Elle vient aussi ? demanda-t-elle.
+
+— Bien sûr, répondit Dante.
+
+Il confirma leur passage.
+
+La lumière bleue les engloutit ensemble.
+
+Dante accorda une autorisation à Leon et lui demanda de rejoindre le refuge pour prévenir Adam. Quelques instants plus tard, l'homme revint.
+
+— Ils nous attendent dans les abris. Nathan a aussi signalé des gens suspects dehors.
+
+Dante se figea.
+
+— Des blessés ?
+
+— Pas pour l'instant. Adam dit qu'on peut continuer l'évacuation.
+
+Il hésita.
+
+— Allez-y, dit-il finalement. Faites passer les familles.
+
+De l'autre côté du portail, Adam reçut les premiers blessés. Erin l'aida à les examiner, tandis que Martin et Vera orientaient les autres vers les abris.
+
+Les arrivées se succédèrent.
+
+Personne ne savait encore combien de personnes il faudrait accueillir.
+
+À la base de Rowan, Kira se chargea d'accompagner d'autres groupes vers le portail. Dante continua d'accorder les autorisations aux civils à mesure qu'ils arrivaient.
+
+Un nouveau choc fit trembler le bâtiment.
+
+Felix leva les yeux.
+
+— Ça tient pas longtemps, dehors.
+
+Dante regarda les familles encore présentes.
+
+Il termina les autorisations du groupe suivant avant de confier à Owen la protection de la salle.
+
+— Personne ne passe sans mon accord. Fais-les patienter ici si d'autres arrivent. Je reviens dès que possible.
+
+Il sortit avec Felix.
+
+***
+
+Rowan était à genoux.
+
+Deux de ses soldats tentaient de maintenir une protection devant lui. La lumière de leurs boucliers vacillait.
+
+Darius s'avança.
+
+— C'est tout ce que tu as appris depuis la dernière fois ?
+
+Rowan releva la tête.
+
+Dante vit l'épée s'abattre.
+
+Il mobilisa sa domination spatiale.
+
+La lame dévia suffisamment pour manquer Rowan. Elle s'écrasa à côté de lui avec une violence qui souleva des fragments de béton.
+
+Darius tourna lentement la tête.
+
+Une expression de surprise apparut sur son visage.
+
+— Ah.
+
+Dante aida Rowan à se relever.
+
+— Les civils sortent, dit-il.
+
+Rowan essuya le sang au coin de sa bouche.
+
+— T'aurais dû venir un autre jour.
+
+— Je commence à m'en rendre compte.
+
+Darius les observa tous les deux. La lueur de son épée s'intensifia.
+
+— Deux détenteurs ?
+
+Il éclata de rire.
+
+— Ça devient intéressant.
+
+Dante sentit son bras trembler.
+
+Il n'avait détourné qu'une seule attaque.
