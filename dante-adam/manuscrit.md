@@ -6937,3 +6937,377 @@ Dans l'atelier, les machines venaient de redémarrer.
 Dante referma l'interface et se dirigea vers la maison.
 
 — Adam ! J'ai quelque chose à te raconter.
+
+## Tome 1 — Chapitre 15 : Au-delà du refuge
+
+— Dante ! Viens voir ça !
+
+Vera l'attendait derrière la grange, un panier rempli de laitues et de radis entre les mains.
+
+— Tu te souviens de quand on a planté ceux-là ?
+
+Trois semaines s'étaient écoulées depuis l'activation de la Croissance accélérée des cultures. Vera avait conservé quelques semis en dehors de la parcelle améliorée pour comparer leur développement.
+
+La différence était flagrante.
+
+— Nora est passée hier. Elle n'arrive pas à comprendre comment on a obtenu ça aussi vite.
+
+Selene arriva avec un second panier.
+
+— Et les poules nous ont donné quatre œufs ce matin.
+
+Magnus avait apporté six poules en échange des fournitures et du travail réalisé par Leon sur sa pompe. Un enclos avait été aménagé à l'écart du potager.
+
+Dante prit un radis.
+
+Dans sa première vie, il aurait traversé plusieurs quartiers pour en trouver un.
+
+[Accomplissement reconnu : première production alimentaire renouvelable.]
+
+[Récompense : 300 CR.]
+
+[Crédits disponibles : 400 CR.]
+
+Ils ne produisaient encore qu'une petite fraction de ce qu'ils mangeaient. Mais cette nourriture ne provenait ni de ses réserves ni d'un magasin abandonné.
+
+Une autre notification apparut.
+
+[Développement territorial et transmission de compétences confirmés.]
+
+[Restriction initiale de manifestation levée.]
+
+[La manifestation des compétences devant des tiers est désormais autorisée.]
+
+[La divulgation des fonctions internes du système demeure interdite.]
+
+Dante relut attentivement le message.
+
+Il appela Adam.
+
+***
+
+Une heure plus tard, Elias et Leon disposaient des parpaings devant les nouveaux logements. Ils avaient préparé les fondations d'un petit bâtiment destiné aux réserves agricoles.
+
+Dante leur demanda de reculer.
+
+— Je vais vous montrer quelque chose.
+
+Elias regarda Adam, qui se tenait un peu en retrait.
+
+— Quoi ?
+
+Dante sélectionna le plan que l'ingénieur lui avait préparé. Les matériaux nécessaires se trouvaient déjà sur place.
+
+Il confirma la Transformation territoriale.
+
+Les premières rangées de parpaings s'élevèrent devant eux.
+
+Elias ouvrit la bouche.
+
+Leon recula brusquement lorsque les éléments vinrent prendre leur place sans qu'aucune main ne les touche. Une ouverture se dessina à l'emplacement de la future porte.
+
+Le bruit attira plusieurs habitants. Martin sortit de l'atelier. Vera s'arrêta au milieu de la cour avec son panier.
+
+Quelques instants plus tard, les murs prévus par Elias étaient debout.
+
+Le silence dura jusqu'à ce que Milo s'écrie :
+
+— Encore !
+
+Leon s'approcha et posa sa main sur un parpaing.
+
+— Mais c'est quoi, ça ?
+
+Dante regarda Elias.
+
+— C'est une capacité que j'ai obtenue. Je peux assembler des constructions sur notre terrain, si j'ai les matériaux et des plans adaptés.
+
+L'ingénieur observa l'angle du mur.
+
+— C'est pour ça que tu construisais aussi vite ?
+
+— Oui.
+
+— Et le potager ?
+
+— J'ai aussi une capacité qui aide les cultures à pousser.
+
+Vera fixa le panier qu'elle tenait toujours.
+
+— Je savais bien qu'il y avait quelque chose !
+
+Plusieurs voix s'élevèrent en même temps. Iris voulait savoir si d'autres personnes possédaient des pouvoirs semblables. Martin demanda depuis combien de temps Dante pouvait faire cela.
+
+Nathan, lui, souriait.
+
+— Tu pourrais construire un étage ? demanda Elias.
+
+— Il faudra vérifier. Je ne peux pas faire n'importe quoi.
+
+— Et une serre ?
+
+— Probablement.
+
+Elias se mit à rire.
+
+— Attends, tu te rends compte de ce que ça veut dire ?
+
+Il partit chercher ses croquis, suivi de Leon.
+
+Martin resta silencieux un instant, puis regarda autour de lui.
+
+— Bon. Va falloir que je revoie mes estimations pour les matériaux.
+
+Dante éclata de rire.
+
+Nathan lui posa une main sur l'épaule.
+
+— Je crois que t'as encore quelques surprises pour nous.
+
+— Peut-être.
+
+Pour la première fois, Dante n'avait pas attendu la nuit ni demandé à Adam de détourner l'attention des habitants.
+
+Il ne leur avait pas expliqué d'où venaient réellement ses capacités.
+
+Mais il pouvait enfin construire avec eux sans avoir constamment à se cacher.
+
+***
+
+La communauté avait changé durant ces trois semaines.
+
+Adrian et Mila avaient terminé une première installation solaire capable d'alimenter les éclairages et certains appareils lorsque les batteries étaient suffisamment chargées. Le groupe électrogène restait nécessaire aux machines les plus puissantes.
+
+Nathan avait également progressé.
+
+Felix avait rejoint les quatre premiers membres capables d'assurer une intervention simple. Martin et Selene avaient accepté de suivre une formation de défense en complément de leurs occupations habituelles.
+
+— Dix volontaires, dont cinq qui débutent encore, expliqua Nathan. Je peux former deux groupes pour une sortie, mais pas les faire fonctionner en permanence.
+
+Dante hocha la tête.
+
+Adam, de son côté, était retourné deux fois en ville. Avec Leona et un pharmacien nommé Oliver, il avait aménagé une pièce où les habitants du quartier d'Alex pouvaient venir demander des soins.
+
+Il cherchait maintenant du matériel médical supplémentaire.
+
+Dante avait justement une piste.
+
+Avant de partir, il ouvrit sa branche Combat.
+
+[Déplacement spatial I — 300 CR.]
+
+[Déplacement individuel de courte portée vers un emplacement visible et libre.]
+
+Il consulta les limites. Il ne pourrait ni franchir un obstacle opaque ni transporter une autre personne avec lui. La répétition du déplacement provoquerait une fatigue croissante.
+
+[Acquisition confirmée.]
+
+[Crédits restants : 100 CR.]
+
+Il fixa le bout du chemin devant lui.
+
+Une sensation étrange lui traversa le corps.
+
+La cour disparut.
+
+Il se retrouva trois mètres plus loin, le cœur battant.
+
+Il regarda derrière lui, puis ses chaussures.
+
+— Ah ouais...
+
+Adam, qui venait de sortir de la maison, se figea.
+
+— Tu viens de te téléporter ?
+
+Dante sourit.
+
+Il lui fallut quelques essais espacés pour parvenir à se déplacer sans perdre l'équilibre.
+
+Il avait désormais autre chose à tester que sa capacité à dévier des objets.
+
+***
+
+Dante partit le lendemain avec Nathan et Felix vers la localité indiquée par Nora.
+
+Ils découvrirent une petite ville traversée par une rivière. Plusieurs commerces avaient été vidés. Pourtant, des draps séchaient aux fenêtres et des habitants entretenaient un jardin près d'une résidence.
+
+Il y avait même une petite foule devant un atelier de réparation de vélos.
+
+Dante ralentit.
+
+Il avait imaginé qu'il leur faudrait construire chaque bâtiment dont ils auraient besoin pour accueillir davantage de monde.
+
+Mais ici, il y avait déjà des maisons, des rues, des entrepôts, une école et un centre de santé fermé.
+
+Tout n'était pas en état. Une partie des habitants était partie. Les réseaux publics ne fonctionnaient plus correctement.
+
+Cependant, avec suffisamment de travail...
+
+— Tu regardes les maisons ? demanda Nathan.
+
+— Oui. Imagine ce qu'on pourrait faire avec tout ça.
+
+— Il faudrait beaucoup plus de monde.
+
+— Et beaucoup plus de matériel.
+
+Ils demandèrent leur chemin à un homme qui transportait du bois. Celui-ci leur indiqua l'ancienne gare de marchandises.
+
+En approchant de la place, ils entendirent des cris.
+
+Deux hommes tiraient une remorque à bras chargée de caisses sur une rue en pente. L'une des roues se brisa. La remorque bascula et glissa vers les étals qui occupaient le bas de la rue.
+
+Les passants s'écartèrent.
+
+Dante aperçut une femme qui tentait de dégager sa table.
+
+Il se concentra sur la remorque. Elle changea légèrement de direction, heurta le bord d'un massif de pierre et ralentit.
+
+Mais les caisses continuèrent de glisser.
+
+Dante se projeta devant l'étal. Il saisit le bras de la femme et l'entraîna sur le côté.
+
+Une caisse s'écrasa à l'endroit où il venait de se tenir.
+
+Nathan et Felix arrivèrent quelques secondes plus tard.
+
+— Tu... Comment t'as fait ça ? demanda Felix.
+
+— Une nouvelle capacité.
+
+La femme regarda les caisses renversées, puis Dante.
+
+— Vous étiez là-bas...
+
+Dante reprit son souffle.
+
+— Vous n'avez rien ?
+
+Elle secoua la tête.
+
+Nathan aida les deux hommes à relever la remorque et à récupérer leur chargement. Felix ramassa les marchandises tombées près des étals.
+
+Plusieurs personnes observaient encore Dante.
+
+Il s'éloigna avec ses compagnons avant qu'une foule ne se forme autour d'eux.
+
+— Tu peux vraiment disparaître comme ça ? demanda Felix.
+
+— Sur une petite distance, oui.
+
+— Et tu peux nous apprendre ?
+
+Nathan répondit avant Dante.
+
+— Apprends déjà à tenir une ronde sans oublier tes affaires.
+
+Felix protesta.
+
+Dante sourit, malgré la fatigue qu'il ressentait.
+
+***
+
+La gare était entourée de petits groupes de personnes.
+
+Certaines avaient installé des tables pour échanger leurs marchandises. Dante remarqua des outils, des pièces détachées, des vêtements, des graines et quelques aliments.
+
+Il sortit de son sac une liste préparée par Adam.
+
+Un homme derrière une table de matériel électrique lui indiqua un bâtiment plus loin.
+
+— Pour les médicaments, demandez au marchand qui s'installe dans l'ancien entrepôt.
+
+Dante leva les yeux.
+
+— Il est souvent là ?
+
+— Il passe quand il veut. Et il paraît qu'il peut obtenir à peu près tout.
+
+L'homme regarda autour de lui avant d'ajouter :
+
+— Profitez-en tant que vous pouvez.
+
+— Pourquoi ?
+
+— Les gens de Victor sont venus la semaine dernière. Ils veulent qu'on arrête de vendre certaines choses sans leur autorisation.
+
+Une femme à la table voisine intervint.
+
+— Ils contrôlent déjà plusieurs quartiers de la grande ville. Mon frère a dû s'engager chez eux pour avoir de quoi nourrir ses enfants.
+
+— Vous les avez rencontrés ? demanda Nathan.
+
+— Deux fois. Un de leurs hommes a tordu une grille métallique à mains nues.
+
+Dante échangea un regard avec Nathan.
+
+— Vous êtes sûre de ce que vous avez vu ?
+
+— J'étais à côté.
+
+Dante pensa à Marcus.
+
+Puis à Nathan, lorsqu'il avait soulevé cette caisse pour la première fois.
+
+Il n'avait aucune preuve que Victor disposait d'un pouvoir de transmission comparable au sien. Mais la possibilité devenait difficile à ignorer.
+
+— Et ici ? demanda Dante. Vous comptez accepter leurs conditions ?
+
+L'homme haussa les épaules.
+
+— Tant qu'on a d'autres moyens de se procurer de quoi vivre, non.
+
+Dante regarda les étals.
+
+Dans sa première vie, il avait vu Victor devenir puissant en contrôlant la distribution de nourriture.
+
+Aujourd'hui, il se tenait au milieu de personnes qui avaient encore le choix.
+
+***
+
+Un attroupement s'était formé devant l'ancien entrepôt de la gare.
+
+Un homme en manteau sombre était assis derrière une table, occupé à examiner les objets que lui présentaient ses clients.
+
+Une femme lui tendit une petite boîte contenant plusieurs bijoux.
+
+— Ça suffira ?
+
+Il en observa le contenu.
+
+— Pour ce que vous demandez, oui.
+
+Il prit les bijoux, ouvrit une mallette et en sortit deux boîtes de médicaments encore scellées.
+
+La femme les examina, incapable de dissimuler son soulagement.
+
+Dante s'approcha.
+
+Un autre client venait de déposer une pièce mécanique sur la table.
+
+— Il m'en faudrait deux comme ça. Neuves, si possible.
+
+Le marchand retourna la pièce entre ses doigts.
+
+— Laissez-moi regarder.
+
+Il fixa un instant un point dans le vide.
+
+Dante reconnut immédiatement cette manière de porter son regard sur quelque chose que les autres ne voyaient pas.
+
+Une notification apparut devant lui.
+
+[Signature de système détectée à proximité.]
+
+Le marchand releva brusquement la tête.
+
+Ses yeux rencontrèrent ceux de Dante.
+
+Il posa la pièce sur la table.
+
+— Messieurs, dit-il à ses clients, accordez-moi une minute.
+
+Puis il se tourna vers Dante.
+
+— Je crois que nous avons des choses à nous dire.
