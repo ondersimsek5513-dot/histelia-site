@@ -8767,3 +8767,361 @@ Puis Martin, Nathan et les habitants qui s'occupaient des familles.
 Il avait enfin construit quelque chose qui pouvait tenir debout sans lui.
 
 Pourtant, il n'avait jamais été aussi conscient de tout ce qu'il risquait de perdre.
+
+## Tome 1 — Chapitre 20 : Les conséquences de la bataille
+
+Le lendemain de l'attaque, Dante accorda les autorisations nécessaires à un groupe de volontaires et franchit le portail de Rowan avec eux.
+
+Elias et Leon l'accompagnaient. Derrière eux, plusieurs habitants transportaient des outils et du matériel.
+
+Rowan les attendait devant le gymnase.
+
+Une partie des familles qui occupaient autrefois le bâtiment avait passé la nuit au refuge. Leurs affaires étaient encore là, sous des morceaux de plafond et des débris de verre.
+
+— On a enterré notre homme ce matin, expliqua Rowan.
+
+Dante s'arrêta.
+
+— Comment il s'appelait ?
+
+— Gabriel.
+
+Rowan ramassa une photographie qui se trouvait parmi les affaires éparpillées. Un homme souriait devant un gâteau d'anniversaire.
+
+— Sa sœur est chez toi.
+
+Il tendit la photographie à Dante.
+
+— Tu pourras lui donner ?
+
+Dante acquiesça.
+
+Elias examina les bâtiments les moins endommagés. Il proposa de remettre en état plusieurs pièces avant d'entreprendre des travaux plus importants.
+
+Dante aurait aimé pouvoir utiliser sa Transformation territoriale ici. Mais la propriété de Rowan ne faisait pas partie de son territoire.
+
+Il pouvait néanmoins fournir les matériaux nécessaires et compter sur les compétences de ses compagnons. Ce serait déjà beaucoup.
+
+— On va commencer par rendre ces logements utilisables, dit Elias.
+
+Rowan lui présenta les personnes qui s'occupaient de l'entretien de la base.
+
+Dante les laissa travailler.
+
+Il retrouva Kira près du portail.
+
+— Nathan aimerait vous rencontrer, lui expliqua-t-il. Il voudrait que nos soldats s'entraînent avec les vôtres.
+
+— Il paraît qu'ils ont repoussé une attaque pendant qu'on se battait ici.
+
+— Oui.
+
+Kira regarda les dégâts autour d'elle.
+
+— Alors on aura probablement des choses à apprendre les uns des autres.
+
+***
+
+Les deux hommes capturés au refuge furent conduits devant Dante lorsque leur état le permit.
+
+Nathan resta avec lui.
+
+Le plus âgé des deux expliqua qu'il avait rejoint les hommes de Victor quelques semaines auparavant. Sa famille recevait des rations grâce à son engagement.
+
+— Si je rentre sans rien, ils vont me demander pourquoi les autres sont revenus sans nous.
+
+— Et si tu ne rentres pas ? demanda Dante.
+
+L'homme baissa les yeux.
+
+Il n'avait aucune idée de ce qui arriverait à ses proches.
+
+Dante pensa à Samuel, dans sa première vie. À ce qu'il lui avait raconté après avoir quitté les hommes de Victor.
+
+Il aurait voulu savoir combien de personnes étaient désormais prises dans cette organisation. Les deux prisonniers ne connaissaient qu'une petite partie de ce qui se passait en ville.
+
+Ils parlèrent de plusieurs points de distribution, d'hommes chargés de surveiller les commerçants et de nouvelles personnes qui avaient obtenu des responsabilités.
+
+L'un d'eux évoqua Marcus.
+
+— Il y en a d'autres comme lui maintenant.
+
+Dante se redressa.
+
+— Comme lui ?
+
+— Des types capables de faire des choses que personne ne pouvait faire avant.
+
+L'homme n'en savait pas davantage. Il avait surtout appris à ne pas contrarier ces hommes.
+
+Dante échangea un regard avec Nathan.
+
+Deux jours plus tard, ils laissèrent repartir les prisonniers, désarmés, avec de quoi poursuivre leur convalescence.
+
+Nathan n'était pas certain que ce soit la meilleure décision.
+
+— Ils savent où on habite.
+
+— Victor le sait déjà, répondit Dante.
+
+Il ne voulait pas transformer le refuge en prison. Et il ne disposait pas d'éléments permettant de garantir que retenir ces hommes protégerait davantage les habitants.
+
+***
+
+Au cours des douze jours suivants, le refuge changea d'apparence.
+
+Les abris cessèrent progressivement de servir de dortoirs.
+
+Les ateliers fournirent des éléments pour les nouveaux logements. Elias répartit les travaux entre plusieurs équipes, dont certaines étaient constituées d'anciens résidents de la base de Rowan.
+
+Dante utilisait sa Transformation territoriale lorsque les plans et les matériaux étaient prêts. Les habitants n'avaient plus la même réaction qu'à ses premières démonstrations. Ils savaient désormais qu'il pouvait accélérer certaines constructions.
+
+Ils continuaient pourtant de s'étonner chaque fois qu'un mur s'élevait devant eux.
+
+Oscar facilita l'approvisionnement en fournitures. Martin dut cependant reporter plusieurs commandes de clients pour réserver une partie du matériel aux logements.
+
+La nourriture représentait un problème plus urgent.
+
+Vera et Selene ne pouvaient pas faire pousser de quoi nourrir deux fois plus de monde du jour au lendemain. Les réserves de Dante compensaient provisoirement la différence.
+
+Nora et Magnus acceptèrent d'augmenter leurs livraisons en échange de nouvelles réparations et de fournitures. Cela ne suffirait pas éternellement.
+
+Un soir, Martin présenta à Dante la liste des familles.
+
+— Quarante-huit personnes ont décidé de s'installer ici. Les seize autres sont retournées chez Rowan. On a encore trois de ses soldats en soins. Les deux autres sont repartis.
+
+Dante parcourut les noms.
+
+Parmi eux figuraient des enfants, des personnes âgées, des artisans et des gens dont les compétences n'avaient rien d'exceptionnel.
+
+Tous avaient besoin d'un endroit où vivre.
+
+Il repéra la sœur de Gabriel. Elle avait choisi de rester.
+
+Il lui avait remis la photographie quelques jours auparavant. Elle l'avait tenue longtemps sans dire un mot.
+
+Dante referma la liste.
+
+[Accomplissement reconnu.]
+
+[Intégration durable de 48 résidents.]
+
+[Récompense : 2 400 CR.]
+
+[Population confirmée : 94.]
+
+Il resta un instant devant les chiffres.
+
+Il pouvait encore se rappeler le jour où dix personnes avaient franchi les portes du refuge.
+
+Il savait également ce qui se produisait lorsqu'une communauté grandissait plus vite que sa capacité à se défendre.
+
+Cette fois, il ne dépenserait pas tous ses crédits dans les logements.
+
+***
+
+Dante demanda à Adam de le rejoindre dans la grange.
+
+Il ouvrit la branche Transmission de compétences.
+
+Depuis l'attaque de Darius, Adam avait passé l'essentiel de ses journées auprès des blessés. Le diagnostic surnaturel lui avait permis de repérer des complications qui auraient pu passer inaperçues.
+
+Mais connaître l'étendue d'une blessure ne suffisait pas toujours à la soigner.
+
+[Guérison tissulaire I — 350 CR.]
+
+[Accélération limitée de la réparation des tissus superficiels compatibles.]
+
+[Ne remplace pas les soins nécessaires. Inefficace sur les lésions incompatibles avec le niveau actuel.]
+
+Dante lui montra la description.
+
+— Ça t'intéresse ?
+
+Adam la relut.
+
+— Tu plaisantes ?
+
+Dante confirma l'achat, puis la transmission avec son accord.
+
+Adam contempla ses mains.
+
+— Je ne sens rien.
+
+— Comme pour le diagnostic. Il faudra l'utiliser.
+
+Dans l'après-midi, Adam expliqua sa nouvelle capacité à Liam, dont la plaie au bras nécessitait encore des soins.
+
+Liam accepta qu'il l'utilise.
+
+Après avoir examiné la blessure et effectué les soins habituels, Adam posa sa main à proximité.
+
+Une lumière douce apparut.
+
+L'effet ne dura que quelques secondes. Les bords de la plaie se rapprochèrent légèrement, sans qu'elle disparaisse.
+
+Adam recommença son examen.
+
+— Ça a vraiment fonctionné, murmura-t-il.
+
+Il sentit néanmoins une fatigue inhabituelle.
+
+Il décida de s'arrêter là.
+
+Liam regarda son bras.
+
+— Tu vas finir par nous rendre inutiles, tous les deux.
+
+— Au contraire, répondit Adam. J'ai besoin de plus de monde.
+
+Il voulait former une véritable équipe médicale et continuer à soutenir les soignants du quartier d'Alex. Cette nouvelle capacité ne lui permettrait pas d'être partout à la fois.
+
+***
+
+Dante avait également trouvé une évolution dans sa branche Combat.
+
+[Percussion spatiale I — 450 CR.]
+
+Au lieu de modifier uniquement le mouvement d'un objet ou d'un adversaire, il pourrait provoquer une impulsion dans une zone limitée de l'espace visible.
+
+Il acheta la compétence.
+
+Dans un espace dégagé du refuge, il plaça une vieille caisse vide devant lui.
+
+Il tendit la main.
+
+La caisse fut brutalement projetée et se brisa en heurtant le sol.
+
+Dante resta immobile.
+
+Il recommença avec une caisse plus lourde. Cette fois, elle bascula sans se briser.
+
+La troisième tentative produisit un effet bien plus faible.
+
+La compétence était encore limitée à quelques mètres. Dante ne pouvait pas la manifester à l'intérieur d'un corps ou au-delà d'un obstacle opaque. Et les utilisations répétées lui coûtaient de l'énergie, comme ses autres pouvoirs spatiaux.
+
+Il observa les morceaux de bois.
+
+Jusque-là, il avait surtout utilisé la domination spatiale pour détourner une menace. Il pouvait désormais prendre l'initiative.
+
+Il pensa à Darius.
+
+Il était encore loin de pouvoir lui tenir tête.
+
+***
+
+Nathan et Elias rejoignirent Dante dans le local de surveillance.
+
+Les mines spatiales avaient été réactivées par Dante après son retour. Les réparations de l'enceinte étaient presque terminées.
+
+Mais Nathan avait retenu une chose de la bataille.
+
+— Si les types qui sont venus avaient eu la force de ton Darius, nos murs n'auraient pas suffi.
+
+Dante acquiesça.
+
+Il venait d'acheter une nouvelle infrastructure pour cinq cents crédits.
+
+[Barrière territoriale I.]
+
+Une protection translucide apparut devant une portion de l'enceinte. Elias la contempla sans pouvoir s'empêcher de sourire.
+
+— Je commence à m'habituer à ce genre de choses.
+
+Nathan demanda à essayer son activation depuis le panneau.
+
+La barrière s'effaça, puis réapparut sur la portion sélectionnée.
+
+Ils constatèrent qu'elle disposait d'une réserve d'énergie limitée. Elle ne pouvait pas protéger toute la propriété simultanément. Lorsqu'elle était sollicitée, sa réserve diminuait et elle devait récupérer avant de retrouver sa pleine efficacité.
+
+— Ça nous donnera du temps, dit Nathan.
+
+C'était exactement ce que Dante recherchait.
+
+[Crédits disponibles : 1 100 CR.]
+
+Il conserva le reste.
+
+Les prochains jours pouvaient leur réserver d'autres mauvaises surprises.
+
+***
+
+Avec l'autorisation de Dante, Kira et Silas arrivèrent au refuge avec deux de leurs soldats.
+
+Nathan les accueillit avec Owen.
+
+Ils passèrent une partie de la journée à s'entraîner ensemble. Les hommes de Rowan étaient habitués à combattre avec des protections surnaturelles. Nathan leur présenta les équipements dont il disposait et les difficultés rencontrées lors de la défense de la propriété.
+
+Owen affronta Silas au cours d'un exercice.
+
+Quelques secondes plus tard, il se retrouva assis par terre.
+
+— On recommence ? demanda Silas.
+
+Owen se releva.
+
+— Évidemment.
+
+Dante les observa un instant avant de rejoindre Martin.
+
+Il avait désormais des gens capables de faire progresser le refuge sans attendre ses instructions.
+
+Mais il ne pouvait pas oublier les hommes qui avaient découvert son existence.
+
+***
+
+Dans la ville, Victor écoutait le rapport des survivants.
+
+Il occupait un ancien bâtiment administratif. Les personnes chargées de l'approvisionnement lui remettaient quotidiennement des listes de ressources et de quartiers.
+
+Un homme se tenait devant lui, le visage marqué par plusieurs contusions.
+
+— On a tiré sur les murs. Ils ont tenu. Et certains de nos hommes ont été projetés sans que personne les touche.
+
+Victor leva les yeux.
+
+— Je vous avais demandé de regarder.
+
+— Le chef pensait qu'on pouvait entrer.
+
+— Et où est-il ?
+
+L'homme hésita.
+
+— Il n'est pas revenu avec nous.
+
+Victor referma le registre posé sur son bureau.
+
+Depuis plusieurs semaines, de nouveaux quartiers reconnaissaient son autorité. La plupart de leurs habitants acceptaient les conditions qu'il leur imposait en échange de nourriture et de protection.
+
+Il ouvrit son interface.
+
+[Système : Domination.]
+
+[Territoires soumis — progression de l'influence.]
+
+Une autre notification lui signalait qu'un quartier venait de reconnaître son autorité. Des crédits supplémentaires lui étaient attribués.
+
+Victor consulta ensuite la rubrique de ses subordonnés.
+
+L'homme qui se tenait à sa droite avait obtenu une capacité physique renforcée grâce à lui. Marcus avait été l'un des premiers à recevoir ce genre de pouvoir.
+
+Il n'était plus le seul.
+
+— Des ateliers, des marchandises et des murs qui résistent à vos attaques, répéta Victor.
+
+Il connaissait les avantages que pouvait procurer un système.
+
+Il venait peut-être de découvrir quelqu'un qui en possédait un autre.
+
+Il désigna le registre des approvisionnements.
+
+— Je veux savoir ce que cet homme est capable de produire.
+
+Son lieutenant hocha la tête.
+
+— Et s'il refuse de travailler avec nous ?
+
+Victor regarda par la fenêtre les habitants qui attendaient leur distribution.
+
+— Alors il faudra lui faire comprendre ce que coûte l'indépendance.
