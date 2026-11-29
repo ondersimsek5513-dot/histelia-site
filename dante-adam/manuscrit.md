@@ -3745,3 +3745,571 @@ Il entendit un rire à l'étage, puis une porte se refermer.
 Il resta un moment près de la fenêtre.
 
 Il avait enfin un endroit où revenir.
+
+## Tome 1 — Chapitre 9 : Le premier territoire
+
+— Ça y est !
+
+La voix d'Elias parvint jusqu'à la maison.
+
+Dante posa son café et sortit dans le jardin. Elias se tenait devant l'atelier, les manches relevées, avec un seau à ses pieds.
+
+— On peut récupérer l'eau du puits, annonça-t-il. Il reste du travail avant de pouvoir l'utiliser pour boire, mais au moins, on a avancé.
+
+Depuis leur arrivée, près d'une semaine auparavant, l'ingénieur avait consacré une bonne partie de son temps aux installations de la propriété. Il avait identifié ce qui dépendait encore du réseau électrique et ce qu'il était possible de faire fonctionner autrement.
+
+Martin lui donnait parfois un coup de main. Le reste du temps, il s'occupait des besoins de la maison avec sa femme.
+
+Adam avait installé sa table d'examen dans la pièce du rez-de-chaussée. Il y avait même reçu son premier patient : Milo, qui s'était écorché le genou en essayant de grimper dans un arbre.
+
+— Il faut pas amputer, au moins ? avait demandé Elias.
+
+— Ça dépend. Vous avez de quoi payer ?
+
+Milo avait éclaté de rire.
+
+La maison commençait à ressembler à un lieu de vie plutôt qu'à un endroit où l'on attendait que la catastrophe passe.
+
+Mais il leur manquait déjà de la place.
+
+Elias voulait dégager l'atelier pour pouvoir y travailler correctement. Des cartons et du matériel occupaient une partie du séjour, et les frères dormaient toujours sur leurs matelas au milieu de la pièce.
+
+Dante et Elias avaient examiné la partie inutilisée de la grange. Les murs et la toiture étaient en bon état, mais l'intérieur n'était pas aménagé. Elias avait dessiné un croquis pour y installer une réserve fermée, à l'écart de l'atelier.
+
+Ils avaient de quoi commencer. En revanche, aucun d'entre eux n'était disponible pour y consacrer plusieurs journées de suite.
+
+— On s'en occupe quand j'aurai terminé ici, dit Elias.
+
+— Laisse, je vais regarder ce que je peux faire.
+
+Dante rentra chercher le croquis.
+
+Il avait à peine franchi le seuil de la maison qu'une phrase apparut devant lui.
+
+[Accomplissement reconnu.]
+
+Il s'immobilisa.
+
+Il n'avait pas vu de message de ce genre depuis son retour.
+
+[Premier refuge établi.]
+
+[Résidents : 10.]
+
+Il relut les mots.
+
+Une nouvelle ligne apparut.
+
+[Branche Refuge débloquée.]
+
+[Récompense : 500 CR.]
+
+[Compétence fondatrice acquise : Transformation territoriale.]
+
+Dante resta devant la porte ouverte.
+
+— Tu rentres ou tu sors ? demanda Martin derrière lui.
+
+— Je rentre.
+
+Il s'écarta aussitôt.
+
+— Excuse-moi.
+
+Il trouva Adam dans sa pièce de soins.
+
+— T'as deux minutes ?
+
+Son frère aperçut à son tour les mots qui flottaient devant eux.
+
+— Ah.
+
+Il posa ce qu'il tenait.
+
+— C'est nouveau, ça.
+
+***
+
+Ils se retrouvèrent dans l'ancienne grange.
+
+Dante referma la porte derrière eux.
+
+Il fit apparaître le système et retrouva l'inventaire. Celui-ci n'avait pas changé. Mais il y avait désormais une seconde rubrique, qu'il sélectionna.
+
+[Refuge.]
+
+Une représentation de la propriété s'afficha devant lui. Il reconnut la maison, la grange, le jardin et les arbres fruitiers. Une ligne délimitait le terrain.
+
+Dante s'approcha du bord de la représentation. Celle-ci changea de perspective à mesure qu'il l'examinait.
+
+— C'est ici, dit Adam.
+
+Il désigna les bâtiments.
+
+— Même le petit arbre, là. Regarde.
+
+Dante essaya de voir au-delà de la ligne.
+
+La représentation s'interrompait à la limite du territoire.
+
+Il sélectionna ensuite sa nouvelle compétence.
+
+[Transformation territoriale — disponible.]
+
+[Construction, restauration et réaménagement dans les limites du territoire reconnu.]
+
+Adam se tourna vers lui.
+
+— Construction ?
+
+Dante ne répondit pas. Il essayait déjà de comprendre comment utiliser cette faculté.
+
+Il regarda la partie vide de la grange.
+
+Il imagina une pièce fermée, avec un sol propre, des cloisons et une porte. Une forme translucide se dessina à l'endroit qu'il avait choisi.
+
+Il recula.
+
+La pièce était toujours là, à peine visible, superposée à ce qu'il avait devant les yeux.
+
+Adam passa la main à travers l'une des cloisons.
+
+— C'est pas encore construit.
+
+— Non.
+
+Dante agrandit la pièce dans son esprit. La représentation s'étendit jusqu'au mur du fond.
+
+Une notification apparut.
+
+[Dimensions incompatibles avec les ressources disponibles.]
+
+Il réduisit la surface.
+
+Cette fois, une liste de matériaux s'afficha. Il reconnut des panneaux, des éléments de bois, des fixations et des fournitures qu'il avait achetés avant l'effondrement. Certaines lignes étaient suivies d'une quantité manquante.
+
+Dante ouvrit l'inventaire.
+
+Il possédait plusieurs lots de panneaux isolants, mais pas tous du même type. Il avait aussi acheté des matériaux pour des travaux qui n'avaient finalement pas pu être effectués à temps.
+
+Il essaya de modifier la construction.
+
+La liste changea.
+
+— Attends, dit Adam. T'es en train de dessiner une pièce ?
+
+Dante regarda le croquis d'Elias.
+
+— Je crois.
+
+Il reprit les dimensions que l'ingénieur avait notées. Il déplaça l'ouverture pour ne pas gêner le passage dans l'atelier et conserva le mur existant au lieu de vouloir le remplacer. Il laissa de côté l'électricité, dont Elias devait encore s'occuper.
+
+La forme devint plus précise.
+
+Adam désigna un angle.
+
+— La porte, tu peux la faire ouvrir de l'autre côté ? Sinon, on va être gênés quand on voudra rentrer des cartons.
+
+Dante modifia son projet.
+
+La quantité de fournitures nécessaires diminua encore lorsqu'il choisit de conserver une partie de la structure existante.
+
+Puis la dernière indication de manque disparut.
+
+[Projet réalisable.]
+
+[Matériaux requis disponibles dans l'inventaire.]
+
+[Confirmer la transformation ?]
+
+Dante relut la question.
+
+Il n'avait pas encore osé imaginer ce que signifierait une réponse affirmative.
+
+— Tu crois que ça va vraiment le faire ? demanda Adam.
+
+— On va voir.
+
+— Attends. Laisse-moi sortir de la pièce.
+
+Son frère recula jusqu'à l'entrée de l'atelier. Dante le rejoignit. Il regarda une dernière fois l'espace vide.
+
+Puis il confirma.
+
+***
+
+Le premier bruit fut celui du bois.
+
+Dante vit apparaître plusieurs éléments près du sol. Ils se déplacèrent sans que personne les touche, se rejoignirent et prirent position le long des murs.
+
+Il aperçut des panneaux sortir de l'air les uns après les autres.
+
+Ils s'assemblèrent autour de l'ossature. Les espaces entre eux disparurent à mesure que les cloisons prenaient forme. Une porte vint se placer dans l'ouverture restée libre.
+
+Adam saisit le bras de son frère.
+
+— Dante !
+
+Il ne semblait pas capable de dire autre chose.
+
+Dante regardait le sol se couvrir. Des pièces qu'il avait autrefois fait livrer sur des palettes se retrouvaient exactement là où il les avait imaginées.
+
+Le tout dura quelques dizaines de secondes.
+
+Puis plus rien ne bougea.
+
+[Transformation terminée.]
+
+Devant eux se trouvait une pièce.
+
+Une véritable pièce.
+
+Dante s'avança lentement. Il posa la main contre une cloison, appuya dessus et frappa deux fois du poing.
+
+Le bruit était mat.
+
+Il ouvrit la porte.
+
+Elle pivota sans difficulté.
+
+— Viens voir, dit-il.
+
+Adam le rejoignit. Il entra, leva la tête et passa la main sur le mur.
+
+— Mais c'est quoi, ce truc ?
+
+Dante se mit à rire.
+
+Il fit quelques pas dans la pièce. Elle était vide, à l'exception de la lumière qui entrait par la porte ouverte. Elle ne disposait d'aucune installation électrique. Il faudrait encore y placer des étagères et vérifier plusieurs choses avant de l'utiliser.
+
+Mais elle existait.
+
+— On était juste devant, dit Adam. Y avait rien.
+
+Dante ouvrit l'inventaire.
+
+Plusieurs quantités avaient diminué. Les matériaux n'étaient plus disponibles en totalité.
+
+Il essaya d'agrandir la pièce de nouveau. Une nouvelle liste apparut.
+
+— Ça utilise bien ce qu'on a acheté, expliqua-t-il. Il fabrique pas les matériaux.
+
+— Ça me paraît déjà largement suffisant.
+
+Adam ouvrit et referma la porte.
+
+— Tu sais combien de temps on aurait mis à faire ça ?
+
+Dante hocha la tête.
+
+Il imagina la chambre qu'il avait voulu aménager pour les enfants dans la première vie. Le local de soins, dont ils n'avaient même pas pu terminer les travaux avant l'arrivée des hommes de Victor.
+
+Il avait autrefois dû négocier pour obtenir quelques planches.
+
+Il se trouvait désormais dans une pièce qu'il venait de construire en moins d'une minute.
+
+Dante ressortit.
+
+— Et si je veux faire une maison entière ?
+
+Une représentation apparut. Il essaya d'imaginer un bâtiment à côté de la grange.
+
+[Projet indisponible : complexité supérieure aux capacités actuelles.]
+
+Il modifia plusieurs éléments. Le message demeura.
+
+Il abandonna le projet.
+
+Adam lui lança un regard amusé.
+
+— Une pièce, ça te suffit déjà plus ?
+
+— Je voulais juste savoir.
+
+Dante essaya autre chose : déplacer la cloison qu'ils venaient de construire.
+
+Cette fois, la représentation lui proposa un réaménagement. Il l'annula avant de confirmer.
+
+Il pouvait construire, mais aussi modifier ce qu'il avait déjà réalisé. Il ne connaissait pas encore les limites précises de cette faculté.
+
+Il regarda l'espace autour de lui.
+
+Combien de personnes pourraient vivre ici s'il parvenait à faire évoluer cette compétence ?
+
+Il ne parlait plus seulement d'installer des matelas dans le séjour.
+
+— Adam.
+
+— Oui ?
+
+— Tu te rappelles ce que je t'ai raconté sur l'endroit où on vivait avant que je meure ?
+
+— La cour, les logements ?
+
+— Oui. On avait presque rien. On avait commencé à faire des travaux, mais chaque fois qu'on voulait améliorer quelque chose, il nous manquait du matériel ou des gens pour le faire.
+
+Dante désigna la pièce.
+
+— Imagine ce qu'on aurait pu faire avec ça.
+
+Adam regarda son frère.
+
+— On peut encore le faire.
+
+Dante sourit.
+
+Il se pencha pour ramasser le croquis qu'il avait laissé tomber.
+
+Il fallait en parler à Elias. Pas de la compétence, mais de tous les projets qu'ils pourraient entreprendre s'ils disposaient des bons matériaux et de plans utilisables.
+
+Il ne savait pas encore comment expliquer cette première construction.
+
+— Bon, dit Adam. Maintenant, tu vas m'expliquer comment on va annoncer ça aux autres.
+
+Dante cessa de sourire.
+
+***
+
+Les frères passèrent une partie de l'après-midi à aménager la réserve. Ils installèrent les étagères et déplacèrent quelques cartons qui encombraient l'atelier. Dante avait tenu à faire cette partie du travail avec Adam, comme ils l'auraient fait sans le système.
+
+Le lendemain, Elias découvrit la pièce.
+
+Il resta un moment dans l'embrasure de la porte.
+
+— Vous avez fait tout ça ?
+
+— On a avancé plus vite que prévu, répondit Dante.
+
+Elias entra.
+
+Il examina les cloisons, puis le passage vers l'atelier.
+
+— Même la porte est posée.
+
+— Oui.
+
+— Vous aviez des éléments déjà préparés ?
+
+— J'avais acheté pas mal de choses avant qu'on vienne ici.
+
+Elias regarda Adam.
+
+— Et toi, tu sais faire ça ?
+
+— Je savais au moins où je voulais la porte.
+
+Elias rit, puis se baissa pour examiner un raccord.
+
+Dante observa son visage. Il craignait que l'ingénieur lui pose une question à laquelle il serait incapable de répondre.
+
+— On vérifiera que tout est correct avant d'y mettre du matériel fragile, dit finalement Elias. Pour l'instant, c'est déjà bien de libérer l'atelier.
+
+— Je voudrais que tu me fasses d'autres plans, répondit Dante.
+
+— D'autres plans ?
+
+— Pour les choses qu'on pourrait aménager ici. En utilisant ce qu'on a déjà, quand c'est possible.
+
+Elias se redressa.
+
+— Tu comptes faire combien de pièces ?
+
+— Je sais pas encore.
+
+Il avait failli répondre : autant qu'il en faudrait.
+
+Il préférait attendre de savoir ce dont son pouvoir était réellement capable.
+
+***
+
+Plus tard, Dante retrouva Adam devant une nouvelle rubrique du système.
+
+[Boutique de compétences.]
+
+[Crédits disponibles : 500 CR.]
+
+Il découvrit quelques compétences accessibles dans la branche Refuge.
+
+[Diagnostic territorial — 100 CR.]
+
+[Croissance accélérée des cultures — 400 CR.]
+
+[Vigilance territoriale — 250 CR.]
+
+Il ouvrit la deuxième.
+
+La description indiquait qu'il serait possible d'accélérer le développement des cultures sur son territoire. Il faudrait disposer d'un terrain adapté et entretenir les plantations. La compétence ne dispensait pas de leur apporter ce dont elles avaient normalement besoin.
+
+— Quatre cents, dit Dante.
+
+— On pourrait faire pousser nos légumes plus vite ?
+
+— Apparemment.
+
+Il regarda par la fenêtre de l'atelier.
+
+Il avait des semences dans l'inventaire. S'il parvenait à les utiliser correctement, les réserves alimentaires ne seraient plus leur seule garantie de pouvoir tenir.
+
+Il avait envie d'acheter la compétence.
+
+Mais une autre attira son attention.
+
+[Vigilance territoriale.]
+
+[Détection des intrusions dans le périmètre reconnu.]
+
+Il sélectionna la description détaillée.
+
+Le système pouvait lui signaler une présence inconnue entrant sur son territoire. Il ne lui apprendrait ni son identité ni ses intentions.
+
+Dante pensa au retour du dépôt alimentaire, dans la première vie. À la porte forcée de son appartement. Aux heures pendant lesquelles il avait ignoré que quelqu'un se trouvait chez lui.
+
+Il regarda Adam.
+
+— Si on retourne en ville, on laisse huit personnes ici.
+
+— Je sais.
+
+— Et si quelqu'un vient ?
+
+Adam comprit ce qu'il voulait dire.
+
+— Ça nous permettrait de le savoir ?
+
+— Oui. Pas de l'empêcher d'entrer.
+
+Il hésita encore. Il ne connaissait pas le moyen d'obtenir de nouveaux crédits. Cinq cents représentaient peut-être une somme considérable.
+
+— Au moins, dit Adam, on saura plus vite qu'il y a un problème.
+
+Dante acquit la compétence.
+
+[Acquisition confirmée.]
+
+[Vigilance territoriale — disponible.]
+
+[Crédits restants : 250 CR.]
+
+Il activa la faculté.
+
+Sur la représentation de la propriété, la ligne qui entourait le terrain devint plus nette.
+
+Il n'avait pas obtenu une protection capable de repousser les gens. Il ne pouvait pas non plus surveiller l'ensemble des environs. Mais il ne serait plus totalement ignorant de ce qui se passerait sur son territoire en son absence.
+
+Le reste de ses crédits demeurait disponible.
+
+Il referma la boutique.
+
+— On trouvera bien comment en gagner d'autres, dit-il.
+
+Adam sourit.
+
+— Il y a une semaine, tu te demandais encore où on allait dormir.
+
+Dante regarda la pièce qu'ils venaient d'aménager.
+
+— C'est vrai.
+
+***
+
+Le téléphone de Dante vibra en fin de journée.
+
+Alex avait essayé de l'appeler à deux reprises. Les communications devenaient de plus en plus difficiles, mais ils réussirent à se joindre.
+
+— Ça va, là-bas ? demanda le gardien.
+
+— Oui. Et toi ?
+
+— Ça dépend des jours.
+
+Il lui expliqua qu'il avait pu utiliser une partie des indications laissées par Elias. Les habitants s'entraidaient encore, mais ils avaient besoin de matériel supplémentaire pour poursuivre les travaux concernant l'eau.
+
+Ce n'était pourtant pas la seule raison de son appel.
+
+— Tu te souviens du commerce au bout de la rue ?
+
+Dante le connaissait.
+
+— Il est fermé depuis un moment, non ?
+
+— Oui. Des types ont récupéré ce qu'il y avait dedans. Ils disent maintenant qu'ils vont organiser les distributions.
+
+— Quels types ?
+
+— Je sais pas. Pas des gens du quartier, en tout cas. Ils veulent savoir qui a encore des réserves. Ils sont passés demander combien on était dans l'immeuble.
+
+Dante se redressa.
+
+— Ils vous ont menacés ?
+
+— Pas directement. Mais une voisine est revenue sans rien. Elle dit qu'ils lui ont demandé de travailler pour eux si elle voulait d'autres provisions.
+
+Dante pensa aussitôt à Victor.
+
+Il avait entendu des phrases semblables dans la première vie.
+
+— Tu connais le nom de quelqu'un ?
+
+— Non.
+
+Alex lui dit qu'il essayait toujours de joindre sa sœur. Elle n'avait finalement pas pu venir le chercher. Il ne voulait pas laisser les habitants sans solution, surtout tant qu'ils avaient encore la possibilité de remettre une partie de l'installation en service.
+
+— Dis-moi ce qu'il vous manque, répondit Dante.
+
+Alex commença à lui énumérer quelques fournitures, puis s'interrompit. La communication devint mauvaise.
+
+Dante lui demanda de lui envoyer la liste par message.
+
+— Je vais voir ce que je peux faire.
+
+Il raccrocha.
+
+Quelques minutes plus tard, il montra le message à Elias.
+
+L'ingénieur le lut attentivement.
+
+— J'ai presque tout ça ici. Je peux leur préparer ce qu'il faut.
+
+— Fais-le.
+
+Dante retrouva Adam dans la maison.
+
+Il lui raconta ce qu'il venait d'apprendre.
+
+— On sait pas si c'est Victor, dit son frère.
+
+— Non. Mais j'aimerais savoir qui c'est.
+
+Adam ne lui demanda pas de renoncer.
+
+— Et Alex ?
+
+— On lui apporte le matériel. On verra sur place ce dont ils ont besoin.
+
+Dante aurait préféré attendre que la propriété dispose de meilleures installations. Il aurait aimé pouvoir construire une enceinte, rendre les bâtiments plus solides et préparer davantage de chambres avant de repartir.
+
+Quelques jours auparavant, il aurait probablement trouvé une dizaine de raisons de rester.
+
+Mais il venait d'entrevoir ce qu'il pourrait réaliser.
+
+Il avait désormais les moyens d'offrir à d'autres personnes bien plus que quelques boîtes de conserve. Il pouvait les aider à retrouver un endroit où vivre, à condition de ne pas attendre qu'elles aient tout perdu.
+
+— On part demain matin ? demanda Adam.
+
+Dante acquiesça.
+
+Il alla chercher les affaires qu'il emporterait en ville.
+
+En ouvrant le système, il aperçut la représentation du refuge.
+
+Dix personnes.
+
+Une maison, une grange, quelques arbres.
+
+Il regarda longtemps les limites de son territoire.
+
+Il n'avait aucune idée de ce qu'il découvrirait en retournant là-bas.
+
+Mais il savait désormais ce qu'il voulait faire de cet endroit.
+
+Et pour la première fois, cela lui paraissait possible.
