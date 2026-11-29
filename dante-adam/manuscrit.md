@@ -5324,9 +5324,9 @@ Il n'avait pas eu besoin de lui dire quoi faire.
 
 ***
 
-La femme blessée s'appelait Claire. Elle avait une plaie à la jambe, qu'Adam nettoya et protégea avant de l'aider à se relever.
+La femme blessée s'appelait Clara. Elle avait une plaie à la jambe, qu'Adam nettoya et protégea avant de l'aider à se relever.
 
-Son frère, Julien, travaillait à l'entretien des équipements électriques. Son collègue, Karim, s'occupait des machines et des installations mécaniques.
+Son frère, Adrian, travaillait à l'entretien des équipements électriques. Son collègue, Leon, s'occupait des machines et des installations mécaniques.
 
 Dante les examina discrètement.
 
@@ -5338,15 +5338,15 @@ Il pensa à Elias, qui lui parlait depuis plusieurs jours des difficultés qu'il
 
 — Vous comptez rester ici ? demanda-t-il.
 
-Julien regarda la porte.
+Adrian regarda la porte.
 
 — On n'a pas tellement le choix.
 
 Dante leur parla du refuge.
 
-Il leur expliqua qu'ils pourraient y vivre, qu'Adam continuerait de soigner Claire et qu'ils auraient la possibilité de travailler avec un ingénieur.
+Il leur expliqua qu'ils pourraient y vivre, qu'Adam continuerait de soigner Clara et qu'ils auraient la possibilité de travailler avec un ingénieur.
 
-Karim hésita.
+Leon hésita.
 
 — Et les gens qui viennent chercher de l'eau ?
 
@@ -5356,7 +5356,7 @@ Alex intervint.
 
 Ils décidèrent de partir ensemble.
 
-Avant leur départ, Karim montra à Dante une petite pompe et des pièces récupérées dans l'atelier.
+Avant leur départ, Leon montra à Dante une petite pompe et des pièces récupérées dans l'atelier.
 
 — Ça, vous pouvez les prendre. On en a laissé d'autres pour ici.
 
@@ -5364,7 +5364,7 @@ Dante le remercia.
 
 — Il nous faudrait aussi du matériel pour produire de l'électricité, à terme.
 
-Karim eut un rire.
+Leon eut un rire.
 
 — Vous voulez beaucoup de choses.
 
@@ -5376,7 +5376,7 @@ Dante hocha la tête.
 
 Il n'y avait pratiquement jamais mis les pieds, même dans la première vie.
 
-— J'y travaillais avant d'arriver aux ateliers, expliqua Karim. Il y a des machines qu'on ne trouvera plus nulle part ailleurs. De gros équipements, des pièces détachées, des groupes électrogènes. Si personne n'a tout pris, ça vaut le coup d'y aller.
+— J'y travaillais avant d'arriver aux ateliers, expliqua Leon. Il y a des machines qu'on ne trouvera plus nulle part ailleurs. De gros équipements, des pièces détachées, des groupes électrogènes. Si personne n'a tout pris, ça vaut le coup d'y aller.
 
 — Vous connaissez les bâtiments ?
 
@@ -5388,15 +5388,15 @@ Il n'avait jamais pensé à chercher autre chose que ce qu'il pouvait immédiate
 
 Mais s'il voulait un jour construire pour plusieurs centaines de personnes, il lui faudrait des moyens de production.
 
-Il demanda à Karim de lui montrer la zone sur une carte.
+Il demanda à Leon de lui montrer la zone sur une carte.
 
 ***
 
 Le soir, les trois nouveaux arrivants furent accueillis à la propriété.
 
-Elias passa près d'une heure à discuter avec Julien et Karim. Ils se connaissaient déjà de réputation, sans s'être jamais rencontrés.
+Elias passa près d'une heure à discuter avec Adrian et Leon. Ils se connaissaient déjà de réputation, sans s'être jamais rencontrés.
 
-Claire resta auprès d'Adam.
+Clara resta auprès d'Adam.
 
 Nathan aida les deux hommes à déposer leurs affaires et leur indiqua où ils pourraient dormir.
 
@@ -5436,7 +5436,7 @@ Dante le quitta et rejoignit Adam dans la maison.
 
 Il étala la carte sur la table.
 
-Son frère regarda l'endroit désigné par Karim.
+Son frère regarda l'endroit désigné par Leon.
 
 — Tout ça ?
 
@@ -5463,3 +5463,495 @@ Et il avait désormais une chance de les protéger.
 Adam sourit.
 
 — Je m'en doutais.
+
+## Tome 1 — Chapitre 12 : Le complexe industriel
+
+— Si tu trouves une machine à coudre, pense à moi.
+
+Maya venait de terminer de recoudre la manche du manteau de Nathan. Sa fille, Zoé, jouait avec Lina et Milo près de la maison.
+
+— Je vais essayer, répondit Dante.
+
+Il retrouva Leon devant les voitures.
+
+Depuis l'arrivée des trois derniers résidents, Elias et les deux techniciens avaient établi la liste des équipements qui leur permettraient de rendre le refuge autonome. Adrian était resté avec lui pour poursuivre les travaux concernant l'électricité.
+
+Dante avait décidé de partir avec Leon, Nathan et Adam.
+
+Owen, l'homme dont ils avaient libéré la femme quelques jours auparavant, leur avait proposé de les accompagner. Dante préférait qu'il reste à la propriété avec Iris et qu'il aide Martin à surveiller les lieux pendant leur absence.
+
+Eva, l'épouse de Martin, rappela à ses deux enfants, Noah et Emma, de laisser le portail libre.
+
+Dante vérifia une dernière fois son système.
+
+[Installation de trois nouveaux résidents confirmée.]
+
+[Population du refuge : 18.]
+
+[Récompense : 150 CR.]
+
+Il disposait désormais de 350 crédits.
+
+Dans la branche Combat, une nouvelle option était devenue accessible après ses premières utilisations de la Déviation spatiale.
+
+[Maîtrise spatiale I — 250 CR.]
+
+[Amélioration de la précision et de la capacité de déviation.]
+
+Il songea à l'effort que lui avait demandé le morceau de métal lancé devant les ateliers municipaux.
+
+Il confirma son achat.
+
+[Crédits restants : 100 CR.]
+
+— Prêt ? demanda Adam.
+
+Dante referma l'interface.
+
+— Oui.
+
+***
+
+Les bâtiments industriels s'étendaient sur plusieurs rues.
+
+Dante aperçut des camions à l'arrêt, des hangars et de longues façades percées de portes métalliques. Certaines entreprises semblaient avoir été abandonnées dans la précipitation.
+
+Leon leur montra un bâtiment qui occupait une bonne partie de la zone.
+
+— C'est là que je travaillais. Si on arrive à récupérer ne serait-ce qu'une partie des machines, Elias va être content.
+
+Ils n'eurent pas le temps de s'approcher.
+
+Une détonation retentit derrière un entrepôt.
+
+Nathan mit ses lunettes.
+
+— Il y a du monde.
+
+Plusieurs individus apparurent à l'autre bout de la cour. Ils entraînaient un homme dont les mains étaient liées.
+
+Leon se pencha en avant.
+
+— Attendez. Je le connais.
+
+— Qui c'est ? demanda Adam.
+
+— Simon. Il s'occupait d'un des ateliers. Sa femme travaillait dans les bureaux.
+
+Les hommes poussèrent Simon à l'intérieur d'un bâtiment.
+
+Nathan regarda la porte se refermer.
+
+— Tous rouges, dit-il.
+
+Dante observa les environs. Les autres bâtiments semblaient accessibles, mais des véhicules avaient été disposés devant le plus grand hangar.
+
+— On pourrait récupérer ce qu'on est venus chercher et partir, dit Leon.
+
+Il continua de regarder la porte.
+
+— Mais s'il y a encore des employés ici...
+
+Dante repensa aux ateliers municipaux.
+
+— On va d'abord savoir ce qui se passe.
+
+Ils laissèrent les voitures à l'écart et gagnèrent un petit bâtiment administratif. À l'intérieur, Adam aperçut une femme qui essayait de dissimuler sa présence derrière un bureau.
+
+— On vient pas vous faire de mal, lui dit-il.
+
+Leon la reconnut aussitôt.
+
+— Helena ?
+
+La femme se redressa.
+
+— Leon !
+
+Elle lui expliqua que plusieurs employés étaient revenus dans la zone pour récupérer des affaires et utiliser les installations encore accessibles. Un groupe armé avait pris possession d'une partie du complexe. Ceux qui connaissaient les machines avaient été retenus sur place.
+
+— Simon a essayé de s'en aller avec deux autres, dit-elle. Ils l'ont repris.
+
+— Combien de personnes sont encore là ?
+
+— Au moins une dizaine. Je sais pas ce qu'ils comptent faire de nous.
+
+Un bruit assourdissant leur fit tourner la tête.
+
+La porte d'un hangar venait de s'ouvrir.
+
+Un homme en sortit en courant, suivi de deux autres. Une barre de métal s'abattit sur lui.
+
+Dante crut qu'il allait s'effondrer.
+
+À la place, une surface translucide apparut devant son épaule. Le choc produisit un éclat blanchâtre. La barre rebondit.
+
+L'homme repoussa son agresseur d'un mouvement sec.
+
+Une notification surgit devant Dante.
+
+[Signature de système détectée à proximité.]
+
+Il oublia un instant de respirer.
+
+— Adam...
+
+Son frère avait déjà les yeux fixés sur les mêmes mots.
+
+Une chaise racla le sol derrière Dante.
+
+L'inconnu se retourna brusquement vers le bruit.
+
+Dante recula derrière le mur.
+
+Il n'était pas seul.
+
+***
+
+L'homme traversa la cour et disparut derrière une rangée de véhicules.
+
+Les agresseurs se lancèrent à sa poursuite.
+
+Quelques instants plus tard, une nouvelle détonation retentit.
+
+Helena sursauta.
+
+— Il était déjà là quand ils m'ont enfermée, dit-elle. Il est venu chercher des gens.
+
+Dante aperçut l'inconnu rejoindre l'arrière du bâtiment administratif. Il ouvrit une porte et entra.
+
+Il avait le visage couvert de poussière et portait un sac sur le dos. Un couteau ordinaire pendait à sa ceinture. Son bras gauche était ensanglanté.
+
+Nathan s'interposa.
+
+— On vient pas vous attaquer, dit l'homme.
+
+Il regarda Helena.
+
+— Vous avez trouvé d'autres personnes ?
+
+Elle désigna Leon.
+
+— Lui, il connaît les ateliers.
+
+L'inconnu acquiesça, puis reporta son attention sur Dante. Son regard s'arrêta un peu trop longtemps sur lui.
+
+— Je m'appelle Rowan.
+
+Dante se présenta.
+
+Rowan expliqua qu'il voyageait avec un petit groupe. Deux de ses compagnons avaient aperçu des employés prisonniers. Il était entré dans le complexe pour les faire sortir, mais le nombre d'hommes présents l'avait surpris.
+
+— J'en ai déjà sorti quatre, dit-il. Les autres sont dans le grand atelier. Il faut qu'on les fasse sortir avant qu'ils décident de déplacer tout le monde.
+
+Adam désigna sa blessure.
+
+— Montre-moi ton bras.
+
+Rowan accepta de s'asseoir. Pendant qu'Adam s'occupait de lui, Leon décrivit les bâtiments et les installations.
+
+Dante proposa de les accompagner.
+
+— On est venus chercher du matériel. Si on peut aussi faire sortir les gens, autant s'entraider.
+
+Rowan le regarda.
+
+— Alors on essaie.
+
+***
+
+La cour derrière le grand atelier était jonchée de pièces métalliques et de palettes abandonnées.
+
+Ils aperçurent deux des compagnons de Rowan qui tentaient de faire sortir un homme blessé par une porte de service.
+
+— Kira ! cria Rowan.
+
+Une femme leur fit signe. Son compagnon, Silas, soutenait le blessé.
+
+— Il en reste à l'intérieur !
+
+Nathan activa ses lunettes. Il aperçut plusieurs signaux rouges derrière les vitres.
+
+Adam rejoignit le blessé avec Kira. Leon appela Simon à travers une ouverture.
+
+Une voix lui répondit.
+
+Puis des hommes sortirent du hangar.
+
+L'un d'eux renversa un chariot. Un autre se précipita vers les personnes qui tentaient de fuir.
+
+Rowan s'interposa.
+
+Dante vit de nouveau apparaître cette surface translucide. Cette fois, elle s'étendit devant Rowan jusqu'à protéger la femme qui se trouvait derrière lui.
+
+L'agresseur frappa.
+
+La surface se fissura comme une vitre avant de disparaître. Rowan vacilla, mais resta debout.
+
+Dante comprit que cette protection n'était pas invincible.
+
+Il aperçut un homme qui tentait de retenir Simon près d'une large porte coulissante. Nathan courut aider l'employé.
+
+Leon, lui, se retrouva bloqué derrière une pile de matériel lorsque plusieurs hommes surgirent dans l'atelier.
+
+— Par ici ! cria Nathan.
+
+Une partie des prisonniers se précipita vers lui.
+
+Dante entendit un grincement au-dessus de sa tête.
+
+Une lourde pièce métallique venait de basculer depuis un rayonnage bousculé pendant l'affrontement.
+
+Elle menaçait de tomber sur Leon.
+
+Dante se jeta derrière une machine, au moment où Adam, de l'autre côté de l'ouverture, tirait Leon à l'écart.
+
+Il se concentra sur la pièce qui tombait.
+
+La trajectoire changea.
+
+Le métal s'abattit contre une autre machine avec une violence qui fit vibrer le sol.
+
+Dante sentit une douleur fulgurante derrière les yeux. Il posa une main contre le mur.
+
+Il avait réussi à détourner un objet bien plus lourd que ceux de ses entraînements. Il n'avait pas arrêté sa chute. Quelques dizaines de centimètres avaient suffi.
+
+Leon leva la tête.
+
+— Putain...
+
+Il ne regardait pas Dante. Il regardait la pièce qui venait de manquer son épaule.
+
+Une nouvelle notification apparut.
+
+[Signature de système détectée à proximité.]
+
+Rowan, qui venait de faire reculer un adversaire à l'autre extrémité de l'atelier, tourna la tête.
+
+Leurs regards se croisèrent.
+
+Ils comprirent tous les deux.
+
+— Nathan ! cria Adam. Les gens, dehors !
+
+Nathan aida Simon à se remettre debout. Il demanda à ceux qui pouvaient marcher d'aider ceux qui avaient du mal à avancer.
+
+Kira prit en charge un second blessé.
+
+Les hommes qui tenaient l'atelier tentèrent de retenir les derniers prisonniers.
+
+Rowan se précipita vers eux.
+
+Il encaissa un choc qui aurait jeté Dante au sol. Une lueur se forma autour de son avant-bras. Il repoussa l'agresseur et resta entre les hommes et les employés qui fuyaient.
+
+Un bruit de verre brisé retentit.
+
+Dante aperçut un autre individu qui revenait vers Nathan. Il tenta une nouvelle déviation lorsque l'homme lança un objet dans leur direction.
+
+Cette fois, rien ne se produisit.
+
+L'objet heurta le sol près de Nathan, qui se protégea le visage.
+
+Dante sentit qu'il ne pouvait plus mobiliser correctement son pouvoir.
+
+Il rejoignit Adam et Leon.
+
+— On sort !
+
+Lorsque les derniers prisonniers eurent franchi la porte, Rowan recula à son tour.
+
+Les agresseurs se retrouvèrent face à plusieurs personnes qui ne cherchaient plus à négocier avec eux. Certains s'éloignèrent. Les autres finirent par abandonner le bâtiment.
+
+Rowan attendit de ne plus les voir.
+
+Puis il s'assit lourdement sur une palette.
+
+— Ça, dit-il en regardant son bras, ça va me coûter quelques jours.
+
+***
+
+En comptant les premières personnes secourues par Rowan, onze survivants avaient été libérés.
+
+Helena retrouva Simon. Pendant qu'Adam examinait les blessés, Leon retrouva deux anciens collègues, Soren et Mila, qui avaient travaillé à la maintenance des machines et à la fabrication de pièces.
+
+Dante activa sa perception.
+
+[Compétences : usinage, conception mécanique.]
+
+[Compétences : automatisation, maintenance industrielle.]
+
+Il eut du mal à cacher sa satisfaction.
+
+Il parla du refuge aux personnes qui souhaitaient partir.
+
+Simon et Helena préférèrent rejoindre Dante. Soren et Mila aussi. Une femme nommée Selene, qui avait perdu son logement, demanda si elle pourrait venir avec son fils, Lucas.
+
+— Bien sûr, répondit Dante.
+
+Rowan proposa aux autres de les accompagner jusqu'à un camp où son groupe avait installé quelques abris. Certains avaient déjà décidé de les suivre. D'autres souhaitaient retourner auprès de leurs proches.
+
+Personne ne fut contraint de choisir.
+
+Leon revint vers Dante.
+
+— Il y a quelque chose que tu dois voir.
+
+Il l'emmena dans un atelier voisin.
+
+Une machine-outil se trouvait au milieu de la pièce. Leon lui expliqua qu'elle permettait de fabriquer des pièces dont ils auraient besoin pour réparer bien d'autres équipements.
+
+Plus loin, ils découvrirent des groupes électrogènes, des outils, des moteurs et des caisses de pièces détachées.
+
+— Même avec trois camions, dit Leon, on pourra pas emmener la moitié de ça.
+
+Dante regarda Adam.
+
+— On va déjà faire sortir les gens. Ensuite, on verra.
+
+Ils réservèrent les fournitures et les outils dont Rowan avait besoin. Celui-ci disposait d'un véhicule pour transporter les blessés et quelques marchandises.
+
+Pendant que Nathan et Leon aidaient les survivants à préparer leur départ, Dante resta seul avec Adam dans les ateliers.
+
+Il se plaça devant la première machine.
+
+Il tendit la main.
+
+La machine disparut.
+
+Il vérifia l'inventaire.
+
+Elle s'y trouvait.
+
+— Ça marche aussi avec ça, murmura Adam.
+
+Dante sourit.
+
+Ils récupérèrent les équipements identifiés par Leon, les accessoires nécessaires et plusieurs caisses de pièces. Ils prirent également des matériaux et quelques machines portatives. Une machine trop complexe à déplacer sans préparation demeura sur place : Leon avait insisté sur la nécessité de préserver ses raccordements et ses accessoires avant toute tentative de remise en service.
+
+Dante ne voulait pas simplement vider les ateliers.
+
+Il voulait pouvoir faire fonctionner ce qu'il emportait.
+
+***
+
+Rowan l'attendait près des véhicules.
+
+— T'as une minute ?
+
+Ils s'éloignèrent des autres.
+
+Rowan observa Dante.
+
+— Le message que j'ai reçu tout à l'heure. C'était toi ?
+
+Dante ne répondit pas immédiatement.
+
+— Celui qui parle d'une signature ?
+
+Rowan eut un sourire.
+
+— Ah. Donc tu l'as reçu aussi.
+
+Dante hocha la tête.
+
+— Depuis quand ?
+
+— Depuis que tout a commencé à déconner, répondit Rowan. Et toi ?
+
+— Un peu avant.
+
+Rowan sembla surpris.
+
+Dante n'ajouta rien.
+
+Il ne comptait pas lui raconter sa première vie.
+
+— J'ai débloqué des trucs en protégeant des gens, expliqua Rowan. Le système appelle ça Protection.
+
+Il regarda son bras bandé.
+
+— Le nom est plutôt bien choisi. Même si j'aimerais qu'il me protège un peu mieux.
+
+Dante rit malgré lui.
+
+— Tu es le premier que je rencontre, dit Rowan.
+
+— Toi aussi.
+
+Dante pensa aussitôt à Marcus.
+
+Il avait vu un homme doté d'une force anormale. Pourtant, il n'avait reçu aucune notification en sa présence.
+
+Pourquoi ?
+
+Il garda la question pour lui.
+
+Rowan reprit son sac.
+
+— Tu construis quelque chose, apparemment.
+
+— Un refuge.
+
+— Je peux peut-être t'envoyer des gens, si j'en trouve qui cherchent un endroit où vivre.
+
+— Et si tu as besoin de matériel, on pourra en parler.
+
+Ils échangèrent les indications nécessaires pour retrouver leurs installations respectives.
+
+Rowan lui tendit la main.
+
+— On se reverra.
+
+Dante la serra.
+
+— J'espère.
+
+***
+
+Ils répartirent les six nouveaux venus entre les deux voitures. Le retour dura plus longtemps que prévu.
+
+Lorsqu'ils arrivèrent à la propriété, Elias et Adrian accueillirent les nouveaux venus avec Martin et Eva.
+
+Nathan expliqua à Owen où il souhaitait installer un espace pour surveiller l'entrée. Leon présenta ses anciens collègues à Elias. Adam accompagna les blessés vers la pièce de soins.
+
+Dante s'isola un instant dans la grange.
+
+[Accomplissement reconnu.]
+
+[Intervention collective réussie.]
+
+[Récompense : 200 CR.]
+
+[Crédits disponibles : 300 CR.]
+
+Une nouvelle option apparut dans la branche Forces du refuge.
+
+[Transmission de compétences — conditions de déblocage disponibles.]
+
+Il ouvrit la rubrique.
+
+La faculté restait verrouillée.
+
+Mais il pouvait désormais lire ce qu'elle permettrait.
+
+[Attribution de compétences spécialisées à des bénéficiaires compatibles.]
+
+Dante resta longtemps devant cette phrase.
+
+Il pensa à Adam, qui avait soigné les blessés sans pouvoir faire davantage. À Nathan, qui avait affronté des hommes armés sans aucune capacité particulière. À Elias et aux machines que Leon venait de retrouver.
+
+Il n'était peut-être pas condamné à être le seul à disposer de pouvoirs extraordinaires dans son refuge.
+
+Il rejoignit les autres.
+
+Leon lui parlait déjà des travaux qu'ils pourraient entreprendre avec les équipements récupérés.
+
+Dante leva les yeux vers la grange, puis vers le terrain qui entourait la maison.
+
+Dix personnes, quelques jours auparavant.
+
+Ils étaient désormais vingt-quatre.
+
+Et quelque part, hors de son territoire, un autre homme venait de reprendre la route avec un pouvoir différent du sien.
+
+Le monde avait changé bien davantage qu'il ne l'avait imaginé.
