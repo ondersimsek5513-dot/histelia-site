@@ -4684,61 +4684,65 @@ Marcus trébucha et tomba sur un genou.
 
 Pendant un instant, Dante crut que cela ne suffirait pas.
 
-L'homme essaya de se relever. Il regarda sa jambe, puis Dante, avec une expression d'incrédulité.
+L'homme regarda sa jambe, puis releva la tête.
 
-Il posa les mains au sol.
+— Tu vas le regretter.
 
-Sa force semblait l'abandonner.
+Il se redressa malgré sa blessure.
 
-— Putain…
+Adam cria le nom de son frère.
 
-Dante resta à distance.
+Dante revit Elias sur le trottoir. Il se souvenait de sa main posée sur son arme, des secondes pendant lesquelles il n'avait rien fait.
 
-Marcus tenta une nouvelle fois de se redresser, sans succès.
+Marcus fit un pas vers lui.
 
-Ses hommes ne riaient plus.
+— Je vais te crever.
 
-L'un d'eux prit la fuite. Le second recula jusqu'à l'entrée du commerce, abandonna ce qu'il tenait et partit à son tour.
+Dante ne recula plus.
 
-Marcus demeura seul.
+Une seconde détonation retentit.
 
-Adam se rapprocha de son frère.
+Marcus s'effondra.
 
-— Ça va ?
+Ses hommes prirent la fuite.
 
-Dante hocha la tête, incapable de détourner les yeux de l'homme à terre.
+Dante resta immobile.
 
-Il avait attendu ce moment.
+Il avait pensé à cet instant pendant des mois. Même lorsqu'il discutait avec Elias dans le jardin, il lui arrivait de revoir le visage de l'homme qui l'avait tué.
 
-Il avait imaginé lui parler d'Elias, de ses enfants, de toutes les choses qu'il lui avait prises.
+Cette fois, Marcus ne repartirait pas avec les provisions de quelqu'un d'autre.
 
-Il ne ressentait pourtant rien de ce qu'il avait prévu.
+Il ne ferait plus de mal à Elias.
 
-Elias n'avait pas besoin d'être vengé.
+Ni à ses enfants.
 
-Il avait besoin de vivre.
+Adam s'approcha de Marcus. Il s'agenouilla près de lui, puis releva les yeux vers son frère.
 
-— Adam, occupe-toi de sa jambe.
+— Il est mort.
 
-Son frère le regarda.
+Dante baissa son arme.
 
-Dante acquiesça.
+Il avait attendu ces mots. Il sentit enfin la colère qui l'habitait depuis son retour retomber.
 
-— Il ne faut pas qu'il meure.
+Il pensa à Lina et à Milo. Au puits, à la grange, à leur père qui les attendait au refuge.
 
-Des habitants revinrent lentement. Deux hommes proposèrent de surveiller Marcus le temps qu'Adam le soigne. Personne ne voulait lui rendre la liberté immédiatement.
+— Dante, ça va ?
+
+Il acquiesça.
+
+— Oui.
 
 Le jeune homme au manteau déchiré revint avec le couple.
 
 — Ils sont sortis, annonça-t-il.
 
-Dante rangea son arme lorsqu'il fut certain que Marcus ne pouvait plus les menacer.
+Dante rangea son arme.
 
 Une notification apparut devant lui.
 
 [Accomplissement reconnu.]
 
-[Première menace renforcée neutralisée.]
+[Première menace renforcée éliminée.]
 
 Il leva les yeux.
 
@@ -4766,11 +4770,9 @@ Les deux enfants aperçus le matin étaient venus aider à déplacer quelques ch
 
 Dante revint avec le couple et le jeune homme. Une autre femme les avait suivis depuis le magasin, accompagnée de sa fille.
 
-Adam resta un moment auprès des habitants qui s'étaient chargés de garder Marcus, avant de rejoindre les autres.
+Adam avait aidé les habitants à s'occuper du corps avant de rejoindre les autres.
 
-— Qu'est-ce qu'ils vont faire de lui ? demanda Dante.
-
-— Je sais pas. Mais il est vivant. Il pourra pas courir avant un moment.
+Dante et son frère n'avaient pas encore reparlé de Marcus.
 
 Adam examina l'épaule de son frère.
 
