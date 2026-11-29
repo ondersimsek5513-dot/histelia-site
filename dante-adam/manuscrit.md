@@ -4969,3 +4969,497 @@ Aujourd'hui, il avait compris autre chose.
 Il ne suffisait pas d'avoir les moyens de reconstruire.
 
 Il fallait également être capable de défendre ce qu'on reconstruisait.
+
+## Tome 1 — Chapitre 11 : Les premiers talents
+
+— Je peux prendre le relais, si tu veux.
+
+Dante se retourna.
+
+Nathan désignait le portail de la propriété.
+
+— Ça fait trois nuits que je vois Martin se lever pour aller vérifier dehors. Il a besoin de dormir, lui aussi.
+
+Ils étaient en train de terminer l'aménagement des couchages. Nathan avait aidé Elias à déplacer le matériel de la grange pendant que les autres nouveaux arrivants rangeaient leurs affaires.
+
+— Tu as déjà fait ce genre de travail ? demanda Dante.
+
+— Non. Mais je peux commencer.
+
+Dante regarda le jeune homme.
+
+Il se souvenait de la manière dont Nathan s'était relevé après avoir été projeté contre la vitrine du magasin. Il aurait pu fuir. Il était retourné chercher la femme que les hommes de Marcus retenaient.
+
+— Parles-en avec Martin. On va essayer de s'organiser autrement.
+
+Nathan acquiesça.
+
+Une notification apparut lorsque Dante rentra dans la maison.
+
+[Installation de cinq nouveaux résidents confirmée.]
+
+[Récompense : 250 CR.]
+
+[Population du refuge : 15.]
+
+[Premier palier d'expansion atteint.]
+
+Dante s'arrêta devant l'escalier.
+
+Il ouvrit le système.
+
+Une récompense demeurait à récupérer dans la branche Combat, à côté de la compétence qu'il avait obtenue après sa victoire sur Marcus.
+
+[Élimination d'une menace renforcée : 250 CR.]
+
+Il la récupéra.
+
+[Crédits disponibles : 650 CR.]
+
+Il n'avait plus besoin de se demander comment en obtenir. Il venait de trouver deux moyens de faire progresser son système : accueillir des gens et éliminer des dangers réels.
+
+Une autre notification apparut.
+
+[Premier profil combattant intégré.]
+
+[Branche Forces du refuge débloquée.]
+
+Deux rubriques s'affichèrent.
+
+[Défense.]
+
+[Intervention offensive.]
+
+Dante les parcourut. La plupart des options étaient encore indisponibles, mais il pouvait déjà consulter quelques équipements destinés aux personnes chargées de protéger le territoire ou d'intervenir à l'extérieur.
+
+Il regarda par la fenêtre.
+
+Nathan parlait avec Martin devant le portail.
+
+Dante n'avait pas encore de soldats.
+
+Il avait désormais la possibilité de commencer à en former.
+
+***
+
+— Tu vois quoi, exactement ?
+
+Adam se tenait devant lui, les bras croisés.
+
+Dante venait d'acquérir une nouvelle compétence dans la branche Refuge, rendue accessible par l'expansion de leur communauté.
+
+[Perception des individus — acquisition confirmée : 300 CR.]
+
+Il fixa son frère.
+
+Une discrète indication verte apparut au-dessus de son épaule.
+
+[Non hostile.]
+
+[Compétences : soins infirmiers, premiers secours.]
+
+[Potentiel : médecine de terrain.]
+
+— Ce que tu sais faire, répondit Dante.
+
+Il tourna la tête vers la fenêtre. Elias traversait le jardin.
+
+Les indications changèrent.
+
+[Compétences : ingénierie hydraulique, conception technique.]
+
+Dante sourit.
+
+Il connaissait déjà ces informations. Mais il n'aurait bientôt plus besoin de passer plusieurs jours avec quelqu'un pour découvrir ce que cette personne était capable de faire.
+
+Il rejoignit les autres dans l'atelier.
+
+La femme qu'ils avaient ramenée de la ville avec sa fille était en train d'examiner un vêtement déchiré. Dante découvrit qu'elle avait travaillé dans la confection industrielle.
+
+— Vous savez utiliser une machine à coudre ? lui demanda-t-il.
+
+— J'ai fait ça pendant douze ans.
+
+— On en a peut-être une. Je vais regarder.
+
+Elle parut surprise.
+
+— Vous en auriez besoin ?
+
+— Pas seulement pour les vêtements. Il y aura sûrement beaucoup de choses à réparer ici.
+
+Plus tard, il observa Nathan.
+
+[Non hostile.]
+
+[Compétences : manutention, coordination d'équipe.]
+
+[Potentiel : combat, commandement.]
+
+Il relut la dernière ligne.
+
+— Tu travaillais avec beaucoup de monde, avant ? demanda-t-il.
+
+— Ça dépendait des déménagements. J'avais parfois une équipe de cinq ou six personnes à gérer.
+
+— Et ça se passait bien ?
+
+Nathan eut un sourire.
+
+— Quand les clients nous avaient pas menti sur le poids de leur piano, oui.
+
+Dante rit.
+
+Il ne pouvait pas savoir jusqu'où le jeune homme irait. Le système lui indiquait un potentiel, pas une formation qu'il avait déjà reçue.
+
+Mais il commençait à comprendre pourquoi une personne comme Nathan pourrait devenir indispensable.
+
+***
+
+Les jours suivants, le refuge changea d'aspect.
+
+Dante réalisa, en l'absence des autres, deux nouveaux espaces de couchage à partir des plans qu'Elias lui avait préparés. Les matériaux nécessaires furent prélevés dans son inventaire. Elias s'occupa des installations qui manquaient encore, tandis que les habitants aménageaient les pièces.
+
+Martin commença à tenir un relevé des provisions mises à la disposition de la communauté.
+
+Dante lui confia également l'organisation des repas et des besoins courants, avec les personnes qui souhaitaient l'aider.
+
+— Tu me dis ce qu'il manque, expliqua-t-il. Le reste, je m'en occupe.
+
+Pour la première fois, il pouvait quitter la maison sans devoir penser à tout ce qu'il faudrait y faire en rentrant.
+
+Il consacra une partie de son temps libre à la Domination spatiale.
+
+Adam lui lança des objets de plus en plus lourds. Les résultats demeuraient irréguliers. Dante réussit à détourner une petite balle trois fois de suite, puis échoua avec une quatrième.
+
+Il aurait aimé pouvoir en arrêter une en plein vol.
+
+Pour l'instant, il ne pouvait que modifier sa direction.
+
+Il acheta aussi un équipement dans sa nouvelle branche.
+
+[Lunettes de vigilance — 150 CR.]
+
+[Visualisation des signaux d'hostilité à proximité du porteur.]
+
+[Crédits restants : 200 CR.]
+
+Les lunettes ressemblaient à une paire de lunettes de protection ordinaire. Dante les essaya en privé avant de les confier à Nathan.
+
+— C'est un équipement expérimental, lui expliqua-t-il. Tu peux voir des indications quand tu regardes quelqu'un.
+
+Nathan les mit.
+
+— C'est quoi, le vert ?
+
+— Pas de menace détectée. S'il y a du rouge, fais attention. Mais ça ne veut pas dire que tu peux t'en prendre à quelqu'un uniquement à cause d'une couleur.
+
+— Et si ça change ?
+
+— Tu me le dis.
+
+Nathan retira les lunettes et les examina.
+
+— T'as vraiment acheté des trucs bizarres avant que tout s'arrête.
+
+— Tu n'as pas idée.
+
+La balise de Dante vibra.
+
+C'était Alex.
+
+[On a trois personnes à récupérer. Ils sont coincés aux anciens ateliers municipaux. Une femme s'est blessée.]
+
+Un second message arriva.
+
+[Il y a encore des gens qui leur en veulent pour le matériel qu'ils ont là-bas.]
+
+Dante alla chercher Adam.
+
+Puis il appela Nathan.
+
+— Tu veux venir avec nous ?
+
+Le jeune homme remit ses lunettes dans leur étui.
+
+— On part quand ?
+
+***
+
+Alex les attendait devant les ateliers municipaux.
+
+Le bâtiment était un ancien dépôt où travaillaient les équipes chargées de l'entretien de la ville. Deux employés y avaient trouvé refuge avec la sœur de l'un d'eux.
+
+— Ils ont essayé de faire fonctionner une pompe pour les habitants du quartier, expliqua Alex. Hier, des types sont venus leur demander de leur donner le matériel. Ils sont revenus ce matin.
+
+Il désigna une porte latérale.
+
+— Ils se sont enfermés à l'intérieur. J'ai réussi à parler à l'un d'eux par une fenêtre.
+
+Dante regarda les personnes qui se trouvaient devant le bâtiment. Certaines attendaient simplement de pouvoir récupérer de l'eau. D'autres s'étaient rapprochées des véhicules stationnés dans la cour.
+
+Il activa sa perception.
+
+Des indications vertes apparurent, puis plusieurs grises.
+
+Deux hommes près de la porte étaient signalés en rouge.
+
+L'un d'eux parlait tranquillement avec un habitant.
+
+Rien, dans son attitude, ne permettait à Dante de comprendre pourquoi le système le considérait comme une menace.
+
+Nathan se rapprocha.
+
+— Tu vois le grand, là ?
+
+Il avait mis ses lunettes.
+
+— Oui.
+
+— Rouge. L'autre aussi.
+
+Dante acquiesça.
+
+Ils demandèrent aux personnes présentes de laisser passer Adam.
+
+— Il paraît qu'il y a une blessée à l'intérieur, expliqua ce dernier.
+
+L'homme qui discutait se tourna vers eux.
+
+— Ça vous regarde pas.
+
+— Je viens la soigner.
+
+— Elle sortira quand on aura ce qu'on veut.
+
+Dante se rapprocha.
+
+— Et vous voulez quoi ?
+
+— Ce qui est dans le dépôt. Ils l'utilisent même pas.
+
+Une voix s'éleva derrière la porte.
+
+— On vous a déjà dit qu'on en avait besoin !
+
+Dante regarda Alex.
+
+— Tu peux faire reculer ceux qui attendent ?
+
+Le gardien acquiesça.
+
+Adam continua de parler à l'employé derrière la porte. Après quelques instants, celui-ci accepta de leur ouvrir.
+
+L'homme au signal rouge tenta de profiter de l'ouverture pour entrer.
+
+Nathan s'interposa.
+
+— Laisse-le passer. C'est pour la blessée.
+
+L'autre le bouscula.
+
+— Dégage.
+
+Nathan recula, mais resta devant la porte. Dante s'avança à son tour.
+
+Le second homme s'approcha, un morceau de métal à la main.
+
+À cet instant, la porte s'ouvrit davantage et Adam se glissa à l'intérieur.
+
+— Elle est où ?
+
+Dante entendit l'employé lui répondre.
+
+Puis il vit le premier homme saisir Nathan par le col.
+
+La dispute éclata.
+
+Plusieurs personnes crièrent. Nathan se dégagea et repoussa l'homme qui tentait d'entrer.
+
+Le second leva son morceau de métal. Il le lança en direction de Dante lorsque celui-ci voulut rejoindre Nathan.
+
+Dante vit l'objet venir vers lui.
+
+Il n'avait pas le temps de réfléchir.
+
+Il se concentra.
+
+Le métal dévia brutalement, heurta le mur à côté de la porte et retomba sur le sol.
+
+Dante resta un instant stupéfait.
+
+Il venait de réussir.
+
+Personne ne semblait avoir compris ce qui s'était passé. Nathan avait le dos tourné, occupé à empêcher l'autre homme de franchir le seuil.
+
+Dante se plaça à côté de lui.
+
+— C'est terminé. Vous partez.
+
+Les habitants qui attendaient de l'eau s'étaient rapprochés. Plusieurs protestèrent contre les deux hommes. Alex leur expliqua que la pompe ne serait utile à personne si les employés étaient chassés.
+
+Les deux agresseurs regardèrent autour d'eux.
+
+Ils finirent par s'éloigner, en promettant de revenir.
+
+Nathan les suivit du regard.
+
+— Toujours rouges, murmura-t-il.
+
+Dante sentit ses jambes devenir lourdes. Il s'appuya contre le mur quelques secondes.
+
+Il n'avait pas eu besoin de son arme.
+
+Mais il comprenait aussi qu'il ne pouvait pas compter sur son nouveau pouvoir à chaque fois. Cet effort, pourtant bref, lui avait demandé bien plus de concentration que les essais dans la grange.
+
+Nathan se tourna vers les habitants.
+
+— Laissez un peu de place à Adam. Ceux qui sont venus pour l'eau, attendez Alex.
+
+Il aida ensuite un homme à relever un bidon renversé.
+
+Dante l'observa.
+
+Il n'avait pas eu besoin de lui dire quoi faire.
+
+***
+
+La femme blessée s'appelait Claire. Elle avait une plaie à la jambe, qu'Adam nettoya et protégea avant de l'aider à se relever.
+
+Son frère, Julien, travaillait à l'entretien des équipements électriques. Son collègue, Karim, s'occupait des machines et des installations mécaniques.
+
+Dante les examina discrètement.
+
+[Compétences : maintenance électrique, électrotechnique.]
+
+[Compétences : mécanique industrielle, maintenance d'équipements.]
+
+Il pensa à Elias, qui lui parlait depuis plusieurs jours des difficultés qu'il rencontrait pour rendre la propriété moins dépendante du réseau.
+
+— Vous comptez rester ici ? demanda-t-il.
+
+Julien regarda la porte.
+
+— On n'a pas tellement le choix.
+
+Dante leur parla du refuge.
+
+Il leur expliqua qu'ils pourraient y vivre, qu'Adam continuerait de soigner Claire et qu'ils auraient la possibilité de travailler avec un ingénieur.
+
+Karim hésita.
+
+— Et les gens qui viennent chercher de l'eau ?
+
+Alex intervint.
+
+— On va continuer avec ceux qui veulent aider. Vous nous expliquez ce qu'il faut faire et je m'arrange avec les habitants.
+
+Ils décidèrent de partir ensemble.
+
+Avant leur départ, Karim montra à Dante une petite pompe et des pièces récupérées dans l'atelier.
+
+— Ça, vous pouvez les prendre. On en a laissé d'autres pour ici.
+
+Dante le remercia.
+
+— Il nous faudrait aussi du matériel pour produire de l'électricité, à terme.
+
+Karim eut un rire.
+
+— Vous voulez beaucoup de choses.
+
+— C'est vrai.
+
+— Vous connaissez l'ancienne zone industrielle, au nord ?
+
+Dante hocha la tête.
+
+Il n'y avait pratiquement jamais mis les pieds, même dans la première vie.
+
+— J'y travaillais avant d'arriver aux ateliers, expliqua Karim. Il y a des machines qu'on ne trouvera plus nulle part ailleurs. De gros équipements, des pièces détachées, des groupes électrogènes. Si personne n'a tout pris, ça vaut le coup d'y aller.
+
+— Vous connaissez les bâtiments ?
+
+— Une bonne partie.
+
+Dante regarda les machines autour de lui.
+
+Il n'avait jamais pensé à chercher autre chose que ce qu'il pouvait immédiatement utiliser. Il avait stocké de la nourriture, des médicaments, du matériel et des outils.
+
+Mais s'il voulait un jour construire pour plusieurs centaines de personnes, il lui faudrait des moyens de production.
+
+Il demanda à Karim de lui montrer la zone sur une carte.
+
+***
+
+Le soir, les trois nouveaux arrivants furent accueillis à la propriété.
+
+Elias passa près d'une heure à discuter avec Julien et Karim. Ils se connaissaient déjà de réputation, sans s'être jamais rencontrés.
+
+Claire resta auprès d'Adam.
+
+Nathan aida les deux hommes à déposer leurs affaires et leur indiqua où ils pourraient dormir.
+
+Dante regarda la représentation de son territoire.
+
+Quinze résidents confirmés. Trois personnes supplémentaires venaient d'arriver.
+
+Il referma l'interface. Ils auraient le temps de s'installer.
+
+— Tu te rappelles ce que tu m'as dit l'autre jour ? demanda-t-il à Nathan.
+
+— À propos de quoi ?
+
+— De Martin. Du fait qu'il avait besoin de dormir.
+
+— Oui.
+
+— J'aimerais que tu commences à t'occuper de la sécurité ici. Et quand on aura besoin de sortir, qu'on puisse constituer une équipe.
+
+Nathan resta silencieux un moment.
+
+— Je sais pas commander des soldats.
+
+— On n'en a pas encore.
+
+— Et tu crois que j'en serais capable ?
+
+Dante pensa aux gens qui avaient écouté Nathan devant le dépôt, sans que celui-ci ait eu à élever la voix.
+
+— On va commencer par voir ce que tu peux faire.
+
+Nathan acquiesça.
+
+— D'accord.
+
+Dante le quitta et rejoignit Adam dans la maison.
+
+Il étala la carte sur la table.
+
+Son frère regarda l'endroit désigné par Karim.
+
+— Tout ça ?
+
+— Oui. Apparemment, il y a plusieurs entreprises là-bas.
+
+— Tu veux récupérer quoi ?
+
+— Tout ce qui pourrait nous permettre de produire quelque chose au lieu de seulement consommer ce qu'on a.
+
+Adam se pencha sur la carte.
+
+Dante repéra les différents bâtiments. La zone occupait une surface bien supérieure à celle de leur propriété.
+
+Dans sa première vie, il n'aurait pas su quoi faire de la plupart des machines qui s'y trouvaient.
+
+Cette fois, il connaissait des gens capables de les utiliser.
+
+Il avait les moyens de les transporter.
+
+Et il avait désormais une chance de les protéger.
+
+— On devrait aller voir, dit-il.
+
+Adam sourit.
+
+— Je m'en doutais.
