@@ -1703,3 +1703,399 @@ Zack engagea ses moteurs.
 Luna commença à énumérer ses propositions.
 
 Avant même d'avoir franchi la palissade, elle en avait trouvé douze.
+
+## Tome 1 — Chapitre 5 : Une ville aux mille possibilités
+
+— Les Chevaliers de la Pierre !
+
+— Non.
+
+— Les Défenseurs du Caillou !
+
+— Encore moins.
+
+— Les Trois Terribles ?
+
+Zack désigna les remparts qui se dressaient au bout de la route.
+
+— Regarde plutôt devant toi.
+
+Luna se pencha sur son siège. Elle resta bouche bée.
+
+La ville de Valcrest s'étendait bien au-delà de ses premières fortifications. Des tours couvertes de runes dominaient les toits. Aux portes, des chariots tirés par des golems croisaient des marchands nains, des voyageurs aux oreilles pointues et des aventuriers dont les armes luisaient d'une lumière surnaturelle.
+
+Un garde leur fit signe de s'arrêter.
+
+— Votre golem est déclaré ?
+
+— Ce n'est pas exactement un golem.
+
+Le garde examina le mecha, puis Milo.
+
+— Vous en avez deux ?
+
+— Techniquement, un seul.
+
+Luna leva la main.
+
+— C'est le petit qui est vivant !
+
+Après quelques explications et une inspection, ils obtinrent une autorisation de circulation limitée aux rues suffisamment larges. Zack trouva une écurie pour créatures de grande taille, où le propriétaire accepta de louer un emplacement à sa machine.
+
+Milo protesta lorsque Zack referma le portail.
+
+— Il ne va pas s'ennuyer, lui expliqua Luna. Il ne pense pas comme toi.
+
+Le petit golem lança tout de même un regard triste à son grand frère métallique.
+
+Ils traversèrent ensuite le quartier des artisans. Zack s'arrêta devant un atelier où des lames refroidissaient dans un bassin sans eau, suspendues au milieu de cercles magiques. Plus loin, un nain réparait une prothèse dont les doigts s'ouvraient et se refermaient sans le moindre câble.
+
+Il lui aurait fallu une semaine pour examiner tout ce qu'il découvrait dans une seule rue.
+
+La lettre de Doran les conduisit chez Borin, un maître forgeron nain qui accepta de venir voir le mecha après avoir lu le nom de son ancien compagnon.
+
+Il en examina le blindage, les articulations et le dispositif lithique.
+
+— Ton idée est bonne. Ton métal, par contre, ne tiendra pas contre les grosses créatures des donjons profonds.
+
+Zack lui montra ses pièces de rechange.
+
+Borin en frappa une du doigt.
+
+— Je peux te fabriquer un alliage plus résistant et moins lourd. Mais il me faudra du minerai de fer-rune. Et beaucoup d'argent.
+
+— Combien ?
+
+Le nain lui donna une estimation.
+
+Zack vérifia mentalement ses économies.
+
+— Je vais devoir tuer combien de monstres, exactement ?
+
+— Beaucoup.
+
+Luna lui tapota le bras.
+
+— On peut aussi vendre les cailloux de Milo.
+
+Le petit golem plaqua ses deux mains sur sa sacoche.
+
+***
+
+La guilde de Valcrest possédait trois étages, une bibliothèque, des salles de soins et une cour d'entraînement.
+
+Zack s'inscrivit à une séance de maniement de l'épée. Après avoir été désarmé deux fois par un jeune aventurier de rang F, il se retrouva assis dans la poussière.
+
+— Tu regardes la lame au lieu de regarder celui qui la tient.
+
+L'homme qui venait de parler portait une grande épée dans le dos. Il avait les cheveux bruns, une vieille cicatrice au menton et l'air de quelqu'un qui avait déjà vu beaucoup de débutants commettre les mêmes erreurs.
+
+Il s'appelait Gareth.
+
+— On m'a dit que tu étais le type avec le géant métallique.
+
+— C'est moi.
+
+— Ta machine est impressionnante. Mais si quelqu'un te force à en sortir, tu ne tiendras pas deux minutes.
+
+— Je suis au courant depuis mon combat contre un rat.
+
+Gareth eut un bref sourire. Il lui montra comment répartir son poids, économiser ses mouvements et employer son renforcement physique au moment où il en avait réellement besoin.
+
+Puis il dégaina sa propre arme.
+
+Une lueur pâle enveloppa la lame. D'un mouvement, il projeta un arc de mana qui fendit une cible de bois à plusieurs mètres.
+
+Zack se redressa.
+
+— Vous pouvez faire ça sans machine ?
+
+— Avec assez d'entraînement.
+
+Gareth lui montra également une accélération momentanée qui le rendait difficile à suivre des yeux. Son renforcement physique était d'un niveau que Zack n'aurait pas imaginé possible quelques semaines auparavant.
+
+Pour la première fois, celui-ci se demanda ce qu'il adviendrait si un guerrier pareil affrontait directement son mecha.
+
+Il proposa à Gareth de le payer pour quelques séances.
+
+L'homme accepta.
+
+Son ancienne équipe s'était séparée après une expédition mal préparée. Depuis, il préférait sélectionner soigneusement ses partenaires et travaillait le plus souvent seul.
+
+— Je t'apprends à rester en vie, précisa-t-il. Je ne t'apprends pas à faire le malin.
+
+— Je vais essayer de ne pas confondre les deux.
+
+***
+
+Pendant ce temps, Luna avait rencontré une mage.
+
+Ou plutôt, elle avait entendu quelqu'un se disputer dans la salle des contrats.
+
+— Si je n'avais pas lancé ce sort, vous seriez encore en train de courir !
+
+— Et si un deuxième monstre était arrivé, tu aurais fait quoi sans mana ?
+
+Les trois aventuriers qui entouraient la jeune femme finirent par s'éloigner. La mage resta devant la table, les bras croisés.
+
+Luna s'approcha.
+
+— Tu as perdu ton équipe ?
+
+— Apparemment.
+
+— Tu veux manger avec nous ?
+
+La jeune femme regarda Milo, qui mâchonnait une pierre.
+
+— C'est un golem ?
+
+— Il s'appelle Milo. Moi, c'est Luna.
+
+Lorsque Zack les retrouva, la mage faisait apparaître de petites flammes au-dessus de ses doigts pour amuser le golem.
+
+Elle s'appelait Lyra. Elle maîtrisait le feu, la glace et surtout la foudre. Sa puissance lui avait valu une certaine réputation, mais elle avait tendance à investir trop de mana dans ses attaques.
+
+— Ils voulaient que j'utilise des sorts moins puissants, expliqua-t-elle. Seulement, quand un monstre me charge, je préfère qu'il ne puisse plus se relever.
+
+— Et après ? demanda Zack.
+
+— Après, normalement, quelqu'un m'empêche de mourir.
+
+— C'est donc un problème d'autonomie.
+
+Lyra le regarda, intriguée.
+
+— De quoi ?
+
+Il lui parla de la consommation de sa machine. Elle découvrit avec amusement qu'ils partageaient le même problème : beaucoup de puissance disponible pendant un temps limité.
+
+Milo voulut attraper une étincelle.
+
+Luna lui rappela qu'il ne pouvait pas manger la foudre.
+
+***
+
+Deux jours plus tard, la guilde annonça une opération collective contre un camp d'orcs installé près d'une route commerciale.
+
+Plusieurs groupes étaient nécessaires. Zack et Luna reçurent une mission de soutien à la force principale, tandis que Gareth et Lyra furent engagés séparément.
+
+Dans la cour, un aventurier de rang D observa le mecha avec un sourire narquois.
+
+— C'est donc toi, l'aventurier qui se cache dans une boîte.
+
+Il se nommait Riven et dirigeait une petite équipe particulièrement bien équipée.
+
+— Je me cache rarement, répondit Zack. Je manque un peu de discrétion.
+
+Riven tapota le fourreau de son épée.
+
+— On verra ce que vaut ta ferraille face à de vrais adversaires.
+
+Luna attendit qu'il s'éloigne.
+
+— Je l'aime pas.
+
+Milo acquiesça.
+
+L'opération commença le lendemain. Les premiers orcs étaient dispersés autour du camp, mais ils se replièrent dès qu'ils aperçurent les aventuriers.
+
+Gareth s'arrêta.
+
+— Ce n'est pas normal.
+
+Un cor retentit.
+
+Des orcs surgirent des hauteurs. D'autres sortirent derrière les premiers groupes, coupant leur retraite. Leurs boucliers portaient tous le même symbole : un cercle noir traversé par trois griffes.
+
+La surprise dispersa les aventuriers. Riven maintint sa position avec ses compagnons pour couvrir un groupe blessé, tandis que Zack rejoignait Gareth et Lyra près d'un chariot renversé.
+
+— Combien de mana ? demanda Gareth à la mage.
+
+— Presque tout.
+
+— Alors garde-en la moitié. Luna, mets les blessés derrière le géant. Zack, tu peux tenir ici ?
+
+— Je peux essayer.
+
+Milo grandit et souleva le chariot, libérant un homme coincé dessous.
+
+Un groupe d'orcs se précipita sur eux.
+
+Zack activa son aspiration lithique. Les pierres libres du chemin se rassemblèrent autour de son avant-bras. Il encaissa le premier assaut derrière son bouclier minéral, puis inversa le champ.
+
+Les rochers jaillirent et dispersèrent les assaillants.
+
+— Ça, c'est intéressant ! s'exclama Lyra.
+
+Elle gela le sol sous les pieds des orcs restants, permettant à Gareth de les atteindre sans exposer les blessés. Une seconde vague déboucha derrière eux. La mage leva son bâton, hésita, puis réduisit la puissance de son sort. Trois éclairs successifs mirent les créatures en fuite.
+
+— Il m'en reste ! annonça-t-elle, presque surprise.
+
+Ils récupérèrent les aventuriers isolés et avancèrent ensemble jusqu'au camp.
+
+C'est là qu'apparut le chef des orcs.
+
+Il dépassait de loin celui que Zack avait affronté dans la forêt. Il portait une cuirasse de métal sombre et une hache dont les runes s'illuminèrent lorsqu'il aperçut le mecha.
+
+Zack serra sa massue.
+
+— Je connais déjà les gens de ta famille.
+
+Le haut-orc chargea.
+
+Le premier coup fracassa son bouclier lithique.
+
+Zack projeta les fragments restants. L'orc les traversa en protégeant son visage d'un bras, puis abattit sa hache contre le genou du mecha.
+
+Un voyant rouge s'alluma.
+
+La machine plia.
+
+Zack tenta de se redresser, mais l'orc la repoussa de toute sa force. Le mecha bascula sur le côté et heurta le sol.
+
+— Zack ! cria Luna.
+
+La hache se leva au-dessus du cockpit.
+
+Gareth s'interposa.
+
+Il dévia l'arme avec sa grande épée, renforçant ses muscles de mana. Malgré cela, il fut repoussé de plusieurs pas.
+
+Lyra lança une décharge électrique. L'orc recula en grondant.
+
+Milo se plaça devant le cockpit pendant que Zack essayait vainement de faire réagir sa jambe endommagée.
+
+— Sors de là ! ordonna Gareth.
+
+Zack ouvrit la trappe et descendit du côté protégé par le golem. Il fit apparaître son épée depuis son inventaire.
+
+La sensation était désagréable. Quelques instants plus tôt, il dominait les autres combattants de plusieurs mètres. À présent, il se tenait devant un adversaire capable de briser du métal à mains nues.
+
+Mais il n'était pas seul.
+
+Gareth engagea le haut-orc et détourna son attention. Lyra forma une couche de glace autour de sa cheville. Milo repoussa sa hache avec un amas de pierres projetées.
+
+Zack vit l'ouverture.
+
+Il avança comme Gareth le lui avait appris, mobilisa son renforcement physique et frappa la sangle qui maintenait la cuirasse de l'orc. La lame trancha le cuir, libérant une plaque de protection.
+
+Gareth projeta aussitôt sa lame de mana dans l'ouverture.
+
+L'orc chancela.
+
+— Écartez-vous ! cria Lyra.
+
+Elle avait conservé suffisamment d'énergie.
+
+La foudre frappa le chef des orcs de plein fouet.
+
+Il s'effondra.
+
+Zack resta un moment immobile, l'épée à la main. Ses bras tremblaient, mais il n'avait ni perdu son arme ni attendu passivement que les autres terminent le combat.
+
+Une notification apparut.
+
+**Renforcement physique — Niveau 2.**
+
+Il sourit, puis regarda son mecha couché.
+
+— Bon. Au moins, il y en a un des deux qui a progressé aujourd'hui.
+
+***
+
+Le camp fut sécurisé dans l'après-midi.
+
+Riven reconnut que l'équipe de Zack avait vaincu le chef, sans pour autant renoncer à ses remarques.
+
+— Ta machine a quand même fini par terre.
+
+— Et je vais devoir payer pour la relever.
+
+— La prochaine fois, essaie de rester debout.
+
+— C'est précisément mon projet.
+
+Gareth examina les armes et les boucliers récupérés. Plusieurs avaient été fabriqués selon un modèle identique. Un coffre contenait des ordres tracés dans une écriture que personne dans leur groupe ne comprenait.
+
+Un vétéran de la guilde étudia le symbole aux trois griffes.
+
+— J'ai déjà vu des orcs suivre un chef. Mais des groupes éloignés qui portent la même marque, utilisent les mêmes armes et préparent des embuscades coordonnées… Quelqu'un les rassemble.
+
+Il emporta les documents pour les faire traduire.
+
+Zack, lui, récupéra sa part de la récompense et des matériaux. Parmi eux se trouvaient plusieurs morceaux de fer-rune, suffisamment pour commencer à financer la réparation chez Borin, mais pas pour une refonte complète.
+
+Son inventaire avait gagné en expérience. Il pouvait y ranger quelques composants supplémentaires, toujours pas son mecha.
+
+Il fallut l'aide de Milo, de plusieurs aventuriers et d'une réparation provisoire pour remettre la machine sur ses pieds. Zack rentra en limitant la puissance de la jambe abîmée.
+
+***
+
+Le soir, les quatre aventuriers mangèrent ensemble.
+
+Milo disposait d'une assiette de cristaux ordinaires, à laquelle il ajoutait discrètement les cailloux qu'il avait ramassés durant la journée.
+
+— Vous savez, dit Lyra, c'est la première fois depuis longtemps que je peux lancer un gros sort à la fin d'un combat.
+
+— Parce que tu n'as pas cherché à tout résoudre dès le début, répondit Gareth.
+
+— Et parce que personne n'a laissé un orc me courir après.
+
+Zack posa son verre.
+
+— Sans vous, je serais probablement encore sous cette hache.
+
+Gareth secoua la tête.
+
+— Sans ta machine, plusieurs blessés n'auraient pas quitté le chemin. Chacun a fait sa part.
+
+Luna regarda successivement les trois adultes.
+
+— Alors pourquoi vous ne restez pas avec nous ?
+
+Gareth ne répondit pas immédiatement. Lyra, elle, posa son bâton contre la table.
+
+— Vous partagez comment les récompenses ?
+
+— Équitablement, dit Zack. On met aussi une part de côté pour les dépenses communes. Mana, soins, équipement. Et les repas de Milo.
+
+Le petit golem leva sa pierre.
+
+— J'en suis, déclara Lyra. Mais un jour, tu m'expliqueras comment ton truc fonctionne.
+
+Gareth réfléchit encore un instant.
+
+— D'accord. À une condition.
+
+Il regarda Zack.
+
+— Tu continues tes entraînements.
+
+— Même quand je pourrai porter le mecha dans mon inventaire ?
+
+— Surtout à ce moment-là.
+
+Luna leva son verre.
+
+— Maintenant, on est les Cinq Terribles !
+
+Un silence suivit.
+
+Milo applaudit.
+
+— Lui, au moins, il est d'accord !
+
+Pour le reste de la soirée, ils discutèrent de contrats, de projets et de noms d'équipe. Gareth avait plusieurs itinéraires à leur proposer. Lyra connaissait des sites riches en cristaux. Luna voulait tout visiter.
+
+Zack les écouta.
+
+Dans son ancien monde, il avait construit sa machine seul, le soir, après le travail. Il avait passé des années à rêver de devenir pilote.
+
+Il n'avait jamais imaginé qu'il lui faudrait traverser un autre monde pour trouver des gens avec qui partager ce rêve.
+
+Le lendemain, ils iraient voir Borin.
+
+Et cette fois, Zack ne chercherait pas seulement à réparer sa machine.
+
+Il chercherait à la rendre digne de ses compagnons.
