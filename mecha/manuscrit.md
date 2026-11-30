@@ -1301,3 +1301,405 @@ Puis une petite voix s'éleva.
 Zack s'immobilisa.
 
 Il n'était manifestement pas seul.
+
+## Tome 1 — Chapitre 4 : Deux géants et une petite fille
+
+La première salle du donjon contenait trois cadavres de monstres et un géant de pierre.
+
+Celui-ci tourna sa tête massive vers Zack.
+
+Deux yeux ronds, d'un bleu lumineux, apparurent sous ses arcades rocheuses. Il frappa ses poings l'un contre l'autre.
+
+— Bon. Au moins, celui-là annonce la couleur.
+
+Zack leva sa massue.
+
+Le géant se précipita sur lui.
+
+Ils se heurtèrent au milieu de la salle. Le mecha recula d'un pas, puis repoussa son adversaire contre une colonne. Des morceaux de roche tombèrent sur le sol.
+
+Le golem examina son épaule, ramassa l'un des fragments et le replaça avec application à l'endroit d'où il s'était détaché.
+
+Zack resta interdit.
+
+Le golem se remit en garde.
+
+— Attends ! cria une voix.
+
+Une petite fille surgit derrière une colonne, essoufflée.
+
+— Arrête, Milo ! Il n'a rien fait !
+
+Le géant ne l'écoutait pas. Il venait de découvrir la massue de Zack et semblait particulièrement contrarié de ne pas en posséder une.
+
+Il ramassa un stalagmite brisé.
+
+Zack inclina la tête de son mecha.
+
+Le golem inclina la sienne.
+
+Zack leva le bras gauche.
+
+Le golem fit exactement la même chose.
+
+— Tu te moques de moi ?
+
+Il changea brusquement de garde. Son adversaire tenta de l'imiter, croisa ses jambes de pierre et tomba sur les fesses.
+
+La petite fille éclata de rire.
+
+— Mais non, Milo ! Pas comme ça !
+
+Le golem se releva avec une dignité toute relative et reprit son arme improvisée. Zack posa sa massue.
+
+— On peut peut-être discuter ?
+
+Le géant avança, le poing levé. Une lumière bleue parcourut ses fissures.
+
+Puis il rétrécit.
+
+En quelques secondes, les pierres qui constituaient son corps tombèrent en tas autour d'une petite créature ronde, haute comme deux bottes, qui continuait de brandir courageusement ses poings.
+
+Zack coupa les moteurs.
+
+La fillette ramassa le petit golem et le serra contre elle.
+
+— Vous auriez pu lui faire mal !
+
+— C'est lui qui m'a attaqué !
+
+— Il croyait que vous alliez me manger.
+
+— Avec quelle bouche ?
+
+Elle leva les yeux vers le visage métallique du mecha.
+
+— Ah. C'est vrai.
+
+Un grondement interrompit la conversation.
+
+Une créature cuirassée, semblable à un mille-pattes monstrueux, déboucha d'une galerie. Elle se dirigea droit vers la fillette.
+
+Zack n'eut que le temps de remettre ses moteurs en marche.
+
+— Derrière moi !
+
+Il intercepta la bête avec sa massue. La créature s'enroula autour du bras droit du mecha, ses pattes raclant le blindage.
+
+La fille posa Milo au sol et tendit ses mains vers lui.
+
+— Encore un petit effort !
+
+Une lueur bleue enveloppa le golem. Des cailloux roulèrent vers lui, puis s'assemblèrent autour de son corps. Il ne retrouva qu'une taille humaine, mais cela lui permit de soulever une pierre et de la lancer contre la tête du monstre.
+
+La créature relâcha son étreinte.
+
+Zack l'écrasa d'un coup de massue.
+
+Milo leva ses deux bras en signe de victoire. Aussitôt, il rapetissa de nouveau.
+
+— On a gagné ! annonça la fillette.
+
+Elle s'appelait Luna. Elle avait douze ans, une classe de Golemancienne débutante et une définition assez particulière du travail en équipe.
+
+— Tu fais le gros travail, Milo fait le travail important et moi, je vous encourage.
+
+— Ça me paraît équilibré, répondit Zack.
+
+Ils terminèrent leurs contrats ensemble. Zack récolta quelques cristaux, Luna remplit son panier de champignons luminescents et Milo s'employa à voler les pierres les plus rondes pour les transporter lui-même.
+
+Au retour, il marcha fièrement à côté du mecha, en imitant ses pas.
+
+***
+
+À la guilde, Zack apprit que Luna était orpheline.
+
+Elle occupait une petite chambre au-dessus d'une auberge, dont la propriétaire la connaissait depuis des années. Ses missions de récolte lui permettaient tout juste de payer ses repas et de nourrir son compagnon en cristaux de mana.
+
+La veille, elle avait économisé sur son dîner pour acheter un cristal à Milo.
+
+Elle racontait tout cela sans amertume, occupée à lui faire essayer une minuscule cape confectionnée dans un morceau de tissu.
+
+— Il est aventurier, lui aussi. Mais Nell refuse de lui donner une plaque.
+
+— Il ne sait pas écrire son nom, expliqua Nell.
+
+— Moi non plus, avant !
+
+Zack regarda ses propres mains. Il se souvenait de sa première sortie à pied et du rat qui avait failli avoir raison de lui. Cette gamine entrait seule dans des donjons pour gagner de quoi vivre.
+
+— Luna, ça te dirait qu'on fasse équipe ?
+
+Elle cessa de nouer la cape.
+
+— Pour la prochaine mission ?
+
+— Pour les suivantes aussi, si ça te convient. On choisira les contrats ensemble et on partagera les récompenses.
+
+— Milo aussi ?
+
+— Milo aussi.
+
+— Et il aura sa part ?
+
+— Il aura de quoi manger. Et toi aussi.
+
+Elle lui tendit aussitôt la main.
+
+— Marché conclu !
+
+Milo tendit son minuscule poing. Zack le heurta doucement du sien.
+
+Nell accepta d'enregistrer leur groupe, à condition que Zack accompagne Luna dans les secteurs où les monstres représentaient un danger. La patronne de l'auberge, soulagée de savoir que la petite ne partirait plus seule, approuva l'arrangement.
+
+Le soir, Zack invita ses deux nouveaux compagnons à dîner chez Bram et Mira. Luna raconta leur combat en faisant de grands gestes.
+
+Dans sa version, Milo avait presque vaincu le mecha.
+
+Milo confirma d'un signe de tête.
+
+***
+
+Le lendemain, Zack entreprit de comprendre comment son nouvel ami fonctionnait.
+
+— Comment fait-il pour grandir ?
+
+— Je lui donne du mana.
+
+— Et les pierres ? Pourquoi viennent-elles vers lui ?
+
+— Parce qu'il en a besoin.
+
+— Comment sait-il lesquelles prendre ?
+
+Luna réfléchit.
+
+— Tu devrais lui demander.
+
+Milo, interrogé, mangea un caillou.
+
+Zack se rendit à la guilde.
+
+Nell lui prêta un ouvrage consacré aux créatures minérales. Il y apprit que les golems artificiels étaient des assemblages animés par un enchantement, tandis que les golems naturels possédaient un noyau vivant capable de développer et de remodeler leur enveloppe.
+
+Certaines espèces anciennes attiraient des pierres libres grâce à des champs de mana. Les plus puissantes pouvaient même inverser cette attraction et repousser la matière minérale à distance.
+
+Les artisans étaient parvenus à reproduire une partie de ces phénomènes avec des fragments de roche enchantée, mais leurs dispositifs restaient rudimentaires.
+
+Zack recopia un schéma.
+
+Ce n'était pas un moteur. Ce n'était pas non plus une force magnétique ordinaire.
+
+C'était un nouveau moyen de déplacer la matière.
+
+Il montra à Luna le dessin d'un golem ancestral.
+
+— Il ressemble à Milo, non ?
+
+Elle hocha la tête.
+
+— Ses parents étaient comme ça. En plus gros.
+
+Zack leva les yeux.
+
+Luna lui expliqua qu'elle avait trouvé Milo plusieurs mois auparavant dans un donjon de la vallée. Il était recroquevillé entre deux grandes silhouettes de pierre brisées. Il refusait de quitter les lieux. Elle lui avait apporté des cristaux pendant des jours avant de réussir à l'approcher.
+
+Elle ne savait pas ce qui avait tué ses parents.
+
+Nell entendit leur conversation.
+
+— Le donjon des Sources creuses ?
+
+Elle consulta un registre et en sortit un contrat récent. Des prospecteurs avaient signalé des golems retrouvés brisés, leurs noyaux arrachés. Une créature appelée dévorateur de noyaux avait été aperçue dans le secteur extérieur. La guilde recherchait des volontaires pour confirmer sa présence et intervenir si possible.
+
+Le contrat était de rang E.
+
+Grâce à ses missions précédentes et au dernier rapport, Zack venait justement de satisfaire aux conditions de promotion. Nell lui délivra sa nouvelle plaque, tout en rappelant que le contrat d'investigation autorisait un retrait immédiat.
+
+Zack posa le document devant Luna.
+
+— On peut aller voir ce qui s'est passé. Mais on ne te forcera jamais à y retourner.
+
+Luna regarda Milo. Celui-ci avait cessé de jouer avec sa cape.
+
+— Je crois qu'il voudrait savoir, dit-elle.
+
+Le petit golem posa sa main sur la carte.
+
+***
+
+Deux jours plus tard, ils entrèrent dans les Sources creuses.
+
+Milo, monté sur l'épaule du mecha, indiquait les bifurcations. Il reconnut un bassin souterrain, puis une galerie dont les murs portaient de longues griffures.
+
+Dans une vaste cavité, il descendit précipitamment.
+
+Deux corps minéraux gisaient près d'un amas de cristaux. L'un avait encore un bras tendu vers l'autre.
+
+Milo s'approcha et frotta son front contre la pierre.
+
+Luna s'assit près de lui.
+
+Pour une fois, elle ne dit rien.
+
+Zack attendit dans son cockpit. Il examina les environs sans troubler ce moment. Les dépouilles avaient été éventrées au niveau du torse. Des éclats bleus subsistaient dans les cavités.
+
+Un bruit de roche broyée résonna derrière eux.
+
+Une bête basse et massive sortit de l'obscurité. Elle avait six pattes, une carapace grise et des mâchoires capables de concasser les pierres dont elle se nourrissait. Entre ses plaques brillaient des fragments de noyaux dérobés à ses victimes.
+
+Milo poussa un cri aigu.
+
+Luna recula avec lui.
+
+Le dévorateur fonça vers le jeune golem.
+
+Zack s'interposa. Sa massue heurta la carapace, sans la briser. La bête referma ses mâchoires sur sa jambe métallique. Une alarme retentit.
+
+— Luna, éloigne-toi !
+
+Milo bondit au sol avant qu'elle puisse le retenir.
+
+— Milo !
+
+Le petit golem se plaça devant Zack. Les fragments rocheux de la salle se mirent à vibrer.
+
+Luna lui transmit son mana.
+
+La pierre s'accumula autour de son compagnon. Il grandit, dépassa sa taille précédente et recouvrit ses épaules d'une épaisse cuirasse irrégulière.
+
+Le dévorateur relâcha le mecha pour se jeter sur lui.
+
+Milo encaissa le choc. Des blocs se détachèrent de son corps, mais d'autres vinrent immédiatement les remplacer.
+
+Zack aperçut une ouverture entre les plaques de la bête.
+
+— Milo ! Tu peux le faire tourner ?
+
+Le golem agrippa la créature. Celle-ci se débattit et le mordit au bras.
+
+Milo poussa un grondement.
+
+Les pierres qui recouvraient son avant-bras furent brusquement expulsées.
+
+Le dévorateur roula sur le côté.
+
+Zack frappa de sa massue dans l'ouverture désormais exposée. La bête tenta de se relever, mais Milo maintint sa tête contre le sol. Un dernier coup mit fin au combat.
+
+Le silence revint.
+
+Le grand golem se tourna vers Luna. Il était encore debout, alors que sa partenaire avait presque épuisé sa réserve de mana.
+
+— Tu tiens tout seul ? murmura-t-elle.
+
+Il hocha la tête.
+
+Puis il retrouva sa petite taille et se précipita dans ses bras.
+
+Sur le sol, deux éclats lumineux s'étaient détachés de la carapace du dévorateur. Milo les reconnut. Il les transporta auprès des dépouilles de ses parents.
+
+Les fragments réagirent à la proximité des corps. Une lumière douce traversa les fissures, puis rejoignit le noyau de Milo. Le reste des dépouilles demeura intact.
+
+Une notification apparut devant Luna.
+
+**Lien golem : évolution.**
+
+**Milo — Croissance minérale renforcée. Projection lithique acquise.**
+
+Elle embrassa le sommet de sa tête.
+
+— Ils seraient fiers de toi.
+
+Zack l'aida ensuite à rassembler des pierres pour protéger le lieu. Ils laissèrent les corps en paix et emportèrent seulement les fragments enchantés abandonnés par le prédateur.
+
+L'expérience du combat fit progresser son propre inventaire.
+
+**Inventaire spatial — Niveau 2.**
+
+Il parvint cette fois à ranger son épée, puis plusieurs blocs de minerai de la taille d'un casque.
+
+La massue du mecha, en revanche, resta beaucoup trop grande.
+
+***
+
+Au village, la guilde confirma leur victoire. Luna reçut sa part de la récompense et acheta à Milo un cristal de bonne qualité ainsi qu'une cape neuve.
+
+Zack apporta à Doran les fragments enchantés.
+
+— Tu crois que ce métal peut retenir le même enchantement que ces pierres ?
+
+Il déplia le schéma de l'ouvrage.
+
+Doran connaissait des anneaux conducteurs employés dans certaines machines de mine. Avec quelques morceaux de métal et les fragments récupérés, ils assemblèrent un dispositif amovible destiné à l'avant-bras gauche.
+
+Luna montra comment elle orientait son mana vers Milo. Elle ne pouvait expliquer ni calculer les flux, mais elle savait reconnaître une activation correcte.
+
+Les premiers essais ne donnèrent rien. Au troisième, un gravier sauta contre le bras métallique.
+
+Au quatrième, toutes les petites pierres proches du mecha s'y collèrent.
+
+— Ça marche !
+
+Zack augmenta l'alimentation.
+
+Une roche plus grosse vint se fixer sur l'avant-bras. Il obtint un bouclier grossier, assez épais pour protéger la plaque métallique.
+
+Doran lui fit signe de couper.
+
+— Et comment tu comptes enlever tout ça ?
+
+Zack pensa au combat contre le dévorateur. Milo n'avait pas simplement cessé d'attirer la roche. Il l'avait repoussée.
+
+Ils modifièrent le montage pour tenter d'inverser le champ de mana. Après plusieurs heures de travail, ils installèrent une cible de paille à bonne distance, dans une cour dégagée.
+
+— Tout le monde derrière la forge !
+
+Zack activa le dispositif.
+
+Les pierres s'assemblèrent autour de son bras.
+
+Il bascula la commande.
+
+Elles jaillirent en avant et renversèrent la cible.
+
+Luna hurla de joie. Milo essaya aussitôt de reproduire la démonstration avec trois cailloux. Deux tombèrent à ses pieds. Le troisième roula jusqu'à la botte de Doran.
+
+— Il y a du travail, commenta le forgeron.
+
+Le prototype n'était pas parfait. Il consommait beaucoup de mana, ne fonctionnait qu'avec des pierres disponibles à proximité et perdait toute sa protection lors de la projection. Sa portée restait courte.
+
+Mais Zack possédait désormais une défense renouvelable et une première arme à distance.
+
+Il baptisa son dispositif **Aspiration lithique**.
+
+Milo leva les poings vers le mecha.
+
+Zack reproduisit son geste.
+
+— Promis, mon vieux. Je ne te pique pas le brevet.
+
+***
+
+Quelques jours plus tard, Doran leur parla d'une grande ville où des forgerons nains travaillaient des alliages enchantés bien supérieurs aux siens. Il leur remit une lettre destinée à un ancien compagnon d'apprentissage.
+
+Luna n'avait jamais vu de grande ville.
+
+Elle prépara son sac en moins de dix minutes, oublia ses chaussures de rechange et passa une heure à choisir les cailloux préférés de Milo.
+
+Zack conserva une partie de leur argent pour le voyage. Il fit ses adieux à Bram, Mira et leurs enfants, puis promit à Doran de revenir avec de nouvelles idées.
+
+Au matin de leur départ, Luna prit place sur un siège provisoire fixé à l'extérieur du mecha, avec une sangle de sécurité. Milo s'installa sur ses genoux.
+
+— On est une vraie équipe, maintenant ? demanda-t-elle.
+
+— Depuis le donjon.
+
+— Alors il nous faut un nom !
+
+Zack engagea ses moteurs.
+
+— On a toute la route pour y réfléchir.
+
+Luna commença à énumérer ses propositions.
+
+Avant même d'avoir franchi la palissade, elle en avait trouvé douze.
