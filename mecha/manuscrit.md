@@ -2099,3 +2099,351 @@ Le lendemain, ils iraient voir Borin.
 Et cette fois, Zack ne chercherait pas seulement à réparer sa machine.
 
 Il chercherait à la rendre digne de ses compagnons.
+
+## Tome 1 — Chapitre 6 : L'épée du gardien
+
+— Tu as eu de la chance que ce soit le genou.
+
+Borin, accroupi sous le mecha, montra à Zack une fissure qui traversait le support de l'articulation.
+
+— Si le coup avait atteint le carter, tu aurais perdu une jambe entière.
+
+— C'est une façon de voir les choses.
+
+Le nain se releva.
+
+— Je peux le remettre en état de marche avec ce que vous avez rapporté. Mais pour le reconstruire correctement, il me faut bien plus de fer-rune.
+
+Il évoqua une ancienne mine reliée à une forge souterraine, fermée depuis qu'un gardien enchanté s'était réveillé. Les propriétaires avaient confié à la guilde un contrat de réouverture. Une partie du minerai extrait serait réservée aux aventuriers chargés de sécuriser les lieux.
+
+Gareth étudia le rapport. Le contrat était accessible à une équipe encadrée par un guerrier expérimenté, mais il leur faudrait renoncer si le gardien dépassait les estimations de la guilde.
+
+— Nous avons déjà vu ce que donnent les mauvaises estimations, rappela-t-il.
+
+Zack approuva.
+
+Avant de repartir, il avait plusieurs problèmes à régler.
+
+Depuis sa première mission à pied, il avait commencé à assembler de petits dispositifs d'assistance avec les pièces qu'il gardait dans ses caisses. Son premier renfort de poignet, bricolé chez Doran, n'avait servi qu'à soutenir son bouclier. Après sa chute face au haut-orc, il était convaincu qu'il lui fallait davantage.
+
+Pendant les jours consacrés à la réparation du mecha, il aménagea deux gantelets et des jambières articulées, alimentés par de petits cristaux. Ils ne formaient pas une armure et ne remplaçaient pas son renforcement physique. Ils l'aidaient surtout à encaisser des efforts et à se déplacer avec son équipement.
+
+Gareth observa le premier essai.
+
+— Tu es plus rapide.
+
+— Merci.
+
+— Mais tu poses toujours mal tes pieds.
+
+— Ça, malheureusement, je ne peux pas le réparer avec un tournevis.
+
+Zack lui demanda ensuite ce qui le fatiguait le plus durant les combats. Gareth lui montra son avant-bras droit. Après avoir retenu la hache du haut-orc, il avait éprouvé des difficultés à maintenir sa grande épée.
+
+Ils conçurent ensemble un renfort qui répartissait une partie de l'effort entre le poignet et le coude.
+
+Au premier essai, Gareth fendit une bûche. Le dispositif se déforma.
+
+— Tu aurais pu commencer doucement !
+
+— J'ai commencé doucement.
+
+Zack regarda la pièce tordue.
+
+Il allait devoir revoir ses calculs.
+
+Lyra, de son côté, lui expliqua qu'elle transportait des cristaux pour récupérer son mana entre les combats, mais qu'il lui fallait du temps pour les assimiler.
+
+Avec son aide, Zack fabriqua deux bracelets capables de lui transmettre lentement l'énergie de petits cristaux préparés à l'avance. Ils ne lui permettaient pas de lancer des sorts illimités. En revanche, elle pouvait reconstituer une partie de sa réserve pendant les déplacements sans s'arrêter pour manipuler chaque pierre.
+
+Luna reçut un petit bouclier pliant qu'elle pouvait déployer devant elle lorsque Milo s'éloignait. Zack lui apprit à l'utiliser avant même de lui montrer comment le ranger.
+
+Milo obtint un harnais qui le maintenait contre le mecha pendant les déplacements, avec une poche pour ses cristaux.
+
+Il réclama immédiatement une seconde poche pour ses cailloux.
+
+— C'est un équipement de combat, protesta Zack.
+
+Luna le regarda.
+
+— Il combat avec des cailloux.
+
+Il dut ajouter la seconde poche.
+
+***
+
+La mine s'ouvrait au pied d'une montagne dont les flancs portaient encore les traces de l'ancienne exploitation.
+
+Les premières galeries étaient assez larges pour le mecha. Plus loin, elles se resserraient. Zack stationna sa machine dans un ancien espace de chargement, verrouilla le cockpit et poursuivit à pied avec ses compagnons.
+
+Ils éliminèrent quelques créatures souterraines, dégagèrent des passages et repérèrent plusieurs veines de fer-rune. L'inventaire de Zack leur évita de transporter constamment leurs outils et leurs premières récoltes.
+
+Ses jambières l'aidèrent à franchir un éboulement. Gareth utilisa son renfort pour soulever une poutre qui bloquait leur progression. Lyra profita des pauses entre les combats pour récupérer un peu de mana avec ses bracelets.
+
+Le bouclier de Luna, en revanche, se déploya à l'envers lors de sa première utilisation.
+
+— Zack !
+
+— Je sais !
+
+Milo écrasa la créature qui l'avait surprise avant que le mécanicien ait le temps de réparer quoi que ce soit.
+
+— Note pour plus tard : modifier le verrouillage.
+
+Au bout de quelques heures, les galeries débouchèrent dans un immense hall. Un second accès, obstrué par des rochers, menait directement à l'espace où Zack avait stationné son mecha. Avec Milo et les autres, il dégagea suffisamment de place pour faire avancer la machine.
+
+Au centre du hall s'élevait une ancienne forge.
+
+Des conduits parcouraient les murs. Des enclumes gigantesques entouraient un foyer éteint. Devant celui-ci se tenait un chevalier métallique de près de six mètres, couvert de plaques gravées.
+
+Il portait une épée dont la lame était presque aussi longue que le mecha.
+
+Gareth leva la main pour arrêter le groupe.
+
+Le chevalier redressa la tête.
+
+Ses runes s'allumèrent.
+
+— Je crois qu'il est réveillé, murmura Luna.
+
+Le gardien dégaina son épée.
+
+Une lame de mana traversa la salle.
+
+Zack leva son bras gauche. Les gravats environnants formèrent un bouclier minéral qui éclata sous l'impact.
+
+Le chevalier avança.
+
+Zack engagea ses moteurs et frappa avec sa massue. L'épée du gardien dévia l'arme. Un deuxième coup trancha les anneaux métalliques qui renforçaient son manche.
+
+La massue se brisa.
+
+Zack regarda le morceau qu'il tenait encore.
+
+— Ça, c'était ma première arme…
+
+Le gardien attaqua de nouveau.
+
+Il jeta le manche et recula juste à temps.
+
+Gareth se précipita sur le côté du chevalier. Sa lame de mana atteignit une articulation, mais le gardien pivota avec une rapidité inattendue. Milo grandit pour l'intercepter, tandis que Luna se réfugia derrière un pilier et déployait son bouclier, cette fois dans le bon sens.
+
+Lyra lança une décharge électrique.
+
+Les runes du chevalier vacillèrent.
+
+Il s'immobilisa une fraction de seconde.
+
+— Encore ! cria Zack.
+
+— Il va falloir me laisser un peu de temps !
+
+Gareth remarqua que la lumière circulait des plaques du torse jusqu'au bras armé. À chaque projection de mana, les runes de l'épaule s'illuminaient avant celles de l'épée.
+
+— Son bras droit ! Il faut l'empêcher de charger !
+
+Zack attira les pierres disponibles et les projeta contre le chevalier pour détourner son attention. Milo s'accrocha à son avant-bras, mais le gardien commença à le soulever avec son arme.
+
+Luna augmenta son apport de mana.
+
+La roche s'accumula autour des jambes de Milo. Il s'ancra au sol et retint le bras.
+
+Gareth profita de l'ouverture. Son renfort mécanique grinça lorsqu'il abattit son épée sur l'articulation exposée. La plaque se fendit.
+
+Lyra envoya sa deuxième décharge dans les runes désormais visibles.
+
+Le chevalier lâcha son épée.
+
+Zack s'interposa avant qu'il puisse la récupérer. Il maintint son bouclier lithique contre le poing du gardien, saisit la poignée de l'arme tombée et tenta de la soulever.
+
+Les moteurs protestèrent.
+
+— Beaucoup trop lourde !
+
+Le gardien repoussa Milo et frappa le mecha au torse.
+
+Zack faillit perdre sa prise.
+
+— Un dernier effort ! cria Gareth.
+
+Milo immobilisa les jambes du chevalier. Gareth et Lyra ouvrirent une brèche dans les plaques de son torse.
+
+Zack cala la poignée entre les deux mains de sa machine, concentra la puissance de ses moteurs et souleva la lame juste assez pour la diriger vers l'ouverture.
+
+Il avança.
+
+L'épée pénétra dans le noyau du gardien.
+
+Les runes s'éteignirent les unes après les autres.
+
+Le chevalier s'effondra.
+
+Zack relâcha ses commandes. L'épée retomba lourdement sur les dalles.
+
+— Je veux la garder.
+
+Gareth s'appuya contre son arme.
+
+— Personne ne risque de te la prendre à la main.
+
+***
+
+La victoire leur ouvrit les réserves de la forge.
+
+Outre les veines de fer-rune déjà repérées, ils découvrirent des lingots préparés avant l'abandon du site. La guilde et les propriétaires de la mine leur attribueraient leur part après expertise.
+
+Leurs statuts évoluèrent également.
+
+Gareth avait amélioré sa maîtrise de la lame de mana. Lyra avait appris à réduire l'intensité de ses sorts de foudre sans en perdre toute l'efficacité. Luna pouvait désormais soutenir la forme agrandie de Milo un peu plus longtemps. Le jeune golem, lui, parvenait à consolider son enveloppe minérale sous les impacts.
+
+Zack vit apparaître une notification.
+
+**Inventaire spatial — Niveau 3.**
+
+Il essaya de stocker une pièce métallique provenant d'une ancienne machine de la forge. Elle disparut.
+
+Il recommença avec une lourde plaque de blindage.
+
+Même résultat.
+
+Il se tourna vers l'épée du gardien.
+
+**Dimensions incompatibles avec le niveau actuel.**
+
+— Un jour, promit-il.
+
+Ils fixèrent l'arme sur un chariot de chargement que Milo et le mecha pourraient déplacer ensemble jusqu'à l'extérieur.
+
+Au cours de l'inventaire des lieux, Zack remarqua un morceau de métal différent des autres. Une ligne argentée parcourait sa surface sombre, avec une courbure étrangement familière.
+
+Il le rangea soigneusement.
+
+***
+
+Borin passa une bonne partie de la matinée à examiner l'épée.
+
+— Ce n'est pas une arme ordinaire. Les runes amplifient la lame et permettent de projeter du mana. Mais il faudra l'alimenter.
+
+Zack lui montra les relevés de son noyau. Lyra étudia les inscriptions tandis que le nain réfléchissait à une nouvelle poignée adaptée aux mains du mecha.
+
+Ils avaient enfin assez de fer-rune et de ressources pour entreprendre la refonte.
+
+Pendant plus de deux semaines, ils remplacèrent les plaques les plus fragiles, renforcèrent les articulations et installèrent un compartiment supplémentaire pour les cristaux de mana. Le nouveau blindage offrait une meilleure résistance sans alourdir excessivement la machine. Les quatre mètres du mecha ne changèrent pas.
+
+Zack conserva son dispositif d'aspiration lithique et améliora son alimentation. Il répara également les équipements de ses compagnons, en commençant par le verrou du bouclier de Luna.
+
+Lorsqu'il travailla sur le raccord entre la poignée de l'épée et le circuit énergétique de la main mécanique, il sentit son propre mana réagir aux runes qu'il venait d'aligner.
+
+Une notification apparut.
+
+**Classe débutante accessible : Artisan magique.**
+
+**Condition remplie : conception et réalisation d'équipements fonctionnels intégrant des enchantements.**
+
+Zack accepta.
+
+**Artisan magique — Niveau 1.**
+
+Sa nouvelle classe l'aidait à stabiliser les liaisons magiques qu'il réalisait lui-même. Elle ne lui enseignait pas automatiquement les enchantements inconnus : il lui fallait toujours comprendre les matériaux, apprendre auprès des artisans et vérifier ses créations.
+
+Borin, qui observait son travail, remarqua que les runes avaient cessé de clignoter.
+
+— Tu progresses, gamin.
+
+— On peut essayer l'épée ?
+
+Ils transportèrent la machine dans une carrière réservée aux essais.
+
+Zack monta dans son cockpit. Les articulations répondaient avec une fluidité nouvelle. Les plaques d'acier sombre, parcourues de quelques lignes lumineuses, remplaçaient enfin la plupart des protections disparates qu'il avait récupérées dans son ancien monde.
+
+Il saisit l'épée.
+
+Cette fois, les moteurs la soulevèrent sans atteindre immédiatement leur limite.
+
+Lyra lui indiqua la bonne manière de charger l'enchantement. Zack dirigea la lame vers un bloc de roche isolé, activa l'alimentation et frappa.
+
+Un arc lumineux quitta l'épée.
+
+Le bloc se fendit.
+
+— Oh !
+
+Il consulta sa réserve.
+
+— Ah.
+
+La dépense énergétique était considérable.
+
+Gareth éclata de rire.
+
+— Tu vois ? Moi, ça ne me coûte pas des cristaux.
+
+— Non, mais tu as mangé trois assiettes de viande hier.
+
+Luna et Milo applaudirent. Borin contempla sa création, les bras croisés.
+
+— Une machine pareille mérite un nom.
+
+Zack regarda le géant qu'il avait commencé à construire seul, dans un petit atelier.
+
+— Atlas.
+
+Luna répéta le nom. Milo leva ses bras vers le mecha.
+
+— Atlas et Milo ! annonça-t-elle. Les deux plus grands guerriers du monde !
+
+Le plus petit des deux lui arrivait à peine aux genoux.
+
+Avant de quitter la forge, Zack présenta à Borin le fragment aux lignes argentées découvert dans la mine. Le nain ne reconnut ni le métal ni sa fabrication.
+
+Lorsque Zack l'approcha du compartiment du noyau, les deux objets émirent une faible lueur bleue.
+
+Il les sépara aussitôt.
+
+— Intéressant…
+
+Lyra voulut examiner le fragment de plus près, mais Luna leur rappela qu'ils avaient promis de fêter la fin des travaux.
+
+Pour une fois, Zack accepta de remettre ses questions au lendemain.
+
+***
+
+L'auberge de Valcrest était pleine lorsque le groupe s'installa autour d'une table.
+
+Borin les avait accompagnés. Il avait apporté une bouteille qu'il réservait, disait-il, aux travaux particulièrement réussis.
+
+On leur servit des viandes rôties, des légumes grillés, du pain chaud et une grande marmite de ragoût. Luna obtint un jus de fruits dont la mousse lui laissa une moustache rose.
+
+Gareth commanda une deuxième assiette.
+
+Zack poussa un soupir.
+
+— Je commence à comprendre pourquoi tu travailles autant.
+
+— Un guerrier doit entretenir ses muscles.
+
+Lyra souleva son verre.
+
+— Et une mage doit entretenir son moral.
+
+Milo avait reçu un cristal taillé en forme de petit poisson. Il l'examina avec admiration, puis le dévora d'un seul coup.
+
+Luna tenta de lui faire comprendre qu'il venait de manger sa décoration.
+
+Borin raconta une vieille histoire de Doran, qui avait autrefois fabriqué une enclume si lourde qu'il n'avait jamais réussi à la déplacer. Zack promit de lui en parler à leur prochaine visite.
+
+Les conversations dérivèrent vers leurs futures aventures. Gareth voulait reprendre les entraînements. Lyra réclamait des bracelets de meilleure capacité. Luna souhaitait emmener Milo voir la mer.
+
+— Et toi ? demanda-t-elle à Zack.
+
+Il regarda ses compagnons.
+
+— Ce soir, je veux juste finir mon assiette.
+
+Elle lui sourit.
+
+Ils trinquèrent à Atlas, à Milo, à leur victoire et aux inventions qui n'avaient pas encore explosé.
+
+Pour une soirée, personne ne parla de rangs, de monstres ou de missions.
+
+Et Zack reprit du dessert.
