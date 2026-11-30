@@ -2447,3 +2447,343 @@ Ils trinquèrent à Atlas, à Milo, à leur victoire et aux inventions qui n'ava
 Pour une soirée, personne ne parla de rangs, de monstres ou de missions.
 
 Et Zack reprit du dessert.
+
+## Tome 1 — Chapitre 7 : Le dragon des montagnes
+
+Trois jours après le repas à l'auberge, Zack descendait un tonneau de l'épaule d'Atlas lorsqu'une cloche retentit au-dessus des portes de Valcrest.
+
+Des chariots entraient dans la ville. Certains transportaient des blessés, d'autres des familles entières entassées parmi leurs affaires. Un cheval avançait avec une couverture humide sur le dos. Derrière lui, une femme tenait contre sa poitrine une cage dont la moitié avait brûlé.
+
+Luna abandonna le morceau de pain qu'elle mangeait.
+
+— Qu'est-ce qui leur est arrivé ?
+
+La réponse les attendait à la guilde.
+
+Un dragon avait quitté les hauteurs du mont Keld et attaqué deux villages. Des aventuriers de rang C avaient essayé de le repousser. Ils étaient revenus sans leur chef et avec plusieurs blessés graves.
+
+Le responsable de la guilde avait fait retirer les contrats ordinaires du panneau principal.
+
+— Nous ne demandons pas aux aventuriers de rang inférieur de tuer ce dragon, expliqua-t-il. Nous avons besoin de gens pour évacuer les habitants, escorter les convois et dégager les routes.
+
+Gareth étudia la carte.
+
+— Il reste combien de villages ?
+
+— Trois dans la vallée. Le plus proche de la montagne n'a pas encore envoyé de messager.
+
+Zack regarda ses compagnons. Luna avait serré Milo contre elle. Lyra vérifiait déjà les cristaux de ses bracelets.
+
+— On peut transporter beaucoup de monde avec Atlas, dit-il.
+
+Ils acceptèrent le contrat de secours.
+
+Dans la cour, ils retrouvèrent Riven et son équipe. L'aventurier observa la nouvelle silhouette métallique d'Atlas et son épée.
+
+— Tu as enfin acheté une vraie arme ?
+
+— Non. J'ai convaincu son ancien propriétaire de me la laisser.
+
+Gareth interrompit leur échange.
+
+— Si le dragon arrive, on protège les habitants. Personne ne cherche à remporter un duel.
+
+Pour une fois, Riven ne répondit pas.
+
+***
+
+La route de la vallée était encombrée de charrettes abandonnées. Atlas déplaça deux troncs calcinés et souleva un chariot dont l'essieu s'était brisé. Milo, sous sa forme agrandie, l'assista pour rétablir le passage.
+
+Ils atteignirent le village de Rochemont en début d'après-midi.
+
+Les habitants n'avaient pas attendu les secours pour s'organiser. Plusieurs hommes remplissaient des tonneaux d'eau, tandis que des femmes préparaient les derniers convois. Une dizaine de personnes se trouvaient encore dans les maisons proches des étables.
+
+Gareth et Riven répartirent les aventuriers. Lyra aida à ouvrir un passage dans une cour encombrée, tandis que Luna et Milo transportaient des provisions jusqu'aux chariots.
+
+Zack utilisait Atlas pour consolider un pont de bois lorsque les chevaux se mirent à hennir.
+
+Une ombre immense traversa le village.
+
+Il leva les yeux.
+
+Le dragon descendait des nuages.
+
+Ses écailles rouges viraient au noir sur le ventre et le long de ses ailes. Son corps aurait suffi à remplir la place du village. Lorsqu'il déploya ses ailes, la poussière s'éleva autour des maisons.
+
+Zack oublia un instant les commandes qu'il tenait entre ses mains.
+
+— Alors ça, c'est un dragon…
+
+La créature poussa un rugissement.
+
+Une gerbe de flammes s'abattit sur les premières habitations.
+
+— Tout le monde vers le pont ! cria Gareth.
+
+Zack engagea les moteurs d'Atlas. Il se plaça entre le dragon et les chariots, attira les pierres du chemin autour de son avant-bras et projeta les débris vers la créature.
+
+Quelques fragments atteignirent ses écailles. Le dragon tourna la tête.
+
+— Par ici, le gros lézard !
+
+Il aurait préféré que son plan fonctionne un peu moins bien.
+
+Le dragon fondit sur Atlas.
+
+Zack leva son épée. Les griffes heurtèrent la lame et repoussèrent le mecha contre une maison. L'une des nouvelles plaques du torse se déforma. Le dragon remonta aussitôt dans les airs, hors de portée.
+
+Zack chargea l'enchantement de son épée et projeta une lame de mana.
+
+La créature inclina une aile. L'arc lumineux passa derrière elle.
+
+— Mais arrête de bouger !
+
+Le dragon, peu disposé à lui rendre service, prit de l'altitude.
+
+Pendant ce temps, Milo dégageait les poutres d'une maison effondrée. Luna guidait les habitants vers Gareth, qui les accompagnait jusqu'au pont avec les autres aventuriers.
+
+Une femme leur signala que son fils était encore dans une grange.
+
+Riven se précipita vers le bâtiment.
+
+Le dragon changea brusquement de direction. Son ombre glissa sur le toit de la grange.
+
+Lyra leva son bâton.
+
+Un éclair atteignit l'une des ailes. La créature perdit momentanément son équilibre et s'écrasa dans un champ voisin avant de se redresser.
+
+— Zack ! cria-t-elle.
+
+Il n'avait que quelques secondes.
+
+Atlas traversa la clôture du champ et abattit son épée. Le dragon para le coup avec ses griffes, puis frappa le mecha de sa queue.
+
+Zack fut secoué dans son siège. Il réussit à maintenir Atlas debout, mais le dragon s'envola avant qu'il puisse porter une seconde attaque.
+
+Il consulta son indicateur énergétique.
+
+Une grande partie de sa réserve avait disparu.
+
+Le dragon, lui, saignait à peine.
+
+***
+
+Riven ressortit de la grange avec l'enfant dans les bras.
+
+— Le pont ! lui cria Gareth.
+
+Il lui restait à traverser une partie de la place, entièrement exposée. Le dragon replia ses ailes et descendit vers lui.
+
+Zack tenta de l'intercepter, mais Atlas ne pouvait ni courir assez vite ni atteindre la créature en plein vol.
+
+— Lyra, tu peux encore le toucher ?
+
+— Une grosse attaque. Après, je serai presque à sec.
+
+Gareth désigna une ancienne citerne de pierre près de la place.
+
+— Attendez qu'il soit plus bas. Je vais l'attirer.
+
+Il courut dans la direction opposée au convoi, projeta sa lame de mana vers la tête du dragon et se replia derrière la citerne.
+
+La créature rugit.
+
+Elle descendit pour le saisir.
+
+Milo bondit depuis un muret et projeta un amas de pierres contre son flanc. Lyra lança sa foudre au même instant. Le dragon dévia sa trajectoire et heurta le sol.
+
+Atlas était déjà en mouvement.
+
+Zack chargea ce qui restait de son épée. Au lieu de projeter l'énergie à distance, il la concentra autour de la lame et frappa l'aile blessée.
+
+L'épée traversa une partie de la membrane.
+
+Le dragon hurla et repoussa Atlas d'un violent coup de patte. Le mecha tomba à genoux. Une alarme signala la perte de plusieurs capteurs.
+
+La créature battit des ailes avec difficulté.
+
+Zack tenta de relever son épée.
+
+Le voyant de réserve passa au rouge.
+
+— Allez…
+
+Les moteurs répondirent lentement.
+
+Mais le dragon ne revint pas.
+
+Il s'éleva au-dessus des maisons, décrivit un large cercle et s'éloigna vers la montagne.
+
+Gareth abaissa son arme.
+
+Lyra s'assit sur une pierre, épuisée.
+
+Luna accourut auprès d'eux.
+
+— On l'a battu ?
+
+Zack observa le ciel.
+
+— On l'a fait partir. Ce n'est pas tout à fait pareil.
+
+Au loin, les derniers chariots franchissaient le pont.
+
+Cela lui suffisait pour aujourd'hui.
+
+Ils consacrèrent le reste de l'après-midi à chercher les habitants isolés et à maîtriser les incendies. Avec l'aide de Milo, Atlas souleva les poutres les plus lourdes malgré sa réserve presque vide. Lyra récupéra un peu de mana grâce à ses bracelets et utilisa sa glace pour refroidir les décombres dangereux.
+
+Riven remit l'enfant à sa mère.
+
+En quittant le village, il passa près de Zack, qui inspectait une plaque endommagée.
+
+— Ta ferraille nous a bien aidés.
+
+Zack releva la tête.
+
+— C'était un compliment ?
+
+— Ne t'habitue pas.
+
+Il repartit vers ses compagnons.
+
+Luna sourit.
+
+— Je l'aime un tout petit peu plus qu'avant.
+
+***
+
+À Valcrest, la guilde confirma que Rochemont avait été évacué. Les autres villages de la vallée furent placés sous surveillance. Des aventuriers plus expérimentés se préparaient à rechercher le dragon, mais personne ne savait dans quelle grotte il s'était réfugié.
+
+Le groupe reçut une rémunération pour le sauvetage et les travaux de dégagement. Il n'y eut ni prime de chasse au dragon ni trophée.
+
+Zack ne s'en souciait guère.
+
+Depuis son retour, il dessinait des machines volantes sur le dos des anciennes factures de Borin.
+
+— On dirait que tu veux lui fabriquer des ailes, observa Luna.
+
+— J'y réfléchis.
+
+— Tu peux faire les mêmes à Milo ?
+
+Le petit golem, qui écoutait attentivement, écarta les bras.
+
+Zack préféra ne pas répondre.
+
+Avant de commencer les travaux, il souhaitait également comprendre ce que le dragon faisait dans la vallée. Les documents de la guilde indiquaient que les grandes créatures de cette espèce évitaient généralement les villages, sauf lorsqu'elles étaient affamées, blessées ou dérangées dans leur territoire.
+
+À la bibliothèque, il rencontra un homme qui consultait les mêmes cartes.
+
+Il portait un manteau de voyage couvert de poussière et plusieurs sacoches remplies de carnets. Il se présenta sous le nom de Silas, explorateur spécialisé dans les civilisations anciennes.
+
+— Il y a de nombreuses ruines dans ces montagnes, expliqua-t-il. Certaines sont plus vieilles que les cités naines. Les dragons y trouvent parfois des abris.
+
+Zack lui montra une carte sur laquelle Borin avait indiqué l'emplacement de la forge abandonnée.
+
+— Vous connaissez cet endroit ?
+
+— La forge, oui. Ce qui se trouve dessous, moins bien.
+
+Zack sortit le fragment argenté de son inventaire.
+
+Silas s'interrompit au milieu d'une phrase.
+
+Il examina l'objet sans le toucher.
+
+— Où avez-vous trouvé ça ?
+
+— Dans la mine.
+
+— Je collectionne ce genre de vestiges. Je pourrais vous en offrir un bon prix.
+
+La somme qu'il proposa dépassait largement la récompense du sauvetage de Rochemont.
+
+Zack referma sa main.
+
+— Désolé. J'aimerais d'abord savoir ce que c'est.
+
+Silas sourit.
+
+— Naturellement.
+
+Il lui indiqua l'emplacement de plusieurs ruines et lui conseilla de consulter les archives des explorateurs. Plus tard, lorsqu'ils traversèrent la cour de la guilde, son regard s'attarda sur Atlas.
+
+Zack avait ouvert le compartiment énergétique pour contrôler une fixation endommagée. Pendant quelques secondes, les lignes argentées du noyau furent visibles.
+
+— Une machine remarquable, dit Silas.
+
+— Merci.
+
+L'explorateur observa encore le mecha avant de reprendre sa route.
+
+Il ne renouvela pas son offre.
+
+***
+
+— Voler ?
+
+Borin fixa Zack comme s'il venait de lui proposer de transformer son enclume en navire.
+
+— Ton Atlas pèse plusieurs tonnes.
+
+— Je sais. Alors on va commencer par le faire sauter.
+
+Zack avait renoncé, pour l'instant, à ses dessins de vol autonome. Il connaissait le principe des propulseurs utilisés sur les machines de son ancien monde, mais il n'avait ni leurs matériaux ni leurs systèmes de stabilisation.
+
+Lyra lui montra comment certains mages produisaient de brèves impulsions d'air comprimé. Borin connaissait des dispositifs similaires employés pour déplacer des charges lourdes dans les grandes forges.
+
+Ensemble, ils élaborèrent un système d'impulsion alimenté par le mana, avec des modules installés dans le dos et près des jambes d'Atlas. Zack réserva leur alimentation à un circuit séparé afin de pouvoir les couper sans immobiliser le mecha.
+
+Il ne s'agissait pas de rester en l'air. La poussée ne devait durer qu'un instant, suffisamment pour accompagner un saut ou accélérer un déplacement.
+
+Après plusieurs journées de travail, ils se rendirent dans la carrière.
+
+Gareth vérifia que personne ne se trouvait sur la zone d'essai.
+
+Luna leva les bras.
+
+— Atlas, envole-toi !
+
+— Saute, corrigea Zack.
+
+Il plia les jambes de sa machine et déclencha la première impulsion.
+
+Atlas bondit.
+
+Beaucoup trop loin.
+
+Il atterrit dans un tas de gravats, les jambes écartées et les bras tendus pour ne pas tomber. Une pluie de poussière recouvrit le cockpit.
+
+Luna éclata de rire.
+
+Milo se roula par terre en l'imitant.
+
+— Très élégant, commenta Gareth.
+
+Zack réduisit la puissance et modifia les réglages. Il fallut plusieurs tentatives avant de trouver une impulsion compatible avec les moteurs et le poids d'Atlas.
+
+Au dernier essai de la journée, il plaça un bloc de roche à quelques mètres devant lui.
+
+Le mecha s'élança.
+
+Les propulseurs s'allumèrent.
+
+Atlas quitta le sol, franchit le bloc et abattit son épée sur une cible de pierre placée derrière celui-ci. Une seconde impulsion, plus courte, ralentit sa descente. Ses pieds touchèrent terre presque simultanément.
+
+Aucune alarme ne retentit.
+
+Zack lâcha les commandes et sourit.
+
+— Ça, c'était bien.
+
+Le dispositif consommait beaucoup de mana et les articulations subissaient encore des efforts importants lors des réceptions. Atlas ne pouvait pas changer librement de direction dans les airs, encore moins y rester.
+
+Mais il pouvait désormais attaquer au-delà de sa portée habituelle.
+
+Sur le tableau de bord, Zack enregistra les paramètres de l'essai réussi.
+
+Il nomma son nouveau dispositif **Propulsion à impulsion — premier palier**.
+
+Puis il leva les yeux vers les montagnes.
+
+La prochaine fois qu'il rencontrerait le dragon, Atlas ne serait peut-être plus condamné à rester les deux pieds sur terre.
