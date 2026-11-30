@@ -9999,3 +9999,549 @@ Il avait longtemps pensé que les autres communautés finiraient toutes par acce
 Le refuge de Dante venait de lui démontrer le contraire.
 
 Il allait devoir trouver un moyen de briser cette résistance.
+
+## Tome 1 — Chapitre 24 : Au-delà des murs
+
+— On ne va pas vous demander de nous laisser les clés de vos maisons.
+
+Dante avait tenu à le préciser dès le début de la conversation.
+
+Il se trouvait dans l'ancienne école de la localité près de la rivière. Une quinzaine de personnes s'étaient réunies à sa demande. Certaines représentaient des familles, d'autres s'occupaient de l'eau, des échanges ou de l'entretien des bâtiments.
+
+Une femme nommée Judith avait accepté d'organiser la rencontre. Elle enseignait autrefois dans cette école.
+
+— Alors qu'est-ce que vous voulez ? demanda-t-elle.
+
+— Créer un deuxième lieu de vie. Nos ateliers commencent à manquer de place. On peut vous aider à remettre les bâtiments en état, à condition de pouvoir utiliser ceux qui sont libres et dont les propriétaires sont d'accord.
+
+Judith regarda les autres.
+
+— Vous avez combien de personnes ?
+
+— Quatre-vingt-treize. Et nous travaillons avec d'autres communautés.
+
+Elias déplia un plan de la localité.
+
+Ils avaient parcouru plusieurs rues avant la réunion. Une partie des logements était vide, mais certains bâtiments ne pourraient pas être utilisés sans travaux. Le centre de soins était fermé depuis l'effondrement. L'eau n'arrivait plus régulièrement dans les habitations.
+
+Judith leur expliqua que cent dix-sept personnes vivaient encore dans le secteur.
+
+Plusieurs familles envisageaient de partir.
+
+Elles disposaient de peu de ressources et craignaient de voir arriver les hommes qui contrôlaient déjà une partie de la ville.
+
+— On a entendu parler de Victor, dit un homme.
+
+Dante acquiesça.
+
+— Nous aussi.
+
+— On nous a dit que vous vous étiez battus avec lui.
+
+— C'est vrai.
+
+Un silence suivit.
+
+Judith posa ses mains sur la table.
+
+— Si vous venez ici, il risque de venir aussi.
+
+Dante aurait pu lui promettre qu'il était capable de les protéger.
+
+Il savait désormais ce que valait une telle promesse.
+
+— Je ne peux pas vous garantir qu'il ne viendra pas. Mais je peux vous montrer ce qu'on a construit et ce qu'on est capables de faire ensemble.
+
+***
+
+Deux jours plus tard, Judith et plusieurs habitants de la localité visitèrent le refuge.
+
+Dante leur montra les ateliers, les logements et les cultures. Il leur présenta Martin, Vera et les personnes qui avaient organisé l'accueil des réfugiés de Rowan.
+
+La partie endommagée de l'enceinte était encore en travaux.
+
+Judith s'arrêta devant elle.
+
+— C'est arrivé pendant l'attaque ?
+
+— Oui.
+
+Dante ne chercha pas à dissimuler les dégâts.
+
+Il lui montra également les abris, puis le portail.
+
+Oscar arriva pendant leur visite.
+
+Judith recula lorsqu'elle le vit traverser la lumière.
+
+— Il vient d'où ?
+
+— Du marché, répondit Martin.
+
+Oscar lui tendit la main.
+
+— Vous cherchez quelque chose en particulier ?
+
+Elle regarda Dante, puis le marchand.
+
+— Je ne sais même pas par où commencer.
+
+Dante sourit.
+
+Il se souvenait de sa propre réaction lorsqu'il avait découvert l'inventaire.
+
+Il leur proposa d'ouvrir un accès semblable dans leur localité, si leur projet commun se concrétisait.
+
+Judith passa une bonne partie de l'après-midi avec Eva et les familles venues de chez Rowan.
+
+À son départ, elle demanda un peu de temps pour consulter les habitants qui n'avaient pas pu assister à la visite.
+
+— Je préfère que les gens comprennent ce qu'ils acceptent.
+
+— Moi aussi, répondit Dante.
+
+***
+
+L'accord ne fut pas unanime.
+
+Vingt et une personnes souhaitaient continuer à vivre indépendamment. Les autres, au nombre de quatre-vingt-seize, acceptèrent le projet, dont la remise en service d'espaces communs et l'installation progressive d'équipes venues du refuge.
+
+Dante s'engagea à respecter les logements des familles qui ne souhaitaient pas s'associer à eux.
+
+Il demanda à Elias de commencer par les bâtiments dont l'usage avait été accepté.
+
+Un groupe de volontaires installa du matériel dans une ancienne annexe municipale. Plusieurs habitants de la localité participèrent aux travaux.
+
+Il fallut encore quelques jours avant que le système de Dante réagisse.
+
+[Conditions d'implantation remplies.]
+
+[Extension territoriale I — 500 CR.]
+
+[Création d'un secteur territorial secondaire compatible.]
+
+Dante confirma l'achat.
+
+Une représentation de la zone apparut devant lui. Le système avait reconnu les bâtiments convenus, les espaces communs et les surfaces attenantes sur lesquelles ils avaient effectivement commencé à travailler.
+
+Le reste de la localité n'était pas inclus.
+
+Il consulta Adam.
+
+— Ce n'est pas toute la ville.
+
+— Tant mieux, répondit son frère. Ça aurait été inquiétant de pouvoir décider ça tout seul.
+
+Dante rit.
+
+Il se rendit ensuite dans l'annexe où Elias l'attendait.
+
+Les matériaux récupérés dans les ateliers avaient été préparés. Une partie d'une cloison avait été retirée. Le plan du nouveau local était prêt.
+
+Il utilisa sa Transformation territoriale.
+
+Une lumière bleue envahit la pièce.
+
+Les matériaux se déplacèrent.
+
+Judith, qui avait accompagné Elias, ouvrit la bouche sans réussir à prononcer un mot.
+
+La cloison achevée se dressait devant eux.
+
+— Vous pouvez vraiment faire ça ici maintenant ?
+
+— Ici, oui.
+
+Elias lui montra les travaux qui restaient nécessaires.
+
+Dante ouvrit ensuite la boutique.
+
+[Portail spatial supplémentaire — 350 CR.]
+
+Il l'acheta et l'installa dans une salle dont Judith avait approuvé l'usage.
+
+Quelques instants plus tard, Adam franchit le cadre et revint avec une caisse de matériel destinée à l'ancien centre de soins.
+
+Dante consulta son solde.
+
+Quatre cent cinquante crédits.
+
+Il venait de dépenser l'essentiel de ce qu'il possédait pour un nouvel endroit où vivre.
+
+Il espérait que cet investissement leur permettrait un jour de ne plus dépendre d'un seul refuge.
+
+***
+
+Adam inspecta le centre de soins avec Judith.
+
+Le bâtiment était plus grand que la pièce où il travaillait depuis plusieurs semaines. Il disposait de salles séparées, mais certains équipements avaient disparu et les installations restantes devaient être contrôlées.
+
+— On pourrait recevoir davantage de patients, dit-il.
+
+Judith lui présenta une infirmière retraitée, Cécile, qui avait continué à aider les habitants après la fermeture du centre.
+
+Adam lui parla d'Erin, de Tess et des soignants avec lesquels il échangeait en ville.
+
+— Je ne pourrai pas être partout, expliqua-t-il. Il faudra qu'on travaille ensemble.
+
+Cécile regarda les pièces.
+
+— Vous comptez vraiment rouvrir cet endroit ?
+
+— Oui.
+
+Elle sourit pour la première fois.
+
+— Alors il va falloir qu'on trouve des chaises.
+
+Adam éclata de rire.
+
+***
+
+Nathan arriva dans la localité quelques jours après l'installation du portail.
+
+Felix était toujours en convalescence. Il avait dû confier une partie de ses responsabilités à Iris et à Owen.
+
+Le commandant examina les bâtiments que Dante souhaitait remettre en service.
+
+— C'est beaucoup plus grand que notre propriété.
+
+— Je sais.
+
+— Et il y a des gens partout. On ne pourra pas faire le même genre de défense.
+
+Dante observa les rues.
+
+Il ne souhaitait pas transformer toute la localité en forteresse fermée. Il voulait que les gens puissent se déplacer, travailler et commercer.
+
+Mais il ne pouvait pas non plus prétendre que le danger avait disparu.
+
+— On va devoir grandir progressivement, dit-il.
+
+Nathan lui rappela que l'effectif disponible ne lui permettrait pas de défendre deux implantations importantes en permanence.
+
+Ils décidèrent de maintenir la plupart des défenseurs au refuge principal et d'organiser une présence limitée dans le nouveau secteur, avec l'aide des habitants volontaires.
+
+Rowan pourrait également coopérer lorsque ses propres engagements le permettraient.
+
+Nathan désigna le portail.
+
+— Au moins, on ne sera pas à une heure de route les uns des autres.
+
+Dante acquiesça.
+
+Il ne savait pas encore si cela suffirait.
+
+***
+
+Sur le chemin du retour, Dante s'arrêta devant l'école.
+
+Des enfants observaient les ouvriers qui réparaient les salles. Judith discutait avec des parents de la possibilité de reprendre des cours réguliers.
+
+Il retrouva Adam devant le portail.
+
+— Tu te rends compte ? demanda son frère.
+
+— De quoi ?
+
+— Il y a quelques mois, on se demandait comment conserver de l'eau dans nos appartements. Maintenant, on essaie de rouvrir une école et un centre de soins.
+
+Dante regarda les bâtiments.
+
+Il se souvenait du monde qu'ils avaient perdu.
+
+Il n'avait jamais pensé qu'un jour il pourrait contribuer à en faire renaître une partie.
+
+Adam franchit le portail.
+
+Dante le suivit.
+
+Pour la première fois, le refuge ne se résumait plus à un endroit sur une carte.
+
+## Tome 1 — Chapitre 25 : Une ville qui respire
+
+Quatre semaines plus tard, les premières familles s'installèrent dans les logements remis en état près de la rivière.
+
+Les rues n'avaient pas retrouvé leur apparence d'autrefois. Plusieurs maisons demeuraient fermées. Les habitants n'avaient ni les services ni le confort qu'ils avaient connus avant l'effondrement.
+
+Mais les enfants avaient recommencé à fréquenter l'école.
+
+Adam ouvrait le centre de soins plusieurs jours par semaine avec Cécile et les personnes qu'il avait formées au refuge. Erin assurait la liaison entre les deux implantations. Leona et Oliver étaient également venus rencontrer leurs nouveaux collègues.
+
+Les ateliers de la propriété initiale continuaient de fonctionner. Dans la localité, Leon et Soren avaient commencé à aménager un second espace de production.
+
+Oscar avait ouvert un dépôt dans une ancienne boutique, avec l'accord de Judith et de Dante. Il recevait ses marchandises par le réseau de portails et organisait des échanges avec d'autres communautés.
+
+Un matin, Martin posa devant Dante un registre bien plus épais que celui qu'il utilisait quelques semaines auparavant.
+
+— Les quatre-vingt-seize personnes du secteur sont désormais intégrées. Et soixante et une autres sont venues depuis l'ouverture.
+
+Dante parcourut les pages.
+
+Deux cent cinquante résidents confirmés.
+
+Les trois combattants de Rowan qui avaient poursuivi leurs soins au refuge avaient également pu repartir. Felix, lui, marchait à nouveau sans assistance, mais Adam lui interdisait encore les entraînements les plus exigeants.
+
+[Accomplissement reconnu.]
+
+[Développement de la communauté : 157 nouvelles intégrations durables.]
+
+[Récompense cumulée : 7 850 CR.]
+
+[Crédits disponibles : 8 300 CR.]
+
+Dante contempla le montant.
+
+Il n'avait jamais disposé d'une telle somme.
+
+Il repensa immédiatement à Darius.
+
+Puis à Victor.
+
+Mais il se souvenait aussi des réserves qui diminuaient à mesure que le nombre d'habitants augmentait.
+
+Il referma la branche Combat et alla trouver Elias.
+
+***
+
+L'eau avait été leur principale inquiétude.
+
+Ils avaient remis en service une partie des installations existantes, mais cela ne garantissait pas la qualité de l'eau distribuée.
+
+Dante acheta une infrastructure de purification territoriale pour huit cents crédits. Elias et Adrian avaient préparé son emplacement et raccordé les installations qu'ils avaient pu récupérer.
+
+La compétence ne créait pas d'eau. Elle permettait de traiter une quantité limitée d'eau disponible, selon la capacité de l'équipement.
+
+Adam demanda que les contrôles ordinaires soient maintenus.
+
+Quelques jours plus tard, les habitants purent disposer d'une première distribution régulière d'eau contrôlée.
+
+Judith observa les familles remplir leurs récipients.
+
+— Vous n'imaginez pas combien de temps on passait à chercher de l'eau avant votre arrivée.
+
+Dante, lui, l'imaginait très bien.
+
+Il avait vécu plusieurs mois ainsi.
+
+La production d'énergie représentait un autre problème. Pour huit cents crédits supplémentaires, il acquit une amélioration des installations énergétiques compatibles. Elle augmentait leur rendement et la capacité utile de certains équipements, sans créer d'électricité à partir de rien.
+
+Adrian et Mila installèrent des panneaux supplémentaires obtenus grâce à Oscar. Les réserves de carburant resteraient indispensables pour plusieurs équipements.
+
+Les lumières du centre de soins fonctionnaient désormais régulièrement.
+
+Ce fut Adam qui le lui annonça.
+
+— Je peux examiner quelqu'un le soir sans demander à Martin de me trouver une batterie.
+
+Dante sourit.
+
+Ces petites victoires lui procuraient une satisfaction que même l'acquisition de ses pouvoirs de combat n'avait pas toujours réussi à lui donner.
+
+***
+
+Elias avait établi une liste des bâtiments nécessitant des travaux.
+
+Dante lui proposa une compétence qu'il avait repérée dans les possibilités de transmission.
+
+[Perception des défauts I — 400 CR.]
+
+Elias accepta.
+
+Le lendemain, il visita un logement avec Leon. En examinant une structure, il perçut une anomalie que ses premières observations n'avaient pas révélée.
+
+Il demanda un examen plus approfondi.
+
+Leon confirma que l'élément nécessitait une réparation.
+
+— Ça va nous faire gagner du temps, dit Elias.
+
+Il découvrit également que son pouvoir ne lui indiquait pas toujours l'origine d'un défaut. Ses connaissances et celles de ses collègues demeuraient nécessaires.
+
+Dante acquit ensuite l'Amélioration territoriale II pour mille crédits.
+
+Cette évolution lui permettait d'appliquer les propriétés de résistance à des ouvrages plus importants, sous réserve de disposer des matériaux et d'une structure adaptée.
+
+Les nouvelles installations de la localité commencèrent à bénéficier de cette protection.
+
+Il restait pourtant une différence essentielle entre leur petite propriété initiale et le nouveau secteur.
+
+Ici, les logements, les commerces et les bâtiments communs s'étendaient sur plusieurs rues.
+
+Renforcer chaque ouvrage demandait du temps.
+
+***
+
+Nathan avait accepté de nouveaux volontaires.
+
+Certains avaient déjà exercé des fonctions de sécurité. D'autres souhaitaient simplement contribuer à protéger leurs proches.
+
+Il disposait désormais de trente-huit personnes, dont vingt-deux suffisamment préparées pour assurer un service opérationnel. Les seize autres poursuivaient leur formation ou participaient au soutien.
+
+Kira et Silas venaient régulièrement partager leur expérience. Nathan avait également commencé à envoyer de petits groupes à la base de Rowan pour des séances communes.
+
+Dante lui proposa une nouvelle compétence.
+
+[Coordination collective I — 500 CR.]
+
+Nathan examina les effets décrits par Dante.
+
+Lorsqu'il l'activait, il pouvait transmettre à un nombre limité de compagnons volontaires et proches des indications simples, perçues sous la forme de signaux surnaturels.
+
+Il ne pouvait pas agir à leur place ni connaître leurs pensées.
+
+— Ça pourrait être utile quand on n'arrive pas à s'entendre, dit-il. Je veux bien essayer.
+
+Ils effectuèrent plusieurs exercices.
+
+Owen comprit immédiatement qu'il pouvait recevoir une indication sans que Nathan ait besoin de crier. Mais lorsque les participants s'éloignaient, le signal cessait de leur parvenir.
+
+Nathan prit note de cette limite.
+
+Dante acheta également huit cents crédits d'équipements défensifs, comprenant un second lot de mines spatiales et une barrière locale destinée au nouveau secteur.
+
+La première implantation conservait ses propres installations.
+
+Nathan insista néanmoins sur un point.
+
+— On ne peut pas protéger toutes les rues. Si quelqu'un comme Darius vient ici, il faudra pouvoir faire partir les habitants.
+
+Dante regarda le portail.
+
+— On aménagera d'autres abris.
+
+— Et si le portail ne fonctionne plus ?
+
+Dante ne répondit pas immédiatement.
+
+Il n'avait jamais vu l'un des cadres endommagé.
+
+— Alors on devra prévoir autre chose, dit-il.
+
+***
+
+Adam bénéficia de deux nouvelles acquisitions.
+
+Une amélioration de l'infirmerie, pour cinq cents crédits, facilitait la récupération de certains patients hébergés dans les espaces compatibles.
+
+Elle ne guérissait pas les malades à elle seule.
+
+Avec l'accord de son frère, Dante lui transmit également une compétence appelée Stabilisation vitale I, pour cinq cents crédits.
+
+Adam apprit qu'il pourrait ralentir temporairement l'aggravation de certaines blessures graves, le temps de fournir les soins nécessaires. L'effort ne pouvait pas être maintenu indéfiniment, et plusieurs atteintes demeuraient incompatibles avec son niveau.
+
+— Si j'avais eu ça avec Felix... dit Adam.
+
+Il s'interrompit.
+
+Dante posa une main sur son épaule.
+
+— Maintenant, tu l'as.
+
+Adam demanda à Erin de venir discuter de l'organisation du centre.
+
+Il voulait que cette capacité puisse servir à quelqu'un même s'il n'était pas présent au moment où le patient arrivait. Ses collègues devaient être capables d'assurer le reste de la prise en charge.
+
+Dante les laissa travailler.
+
+***
+
+Il lui restait suffisamment de crédits pour reprendre sa propre progression.
+
+[Maîtrise spatiale II — 700 CR.]
+
+[Déplacement spatial II — 600 CR.]
+
+Il acquit les deux améliorations.
+
+Les premiers essais lui permirent de constater que ses impulsions étaient plus stables et qu'il pouvait se déplacer sur une distance supérieure à celle qu'il avait atteinte jusque-là, toujours vers un emplacement visible et libre.
+
+Il atteignit une dizaine de mètres lors d'un exercice.
+
+La fatigue restait présente.
+
+Il devait encore apprendre à enchaîner ses différentes capacités sans épuiser ses forces.
+
+[Crédits disponibles : 1 700 CR.]
+
+Il conserva ce solde.
+
+Lorsque Nathan vint le chercher, Dante s'entraînait à déplacer une caisse lourde.
+
+— Tu devrais voir ça, dit le commandant.
+
+Ils rejoignirent le centre de la localité.
+
+Une petite place accueillait désormais plusieurs étals. Des habitants échangeaient des vêtements, des pièces réparées, des produits agricoles et d'autres marchandises apportées par Oscar.
+
+Il ne s'agissait plus d'une distribution où les gens devaient justifier leur droit à recevoir de la nourriture.
+
+Ils pouvaient négocier, proposer leurs propres biens ou simplement venir parler avec les autres.
+
+Nora et Magnus étaient présents avec des produits de leur exploitation.
+
+— Il va nous falloir davantage de partenaires agricoles, annonça Nora.
+
+Dante acquiesça.
+
+La production renouvelable avait augmenté, mais une communauté de deux cent cinquante personnes ne pouvait toujours pas se passer entièrement des échanges et de ses réserves.
+
+Il aperçut Adam près de l'école.
+
+Son frère discutait avec Judith.
+
+Dante s'approcha.
+
+— Alors ?
+
+— Elle veut qu'on organise une visite du centre de soins pour les enfants.
+
+Judith sourit.
+
+— Ils posent beaucoup de questions.
+
+Dante regarda les familles réunies sur la place.
+
+Pour quelques instants, il oublia Victor et Darius.
+
+***
+
+À plusieurs kilomètres de là, Victor rencontrait l'homme dont il avait lu le nom après son échec devant le refuge.
+
+Darius ne semblait guère impressionné par les personnes qui accompagnaient Victor.
+
+— Je ne travaille pour personne, annonça-t-il.
+
+— Je ne te propose pas de travailler pour moi.
+
+Victor lui parla de Dante et Rowan.
+
+Darius se souvint de l'homme qui avait détourné son épée.
+
+— Il est toujours avec Rowan ?
+
+— Ils s'entraident.
+
+Victor lui décrivit les nouvelles installations dont ses hommes avaient appris l'existence.
+
+— Ils construisent une autre base. Plus grande que la première.
+
+Darius sourit.
+
+— Donc ils ont encore quelque chose à protéger.
+
+Victor le regarda.
+
+— Ce que je veux, ce sont leurs ressources. Pas des ruines.
+
+Darius posa sa grande épée contre la table.
+
+— Alors tu ferais mieux de t'occuper des ressources pendant que je m'occupe d'eux.
+
+Victor resta silencieux un instant.
+
+— Ça me convient.
+
+Darius lui tendit la main.
+
+Au même moment, des enfants traversaient la place de la petite ville que Dante venait de faire renaître.
