@@ -7808,6 +7808,8 @@ Ils avaient comparé deux éléments identiques, dont un seul bénéficiait de l
 
 Le pouvoir ne remplaçait ni les matériaux ni la construction. Il ne rendait pas non plus les murs indestructibles.
 
+Elias avait profité des travaux pour agrandir l'ancien abri souterrain et aménager un second espace semi-enterré à partir d'une réserve inutilisée. Les deux espaces bénéficiaient de la même amélioration de résistance. Avec Eva et Vera, il avait prévu de quoi y accueillir temporairement des familles : de l'eau, de l'éclairage et des couvertures.
+
 Mais Nathan avait immédiatement compris l'intérêt de pouvoir disposer d'une protection de cette nature.
 
 Dante avait ensuite découvert deux équipements dans la branche Défense.
@@ -8266,7 +8268,7 @@ Les deux voitures s'étaient immobilisées à proximité de la propriété. Plus
 
 Il demanda aux habitants de rejoindre les abris.
 
-Durant les travaux des dernières semaines, Elias avait fait aménager et agrandir deux anciens espaces semi-enterrés de la propriété, dont les structures avaient été renforcées par Dante. Ils avaient prévu des réserves d'eau, des éclairages et suffisamment de place pour accueillir temporairement bien plus de personnes que les quarante-six résidents actuels.
+Les deux abris aménagés pendant les travaux étaient prêts. Leurs structures renforcées et leurs réserves permettaient d'y accueillir temporairement bien plus que les quarante-six résidents du refuge.
 
 Vera et Eva y conduisirent les enfants.
 
@@ -8836,7 +8838,7 @@ L'homme baissa les yeux.
 
 Il n'avait aucune idée de ce qui arriverait à ses proches.
 
-Dante pensa à Samuel, dans sa première vie. À ce qu'il lui avait raconté après avoir quitté les hommes de Victor.
+Dante repensa aux jours où il avait lui-même accepté les rations de Victor. Il n'avait jamais su à quel moment exactement la nécessité de manger était devenue une obligation d'obéir.
 
 Il aurait voulu savoir combien de personnes étaient désormais prises dans cette organisation. Les deux prisonniers ne connaissaient qu'une petite partie de ce qui se passait en ville.
 
@@ -9396,7 +9398,7 @@ La manière dont les hommes se rangeaient à son passage. L'assurance avec laque
 
 Dante revit le jour où Marcus avait tué Elias.
 
-Il se souvenait de Victor qui l'avait laissé repartir, comme s'il lui accordait une faveur.
+Il revit Marcus lui céder quelques médicaments sous le regard de Victor, à l'endroit où les habitants faisaient la queue pour obtenir de quoi manger.
 
 — C'est lui ? demanda Nathan.
 
@@ -9448,7 +9450,11 @@ Un autre lieutenant tenait une arme dont les contours étaient parcourus d'une l
 
 Nathan activa la barrière territoriale.
 
-Une surface translucide apparut devant la maçonnerie.
+Une surface translucide apparut devant la maçonnerie. Les impacts qui auraient dû atteindre les briques produisirent des ondulations lumineuses. Un silence de surprise précéda les cris des hommes de Victor.
+
+Simon appela Nathan depuis le poste de surveillance. La réserve diminuait à chaque choc. Elle restait pourtant suffisante pour retenir une partie de la pression qui s'exerçait sur l'enceinte.
+
+Nathan sentit pour la première fois la différence entre les installations qu'ils avaient testées dans la cour et celles qu'ils utilisaient maintenant pour protéger des vies. Il ne lui suffisait pas de savoir qu'elles fonctionnaient. Il devait accepter de les voir s'épuiser.
 
 Les assaillants reculèrent.
 
@@ -9544,9 +9550,15 @@ Elias était resté dehors avec les personnes chargées de vérifier les install
 
 Elle n'avait pourtant aucun moyen de le savoir.
 
-Une vibration traversa le plafond.
+Une vibration traversa le plafond. Un peu de poussière tomba sur les couvertures. Les enfants se turent.
 
-Les enfants se turent.
+Milo chercha la main de sa mère. Vera s'assit près de lui, entre deux matelas sur lesquels des familles avaient posé leurs affaires. Elle reconnut une odeur d'humidité mêlée à celle du linge propre.
+
+— Papa va réparer ça ? demanda Milo.
+
+— Quand on pourra ressortir, oui.
+
+Elle espéra qu'Elias se trouvait déjà à couvert. Elle ne pouvait pas le rejoindre ; plusieurs enfants la regardaient et attendaient d'elle autre chose que de la peur. Elle demanda à Lina de l'aider à distribuer les bouteilles d'eau.
 
 Maya rapprocha Zoe d'elle. La sœur de Gabriel sortit de sa poche la photographie que Dante lui avait rapportée.
 
@@ -9826,9 +9838,17 @@ Mais il ne ressentait pas la satisfaction qu'il avait imaginée.
 
 Adam lui annonça qu'une habitante, Noraine, arrivée quelques semaines plus tôt avec les familles de Rowan, était morte après avoir été blessée par l'effondrement d'un élément de construction.
 
-Dante resta sans voix.
+Dante resta sans voix. Il se souvenait lui avoir parlé lorsqu'elle avait choisi de s'installer. Elle avait voulu travailler avec Selene au potager.
 
-Il se souvenait lui avoir parlé lorsqu'elle avait choisi de s'installer. Elle avait voulu travailler avec Selene au potager.
+Il retrouva cette dernière devant la réserve de graines. Elle avait préparé deux paniers pour le travail du lendemain. En voyant Dante, elle posa celui de Noraine sur une étagère.
+
+— Elle m'avait demandé si on pourrait planter des fleurs à côté des légumes, dit-elle. J'avais promis qu'on essaierait quand on aurait un peu plus de place.
+
+Dante chercha quelque chose à lui dire. Aucune des phrases qui lui venaient ne lui parut supportable.
+
+— On les plantera, répondit finalement Selene.
+
+Elle reprit son panier. Dante resta auprès d'elle jusqu'à ce qu'elle lui demande de rejoindre Adam.
 
 — Et Felix ?
 
@@ -10398,7 +10418,7 @@ Owen comprit immédiatement qu'il pouvait recevoir une indication sans que Natha
 
 Nathan prit note de cette limite.
 
-Dante acheta également huit cents crédits d'équipements défensifs, comprenant un second lot de mines spatiales et une barrière locale destinée au nouveau secteur.
+Dante acheta également huit cents crédits d'équipements défensifs, comprenant un second lot de mines spatiales, une barrière locale et le relais de surveillance destiné au nouveau secteur.
 
 La première implantation conservait ses propres installations.
 
@@ -10642,7 +10662,7 @@ Cent quarante-sept résidents occupaient désormais la localité. Cent trois viv
 
 Vingt et une personnes continuaient à vivre indépendamment à proximité du nouveau secteur.
 
-Le second ensemble défensif comprenait un relais de surveillance limité aux installations de la localité. Nathan avait réparti ses vingt-deux défenseurs opérationnels entre les deux implantations. Douze intervenaient régulièrement dans la localité et dix assuraient le service du refuge.
+Le relais de surveillance du nouveau secteur ne renseignait Nathan que sur ses installations locales. Il avait réparti ses vingt-deux défenseurs opérationnels entre les deux implantations. Douze intervenaient régulièrement dans la localité et dix assuraient le service du refuge.
 
 Les autres volontaires participaient à l'accueil et au soutien.
 
@@ -10820,9 +10840,11 @@ Il retourna auprès de Cécile.
 
 Darius frappa une deuxième fois.
 
-La barrière se fissura.
+Des lignes rouges traversèrent la surface translucide, semblables aux fissures qu'une pierre aurait ouvertes dans du verre. Elles persistèrent après l'impact. Nathan vit la réserve diminuer brusquement.
 
-Nathan vit sa réserve diminuer brusquement.
+— Ça ne fait pas ça d'habitude ! cria l'un des défenseurs.
+
+Dante connaissait déjà cette lumière. Lorsqu'il l'avait aperçue sur le bouclier de Rowan, il n'avait pas compris ce que Darius faisait exactement. À présent, il voyait son infrastructure subir le même phénomène. Les mois de travaux et les crédits investis n'avaient pas changé la nature de cette menace.
 
 — Dante !
 
@@ -10986,7 +11008,11 @@ Elle ne répondit pas.
 
 Il demanda à Erin de poursuivre avec le patient et se précipita vers la pièce.
 
-Il retrouva Cécile sous des débris.
+Il retrouva Cécile sous des débris. Sa chaise avait basculé ; les dossiers qu'elle tenait quelques minutes auparavant étaient éparpillés sur le sol.
+
+— Cécile, tu m'entends ?
+
+Elle bougea les lèvres sans parvenir à répondre. Adam écarta ce qu'il pouvait sans aggraver ses blessures, puis appela de l'aide. Il entendit Erin rassurer le patient dans la salle voisine. Il aurait voulu que quelqu'un d'autre s'occupe de Cécile, pour ne pas avoir à regarder ce que son diagnostic allait lui apprendre.
 
 Nathan et un autre défenseur vinrent l'aider.
 
@@ -11054,9 +11080,11 @@ Un bruit qu'il n'avait encore jamais entendu retentit derrière lui.
 
 Il se retourna.
 
-Le cadre métallique venait de se déformer.
+Le cadre métallique venait de se déformer. La lumière bleue se contracta entre ses montants, comme une image qu'on aurait brusquement déchirée. Derrière elle, Dante avait encore aperçu la cour du refuge. Il crut reconnaître une silhouette qui attendait les prochaines familles.
 
-La surface bleue disparut.
+Puis la surface bleue disparut. Le mur de l'annexe réapparut à sa place.
+
+Elias appela les personnes qui attendaient encore. Une femme demanda si son mari, parti avec le groupe précédent, pourrait revenir la chercher. Dante entendit sa question sans trouver la force de lui répondre.
 
 [Connexion spatiale interrompue.]
 
@@ -11152,9 +11180,17 @@ Adam intervint.
 
 — On aurait perdu davantage de monde.
 
-Dante n'eut pas la force de répondre.
+Dante n'eut pas la force de répondre. Sur la manche de Nathan, il distingua des traces de poussière et de sang séché. Le commandant avait l'air de quelqu'un qui attendait qu'on lui reproche d'être revenu.
 
-Il savait que son frère avait raison.
+— Tu as ramené ceux que tu pouvais, dit enfin Dante.
+
+Nathan fixa la porte.
+
+— J'entends encore les gens qui m'appelaient.
+
+Adam s'assit près de lui. Il ne leur promit pas qu'ils auraient pu faire mieux, ni qu'ils avaient fait tout ce qu'il fallait. Aucun d'eux ne connaissait encore le bilan de la bataille.
+
+Dante savait seulement que son frère avait raison : retourner sur place dans ces conditions aurait exposé davantage de personnes.
 
 Il ne pouvait pourtant pas s'empêcher de penser à ceux qu'ils avaient laissés derrière eux.
 
@@ -11228,7 +11264,7 @@ Cinq défenseurs blessés n'étaient plus en mesure de reprendre leur service.
 
 Nathan disposait de treize personnes opérationnelles.
 
-Dante regarda les chiffres.
+Martin précisa que le bilan concernait uniquement les résidents inscrits. Il poursuivait ses vérifications auprès des vingt et une personnes qui avaient préféré conserver leur indépendance ; les quelques familles déjà jointes avaient trouvé un abri ailleurs.
 
 Deux cent cinquante résidents avant l'attaque.
 
@@ -11756,6 +11792,16 @@ Silas finit néanmoins par le faire tomber.
 
 Owen se releva en riant.
 
+Un peu plus loin, Rowan travaillait avec trois Sentinelles. Il leur avait demandé de maintenir successivement leurs protections pendant qu'il faisait circuler une partie de son énergie entre elles. Une lumière blanche passa d'un bouclier à l'autre. Le dernier vacilla ; Rowan interrompit aussitôt l'exercice.
+
+— C'est une évolution de mon système, expliqua-t-il à Nathan. Le Relais protecteur. Je peux partager l'effort avec ceux qui acceptent de participer. Mais s'ils s'épuisent, je n'ai plus rien à relayer.
+
+Nathan suivit la reprise de l'exercice. Rowan demanda à l'une de ses Sentinelles de sortir du groupe avant que sa protection ne cède. La lumière se répartit entre les deux restantes.
+
+— Tu ne cherches plus à arrêter tous les coups avec le même bouclier, observa Nathan.
+
+— Depuis Darius, j'ai compris que ce serait une erreur.
+
 Nathan regarda Dante.
 
 — Ils deviennent bons.
@@ -11967,6 +12013,8 @@ Certains de ses hommes demandaient à quitter leur service pour retrouver leur f
 Victor consulta son interface.
 
 [Influence territoriale en diminution.]
+
+Victor consulta la réserve qu'il pouvait mobiliser pour renforcer ses combattants. Le maximum disponible avait baissé avec l'influence reconnue par son système. Il essaya de rétablir l'ancien niveau d'activation, mais l'interface limita le nombre de bénéficiaires qu'il pouvait soutenir à pleine puissance.
 
 Il fronça les sourcils.
 
@@ -12284,9 +12332,15 @@ Soren la serra contre lui.
 
 — J'ai essayé.
 
-Elle ne lui demanda rien de plus.
+Elle ne lui demanda rien de plus. Soren aperçut derrière elle les outils que Leon avait apportés.
 
-Dante les laissa seuls.
+— Tu as continué à travailler ?
+
+— Il fallait bien. Et je comptais te montrer ce que j'avais réussi à réparer.
+
+Il eut un sourire fatigué. Mila lui prit la main, puis lui demanda s'il avait mangé. Il secoua la tête.
+
+Dante les laissa seuls. Il avait imaginé la reprise des ateliers comme la récupération de machines dont sa communauté avait besoin. Il comprenait, à les voir, que la véritable perte aurait été ailleurs.
 
 Martin lui annonça que neuf des treize résidents toujours portés disparus avaient été retrouvés dans la localité. Parmi eux se trouvait le dernier défenseur manquant.
 
@@ -12334,7 +12388,7 @@ Dante acquiesça.
 
 Il restait cinquante crédits.
 
-Il demanda à Martin d'organiser les premiers transports.
+Il demanda à Martin d'organiser les premiers transports. Judith reprit également contact avec les familles indépendantes ; elles pourraient rentrer dans leurs logements ou accepter un hébergement provisoire sans devoir adhérer au territoire de Dante.
 
 Les habitants qui souhaitaient revenir pourraient retrouver leurs affaires. Les personnes qui préféraient rester au refuge principal pourraient y retourner.
 
@@ -12634,9 +12688,13 @@ Les quatre résidents qui manquaient encore à l'appel étaient présents.
 
 Il demanda à Erin de les examiner, puis chargea un volontaire de transmettre la nouvelle à Martin.
 
-Ils n'étaient pas tous indemnes.
+L'un d'eux se mit à réciter les prénoms de ses proches. Il semblait craindre qu'Adam ne les ait oubliés.
 
-Mais ils étaient vivants.
+— Martin a gardé votre nom sur sa liste depuis le jour où vous avez disparu, lui expliqua Adam. On va les prévenir.
+
+L'homme s'assit enfin. Erin lui apporta de l'eau.
+
+Ils n'étaient pas tous indemnes. Mais ils étaient vivants.
 
 Adam leva les yeux vers les bâtiments où Dante et Rowan combattaient.
 
@@ -12734,11 +12792,11 @@ Deux Sentinelles manifestèrent une protection commune.
 
 Silas se plaça près d'elles.
 
-Rowan avait développé, au cours des semaines précédentes, une évolution de son pouvoir qu'il avait expérimentée avec ses volontaires.
+Rowan retrouva les sensations des exercices menés avec ses volontaires après la libération des prisonniers.
 
 [Relais protecteur.]
 
-Il pouvait répartir temporairement une partie de son effort entre les protections compatibles que ses compagnons maintenaient volontairement.
+La lumière blanche circula entre les protections compatibles de ses compagnons. Chacun avait accepté de participer à cet effort.
 
 Ce n'était pas une réserve infinie.
 
@@ -12752,11 +12810,19 @@ Darius sourit.
 
 Il frappa.
 
-La première protection se brisa.
+La première protection se brisa dans un claquement sec. Une deuxième apparut avant même que les éclats lumineux aient disparu. Rowan ressentit la douleur traverser son bras jusque dans son épaule.
 
-Une deuxième apparut.
+La Sentinelle à sa gauche étouffa un cri. Des fissures couraient sur sa plaque lumineuse.
 
-Rowan ressentit la douleur traverser son bras.
+— Relâche ! ordonna Rowan.
+
+— Je peux encore tenir !
+
+— Je ne te demande pas de tenir jusqu'à tomber.
+
+Le soldat laissa sa protection se dissiper. La lumière se répartit aussitôt entre Rowan et les autres volontaires, plus faible qu'auparavant. Darius frappa l'espace que la Sentinelle venait de quitter. Une dalle se souleva sous la violence de l'onde.
+
+Rowan entendit son compagnon jurer. Il était toujours debout. C'était ce qui comptait.
 
 Silas se retrouva au sol, puis se releva avec l'aide d'un camarade.
 
@@ -12826,7 +12892,7 @@ Victor disposait lui aussi d'un renforcement physique.
 
 — Tu ne comprends toujours pas, dit-il. Je pourrais te donner des moyens que tu n'obtiendras jamais seul.
 
-Dante se rappela les ateliers que Victor lui avait demandé de faire fonctionner dans sa première vie.
+Dante se rappela les hommes de Victor qui, dans sa première vie, avaient réclamé leurs réserves, leur point d'eau et la disponibilité d'Adam.
 
 Il se rappela les personnes qu'il avait dû laisser derrière lui.
 
@@ -12898,13 +12964,15 @@ Il savait qu'il n'aurait bientôt plus la possibilité de produire un autre bouc
 
 Darius leva son épée.
 
-Rowan manifesta sa dernière protection.
+Rowan manifesta sa dernière protection. Elle n'avait plus l'étendue de celle qu'il avait opposée à Darius lors de leur première rencontre. Ses contours tremblaient et la lumière de ses compagnons ne suffisait presque plus à les stabiliser.
 
-Il n'essaya pas de maintenir indéfiniment la surface lumineuse. Il libéra toute la force qu'il pouvait encore mobiliser.
+Darius poussa un cri en abattant sa lame. Le rouge envahit le bouclier. Rowan sentit ses genoux fléchir. Il lui restait à peine assez de force pour rester conscient.
 
-La protection éclata.
+— Maintenant, souffla-t-il.
 
-Une onde blanche repoussa Darius.
+Les dernières Sentinelles maintinrent leur effort un instant de plus. Au lieu de retenir la lame jusqu'à la rupture, Rowan libéra la force qu'il pouvait encore mobiliser.
+
+Le bouclier éclata dans une lumière blanche. Le choc les sépara. Darius fut repoussé, incapable cette fois de retrouver son équilibre.
 
 Le Destructeur perdit son arme.
 
@@ -13020,11 +13088,13 @@ Dante sentit une douleur dans son bras lorsqu'il tenta de détourner l'attaque.
 
 Victor le repoussa.
 
-Dante se déplaça, mais il ne put éviter entièrement le choc suivant.
+Dante se déplaça, mais il ne put éviter entièrement le choc suivant. Son épaule heurta le sol et une douleur aiguë lui remonta jusqu'à la nuque. Il essaya de faire apparaître son interface. Les indications se superposèrent un instant à la poussière qui flottait devant lui.
 
-Il tomba.
+Victor approchait. Dante leva la main pour dévier son geste ; l'effort ne produisit qu'une résistance presque imperceptible. Il roula sur le côté, le souffle court.
 
-Le visage de Victor se rapprocha.
+— Regarde-toi, dit Victor. Tout ça pour des gens qui ne sont même pas à toi.
+
+Dante aurait voulu lui répondre. Il lui fallut d'abord retrouver suffisamment d'air pour respirer.
 
 Pendant un instant, Dante revit un autre endroit, dans une autre vie.
 
@@ -13104,13 +13174,9 @@ Mais il ne disposait plus de la puissance collective qui lui avait permis de dom
 
 Dante activa son Immobilisation spatiale.
 
-Victor résista.
+Victor résista. Son renforcement fit vibrer la zone que Dante essayait de maintenir immobile. Il avança d'un pas, puis d'un autre. Le front de Dante se couvrit de sueur.
 
-Il parvint à avancer malgré la pression surnaturelle.
-
-Dante ne chercha pas à maintenir l'effet.
-
-Il le relâcha, se déplaça de quelques mètres et libéra une percussion.
+Il reconnut la sensation éprouvée devant Darius : celle d'un pouvoir qui absorbait ses forces sans lui donner le résultat attendu. Cette fois, il ne s'acharna pas. Il relâcha l'effet avant que sa concentration ne cède, se déplaça de quelques mètres et libéra une percussion. La lumière brune vacilla sous le choc.
 
 Victor heurta le sol.
 
@@ -13178,9 +13244,11 @@ Celui-ci fut projeté en arrière et heurta violemment la maçonnerie endommagé
 
 Il retomba sans mouvement.
 
-Dante resta immobile.
+Dante resta immobile. Le bruit des affrontements s'était éloigné. Il entendait une voix appeler un blessé, des pas, puis Nathan qui demandait de l'aide.
 
-Il avait cru qu'il ressentirait autre chose.
+Il avait cru qu'il ressentirait autre chose : le soulagement de retrouver Elias vivant, la satisfaction d'avoir vengé ceux qu'il avait perdus. Mais Elias était vivant depuis des mois. Les enfants étaient à l'abri. Adam l'attendait quelque part derrière lui.
+
+Ce qu'il venait de faire ne pouvait rien ajouter à ces victoires. Il pouvait seulement empêcher Victor de leur reprendre ce qu'ils avaient construit.
 
 Nathan s'approcha de Victor et demanda qu'on fasse venir une personne capable de l'examiner.
 
@@ -13190,7 +13258,7 @@ Ses mains tremblaient.
 
 Il regarda le bâtiment.
 
-Tout ce qu'il avait imaginé pendant sa première vie venait de s'achever en quelques instants.
+La confrontation qu'il avait redoutée depuis son retour venait de s'achever.
 
 ***
 
@@ -13245,6 +13313,8 @@ Certains avaient été pris à des producteurs et à des familles. D'autres avai
 Il proposa que les personnes qui connaissaient les stocks contribuent à organiser leur utilisation avec les représentants des quartiers.
 
 Oscar offrit de remettre en relation les commerçants qui avaient perdu leurs fournisseurs.
+
+Nathan confirma que Rolf était toujours sous surveillance et que ses blessures étaient prises en charge. Plusieurs habitants de la localité avaient demandé à raconter ce qu'ils avaient subi pendant l'occupation. Dante proposa de recueillir leurs témoignages avant toute décision concernant le lieutenant. Sa reddition ne devait ni effacer ses actes ni justifier des représailles.
 
 Le travail prendrait du temps.
 
@@ -13361,6 +13431,12 @@ Le reste de leur réseau réunissait des communautés indépendantes, dont celle
 Il parcourut les pages.
 
 Huit cent trente-deux nouvelles personnes avaient choisi de les rejoindre au cours des derniers mois, notamment des familles venues des anciens territoires de Victor et des communautés qui cherchaient un endroit où recommencer à vivre.
+
+Il se rappela les premières arrivées après la chute de Victor. Martin avait dû refuser plusieurs demandes d'installation immédiate, faute de logements et de réserves suffisantes. Des familles avaient donc attendu chez leurs proches tandis que les équipes d'Elias remettaient en état des bâtiments entiers, étage après étage. Les nouveaux arrivants avaient contribué aux travaux selon leurs possibilités. Des boulangers, des artisans et des agriculteurs avaient aussi retrouvé des moyens de travailler.
+
+La croissance avait suivi l'ouverture des logements, des points d'eau et des services. Chaque nouvelle rue remise en état avait facilité l'accueil de nouvelles familles. Les accords avec les exploitations agricoles et les échanges d'Oscar avaient permis de soutenir cette expansion sans épuiser d'un seul coup les réserves de Dante.
+
+À quelques mètres de lui, un ancien employé d'un point de distribution de Victor achetait du pain avec des pièces qu'il avait réparées à l'atelier. Dante le reconnut. L'homme lui fit un signe avant de rejoindre sa fille. Il n'avait aucun compte à lui rendre.
 
 Certaines avaient préféré rester dans leurs propres quartiers. Dante entretenait avec elles des relations commerciales.
 
@@ -13482,7 +13558,11 @@ Dante s'assit près de la fenêtre.
 
 Sur la place, Judith accompagnait un groupe d'enfants. Il reconnut Lina parmi eux.
 
-Une femme s'approcha de l'école avec deux enfants. Dante reconnut Sonia. Elle lui avait expliqué quelques semaines auparavant qu'Oscar avait retrouvé une personne qui avait vu son mari dans une communauté éloignée. Ils avaient pu reprendre contact, puis se retrouver.
+Une femme s'approcha de l'école avec deux enfants. Sonia lui adressa un signe. Un homme portait le sac du plus jeune.
+
+Quelques semaines auparavant, Oscar avait retrouvé une personne qui avait vu son mari dans une communauté éloignée. Ils avaient pu reprendre contact, puis se retrouver. Dante se rappela la conversation devant le premier portail, lorsque Sonia n'avait presque plus espéré recevoir de nouvelles.
+
+Le plus jeune des enfants tendit la main à son père avant de rejoindre ses camarades. Dante s'attarda sur ce geste ordinaire.
 
 Toutes les familles n'avaient pas eu cette chance.
 
