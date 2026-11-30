@@ -12107,3 +12107,1507 @@ Rowan lui tendit la main.
 Dante la serra.
 
 — On y va.
+
+## Tome 1 — Chapitre 32 : Reprendre la rivière
+
+Dante s'arrêta lorsqu'il aperçut le toit de l'ancienne école.
+
+Il avait imaginé plusieurs fois son retour dans la localité. Dans aucune de ces images, il n'avait pensé qu'il éprouverait autant de mal à reconnaître l'endroit.
+
+Les étals avaient disparu. Plusieurs fenêtres étaient brisées. Les familles qui vivaient encore dans le secteur ne sortaient presque plus de chez elles.
+
+Nathan se trouvait à ses côtés.
+
+— Les habitants nous attendent, dit-il.
+
+Alex avait recueilli les témoignages de personnes qui avaient pu quitter la localité. Judith leur avait fait transmettre un message par l'intermédiaire d'une famille autorisée à partir.
+
+Des captifs se trouvaient toujours dans l'ancien centre de formation municipale. D'autres avaient été emmenés en ville.
+
+Dante regarda Rowan.
+
+— On commence par eux.
+
+Rowan acquiesça.
+
+Ils avaient convenu de ne pas faire de la reprise des bâtiments leur seule priorité.
+
+Nathan avait gardé douze de ses trente défenseurs opérationnels au refuge principal. Les dix-huit autres l'accompagnaient. Rowan disposait de ses propres hommes, dont les Sentinelles et les Avant-gardes qui avaient participé à la libération des prisonniers de Darius.
+
+Ils n'avaient pas oublié leurs familles en venant ici.
+
+***
+
+Judith entendit des cris depuis la salle où les prisonniers étaient réunis.
+
+Elle demanda aux enfants de rester près des adultes.
+
+Soren se leva.
+
+— C'est eux ?
+
+— On va attendre de savoir.
+
+Des hommes de Victor traversèrent le couloir. L'un d'eux ordonna aux prisonniers de ne pas bouger.
+
+Puis la voix d'un autre homme se fit entendre.
+
+— On vient vous chercher !
+
+Judith reconnut Owen.
+
+Elle eut besoin de quelques secondes pour réaliser ce qui se passait.
+
+Soren l'aida à se relever.
+
+Kira apparut avec plusieurs soldats de Rowan. Elle expliqua aux prisonniers qu'ils allaient pouvoir sortir et retrouver les personnes qui les attendaient.
+
+Judith regarda autour d'elle.
+
+— Il manque du monde.
+
+Kira acquiesça.
+
+— Vous pourrez nous expliquer ça dehors.
+
+Soren voulut retourner vers l'atelier.
+
+— Nos machines sont encore là.
+
+Judith lui saisit le bras.
+
+— Toi aussi, tu es encore là.
+
+Il la regarda.
+
+Puis il la suivit.
+
+***
+
+Dante retrouva Rolf près des bâtiments occupés.
+
+Le lieutenant le reconnut immédiatement.
+
+— Tu es revenu.
+
+Une lueur brune apparut autour de ses bras.
+
+Dante chercha Victor du regard.
+
+Il ne reçut aucune notification de présence d'un autre système.
+
+Rolf utilisait une compétence qui lui avait été attribuée. Victor n'était pas nécessairement là pour la renforcer.
+
+Le lieutenant s'élança.
+
+Dante activa son Immobilisation spatiale.
+
+Rolf eut l'impression de se heurter à une résistance invisible. Son renforcement physique lui permit de poursuivre son mouvement, mais il perdit une partie de son élan.
+
+Dante se déplaça sur quelques mètres et libéra une percussion.
+
+Rolf tomba.
+
+Il tenta de se relever.
+
+Nathan et Owen rejoignirent Dante.
+
+Le lieutenant regarda les trois hommes.
+
+— Vous croyez que vous avez gagné ?
+
+Dante ne répondit pas.
+
+Rolf serra les poings.
+
+Puis il regarda les soldats de Victor qui s'éloignaient.
+
+Plusieurs n'avaient plus envie de combattre. Ils avaient appris que leurs familles pouvaient obtenir des ressources auprès d'autres communautés.
+
+Victor leur avait promis de les protéger.
+
+Il leur demandait maintenant de risquer leur vie pour conserver des ateliers qui ne leur appartenaient pas.
+
+Rolf finit par renoncer à se relever.
+
+Nathan lui demanda de déposer son équipement.
+
+Dante le regarda.
+
+Il se souvenait de Marcus.
+
+Il avait tué cet homme lorsqu'il avait dû défendre sa vie. Il n'avait aucun désir de recommencer avec chacun de ceux que Victor avait dotés de pouvoirs.
+
+— Où sont les autres prisonniers ?
+
+Rolf hésita.
+
+— En ville.
+
+— Combien ?
+
+— Je ne connais pas les chiffres. Il en a fait déplacer plusieurs.
+
+Dante demanda à Nathan de le garder sous surveillance et de faire examiner ses blessures.
+
+Il ne comptait pas le laisser repartir immédiatement.
+
+***
+
+Adam reçut les personnes libérées dans un bâtiment que les hommes de Rowan avaient rendu accessible.
+
+Erin commença à les examiner avec lui.
+
+Judith arriva parmi les premières.
+
+— Cécile ? demanda-t-elle.
+
+Adam baissa la tête.
+
+Elle comprit.
+
+Elle s'assit près de lui.
+
+Pendant quelques instants, ils ne parlèrent pas.
+
+Puis Judith essuya ses yeux et demanda ce qu'elle pouvait faire.
+
+Adam lui confia la liste des familles.
+
+Soren, lui, retrouva Mila quelques heures plus tard. Elle avait accompagné Elias pour évaluer les installations qu'ils pourraient récupérer.
+
+Elle le regarda avant de se précipiter vers lui.
+
+— Tu aurais pu au moins trouver un moyen de nous prévenir !
+
+Soren la serra contre lui.
+
+— J'ai essayé.
+
+Elle ne lui demanda rien de plus.
+
+Dante les laissa seuls.
+
+Martin lui annonça que neuf des treize résidents toujours portés disparus avaient été retrouvés dans la localité. Parmi eux se trouvait le dernier défenseur manquant.
+
+Les quatre autres étaient toujours retenus en ville, selon les témoignages concordants de Judith et Soren.
+
+Dante referma la liste.
+
+Ils n'avaient pas encore terminé.
+
+***
+
+Elias lui montra l'ancien local du portail.
+
+Le cadre endommagé était toujours là.
+
+Dante consulta son système.
+
+Les bâtiments repris n'étaient pas redevenus automatiquement disponibles. Il devait confirmer le rétablissement de leur usage avec les habitants qui en avaient accepté le rattachement.
+
+Judith réunit les personnes concernées.
+
+Certaines ne souhaitaient pas revenir immédiatement. D'autres voulaient retrouver leur logement ou recommencer à travailler.
+
+Dante leur proposa de reprendre progressivement les activités.
+
+Il ne demanda à personne de rester pour lui prouver sa loyauté.
+
+Le système finit par reconnaître les conditions remplies dans les bâtiments effectivement récupérés.
+
+[Secteur secondaire — réactivation partielle.]
+
+[Infrastructures endommagées : réparation ou remplacement nécessaires.]
+
+Le portail ne pouvait pas être remis en service par une simple réactivation.
+
+Dante dépensa trois cent cinquante crédits pour le remplacer. Il choisit un autre local, après avoir obtenu l'accord des personnes responsables du bâtiment.
+
+La lumière bleue réapparut.
+
+Elias la contempla.
+
+— Cette fois, on ne va pas tout faire dépendre de cette porte.
+
+Dante acquiesça.
+
+Il restait cinquante crédits.
+
+Il demanda à Martin d'organiser les premiers transports.
+
+Les habitants qui souhaitaient revenir pourraient retrouver leurs affaires. Les personnes qui préféraient rester au refuge principal pourraient y retourner.
+
+La localité ne leur appartenait pas parce qu'ils avaient repoussé les hommes de Victor.
+
+Elle recommençait à faire partie de leur communauté parce que ses habitants avaient accepté de la reconstruire.
+
+***
+
+Rowan retrouva Dante à la tombée du jour.
+
+— Kira a parlé à plusieurs familles. Darius est en ville avec Victor.
+
+Dante regarda les bâtiments qu'ils venaient de récupérer.
+
+Il aurait aimé rester ici jusqu'à ce qu'ils soient tous remis en état.
+
+Mais Victor disposait encore de prisonniers et de forces importantes.
+
+— Il va essayer de revenir, dit-il.
+
+Rowan acquiesça.
+
+— Alors on va le retrouver avant.
+
+Dante regarda le portail.
+
+Derrière la lumière bleue, il aperçut Adam qui revenait avec des fournitures.
+
+Pour la première fois depuis leur défaite, il avait l'impression que le monde qu'ils avaient construit pouvait continuer à exister.
+
+Il rejoignit son frère.
+
+— Il en manque encore quatre.
+
+Adam posa sa caisse.
+
+— Alors on continue.
+
+## Tome 1 — Chapitre 33 : La fin de la soumission
+
+Victor relut les rapports que ses responsables lui avaient remis.
+
+Il avait perdu le secteur de la rivière.
+
+Rolf n'était pas revenu.
+
+Plusieurs quartiers refusaient désormais d'envoyer leurs hommes renforcer son organisation.
+
+Il ouvrit son interface.
+
+[Influence territoriale en diminution.]
+
+La notification apparaissait de plus en plus souvent.
+
+Il disposait encore de ressources et de combattants capables de tenir tête à ses adversaires. Mais la simple existence du refuge de Dante rendait ses promesses moins convaincantes.
+
+Des habitants pouvaient obtenir des soins ailleurs.
+
+Des commerçants trouvaient d'autres clients.
+
+Des familles refusaient de laisser leurs enfants travailler pour conserver leur ration.
+
+Il demanda à l'un de ses responsables de lui expliquer pourquoi une distribution avait été interrompue.
+
+— Les habitants ne sont pas venus.
+
+— Alors fais-les venir.
+
+L'homme hésita.
+
+Victor le regarda.
+
+— Tu as quelque chose à me dire ?
+
+— Plusieurs de nos hommes ont leur famille dans ce quartier.
+
+Victor comprit ce que cela signifiait.
+
+Ils ne souhaitaient plus exécuter certains de ses ordres.
+
+Il les avait renforcés, équipés et nourris.
+
+Il avait cru qu'ils lui appartiendraient tant qu'il disposerait de suffisamment de ressources.
+
+Son système ne lui permettait pourtant pas de supprimer leur volonté.
+
+Il referma l'interface.
+
+— Ceux qui veulent partir peuvent venir me le dire eux-mêmes.
+
+Personne ne répondit.
+
+***
+
+Oscar avait installé dans son entrepôt du marché les fournitures destinées à l'accueil des familles.
+
+Il discutait avec Martin lorsque Dante arriva.
+
+— Tu as réussi à réunir tout ça ? demanda Dante.
+
+— En partie. Il faudra payer le reste plus tard.
+
+Dante regarda les caisses.
+
+— Tu nous fais crédit ?
+
+Oscar sourit.
+
+— Je préfère avoir plusieurs clients libres plutôt qu'un seul client qui décide de tout.
+
+Dante lui tendit la main.
+
+— On trouvera un accord.
+
+— J'y compte bien.
+
+Oscar demanda également que les blessés puissent utiliser le portail pour rejoindre les espaces de soins du refuge.
+
+Dante lui confirma que les personnes identifiées pourraient recevoir les autorisations nécessaires.
+
+Il retrouva Adam devant l'entrepôt.
+
+Son frère avait organisé avec Leona et Oliver plusieurs lieux où les habitants pourraient être examinés et recevoir de l'aide.
+
+— Je vais rester avec eux, dit Adam.
+
+— Tu ne viens pas avec nous ?
+
+— Pas jusqu'à Victor. Il y aura sûrement des gens qui auront besoin de soins ici.
+
+Dante hocha la tête.
+
+Ils n'avaient plus besoin de se trouver au même endroit pour se soutenir.
+
+***
+
+Alex les conduisit auprès de personnes qui avaient quitté l'organisation de Victor.
+
+Parmi elles figurait l'un des deux hommes que Dante avait fait soigner après la première attaque du refuge.
+
+Il reconnut Nathan.
+
+— Vous êtes revenus.
+
+Nathan acquiesça.
+
+L'homme expliqua que sa famille avait pu bénéficier des distributions indépendantes mises en place dans le quartier.
+
+Il avait finalement refusé de reprendre son service.
+
+— Il y en a d'autres qui voudraient faire pareil, dit-il. Ils ont peur.
+
+Dante lui demanda ce qu'il savait des personnes retenues par Victor.
+
+Il leur parla d'un bâtiment où plusieurs groupes avaient été rassemblés après leur transfert depuis la localité.
+
+Nathan transmit l'information à Rowan.
+
+Ils retrouvèrent des habitants qui connaissaient le bâtiment. Leurs témoignages confirmèrent la présence des captifs.
+
+Dante regarda l'homme.
+
+Il repensa au jour où il l'avait laissé repartir.
+
+— Tu devrais rejoindre ta famille.
+
+L'homme acquiesça.
+
+— Merci.
+
+Il s'éloigna.
+
+Nathan le regarda partir.
+
+— Tu avais peut-être raison de les laisser rentrer.
+
+Dante haussa les épaules.
+
+— Peut-être.
+
+Il ne pouvait pas savoir ce qui se serait produit s'il avait pris une autre décision.
+
+Mais cet homme venait de leur apporter une aide que ni ses crédits ni ses pouvoirs ne pouvaient lui procurer.
+
+***
+
+Darius attendait Victor dans la cour de l'ancien bâtiment administratif.
+
+— Ton armée diminue, dit-il.
+
+Victor lui lança un regard irrité.
+
+— Ils ne sont pas encore vainqueurs.
+
+— Alors arrête de parler de ce qu'ils te prennent.
+
+Darius posa la main sur son épée.
+
+— Fais-moi venir Rowan.
+
+Victor lui expliqua que les deux hommes avaient rejoint la ville.
+
+Darius sourit.
+
+— Parfait.
+
+Il se leva.
+
+— Cette fois, ne viens pas me dire que je dois préserver tes bâtiments.
+
+Victor le regarda s'éloigner.
+
+Il avait fait appel à cet homme pour obtenir ce que ses propres forces ne pouvaient pas lui donner.
+
+Il comprenait désormais qu'il ne pourrait jamais lui imposer ses décisions.
+
+Mais il avait encore besoin de lui.
+
+***
+
+Lorsque les premiers combats éclatèrent autour des bâtiments de Victor, Dante ne vit pas immédiatement son adversaire.
+
+Il vit des habitants qui cherchaient à s'éloigner.
+
+Nathan demanda aux défenseurs de ne pas confondre les personnes qui portaient les couleurs de Victor avec celles qui continuaient réellement à combattre.
+
+Plusieurs hommes déposèrent leurs armes.
+
+D'autres résistèrent.
+
+Les affrontements se poursuivirent, malgré les appels à cesser le combat.
+
+Kira et les soldats de Rowan retrouvèrent le bâtiment où les prisonniers étaient retenus.
+
+Dante aperçut une lumière blanche.
+
+Silas venait de protéger plusieurs personnes qui tentaient de sortir.
+
+Il se tourna vers Rowan.
+
+— Ils ont commencé à les faire partir !
+
+Rowan acquiesça.
+
+— Je vais les rejoindre.
+
+Un choc violent interrompit leur conversation.
+
+Des fragments de maçonnerie se soulevèrent.
+
+Darius apparut.
+
+Son épée brillait d'une lumière rouge qui rappela immédiatement à Dante la destruction du portail.
+
+— Vous êtes enfin là !
+
+Rowan se plaça devant lui.
+
+Dante voulut rester à ses côtés.
+
+Rowan secoua la tête.
+
+— Va retrouver les autres.
+
+— Tu es sûr ?
+
+— Oui.
+
+Il désigna Kira et Silas.
+
+— Je ne suis pas venu seul.
+
+Dante regarda les soldats qui rejoignaient Rowan.
+
+Il se rappela leur première rencontre, lorsque le système de Protection lui avait paru bien moins développé.
+
+Aujourd'hui, Rowan disposait d'hommes qui avaient appris à combattre avec lui.
+
+Dante se détourna.
+
+Il rejoignit Nathan.
+
+Ils progressèrent vers le bâtiment administratif où Victor avait établi son organisation.
+
+***
+
+Adam reçut le premier groupe de prisonniers quelques instants plus tard.
+
+Une femme lui tendit une liste froissée.
+
+— On nous a dit que vous cherchiez ces personnes.
+
+Il reconnut les noms.
+
+Les quatre résidents qui manquaient encore à l'appel étaient présents.
+
+Il demanda à Erin de les examiner, puis chargea un volontaire de transmettre la nouvelle à Martin.
+
+Ils n'étaient pas tous indemnes.
+
+Mais ils étaient vivants.
+
+Adam leva les yeux vers les bâtiments où Dante et Rowan combattaient.
+
+Il aurait voulu leur annoncer immédiatement ce qu'ils venaient de réussir.
+
+Il se contenta de continuer à travailler.
+
+Il fallait maintenant que ses patients puissent retrouver leurs familles.
+
+***
+
+Victor reçut la nouvelle de la libération des captifs.
+
+Il activa son pouvoir de commandement.
+
+[Réserve d'influence mobilisable réduite.]
+
+Il serra les dents.
+
+Il sélectionna les bénéficiaires qui continuaient à le suivre.
+
+Une lueur brune parcourut leurs équipements.
+
+Puis il aperçut Dante.
+
+Celui-ci venait de rejoindre Nathan et Owen.
+
+Victor sourit malgré lui.
+
+— Tu as vraiment décidé de me prendre tout ce que j'ai construit.
+
+Dante regarda les hommes qui l'entouraient.
+
+— Ce n'est pas à toi.
+
+Victor fit un signe à ses lieutenants.
+
+Dante sentit son système réagir.
+
+[Signature de système détectée à proximité.]
+
+Cette fois, il ne se trouvait pas devant son refuge.
+
+Il n'avait ni ses murs ni ses mines pour le protéger.
+
+Il disposait de ses compagnons et de tout ce qu'il avait appris depuis son retour.
+
+Il avança.
+
+## Tome 1 — Chapitre 34 : Le dernier bouclier
+
+Rowan sentit sa protection céder.
+
+Il se souvenait de la première fois où Darius l'avait frappée. Il avait alors cru qu'une force suffisante lui permettrait de résister à n'importe quelle attaque.
+
+Il avait appris le contraire.
+
+Darius leva son épée.
+
+— Où est ton ami ?
+
+— Occupé.
+
+— Tant mieux.
+
+La lame frappa de nouveau.
+
+Rowan libéra une impulsion protectrice et recula. Darius sourit en voyant les fissures rouges se propager dans son bouclier.
+
+Silas le rejoignit.
+
+— Les prisonniers sont sortis !
+
+Rowan sentit une partie de sa tension disparaître.
+
+Kira avait accompagné les derniers groupes vers les personnes qui attendaient près des lieux de soins.
+
+Il n'avait plus besoin de maintenir une protection autour des bâtiments qui abritaient les captifs.
+
+Il pouvait concentrer ses efforts sur ses propres hommes.
+
+Darius frappa encore.
+
+Cette fois, Rowan interrompit lui-même la protection avant qu'elle ne cède complètement.
+
+Le Destructeur s'arrêta.
+
+— Tu abandonnes ?
+
+Rowan leva les yeux.
+
+— Non.
+
+Deux Sentinelles manifestèrent une protection commune.
+
+Silas se plaça près d'elles.
+
+Rowan avait développé, au cours des semaines précédentes, une évolution de son pouvoir qu'il avait expérimentée avec ses volontaires.
+
+[Relais protecteur.]
+
+Il pouvait répartir temporairement une partie de son effort entre les protections compatibles que ses compagnons maintenaient volontairement.
+
+Ce n'était pas une réserve infinie.
+
+Il ressentait la fatigue de chacune de ces activations. Ses soldats ne pouvaient pas soutenir indéfiniment son pouvoir.
+
+Mais ils avaient appris à se relayer sans chercher à tout faire reposer sur un seul bouclier.
+
+Darius sourit.
+
+— Voilà qui est nouveau.
+
+Il frappa.
+
+La première protection se brisa.
+
+Une deuxième apparut.
+
+Rowan ressentit la douleur traverser son bras.
+
+Silas se retrouva au sol, puis se releva avec l'aide d'un camarade.
+
+La lumière de l'épée augmenta.
+
+Darius progressait toujours à mesure qu'il rencontrait une résistance.
+
+Rowan devait pourtant cesser de lui offrir exactement ce qu'il cherchait.
+
+Il observa son adversaire.
+
+Il avait remarqué, lors de leurs précédents affrontements, que la lumière rouge diminuait lorsque Darius interrompait ses efforts.
+
+Son pouvoir n'était pas une puissance permanente.
+
+Il exigeait des ressources, comme le sien.
+
+Rowan rappela ses Sentinelles près de lui.
+
+Il ne chercha plus à soutenir chaque protection jusqu'à sa destruction complète.
+
+Il alterna ses manifestations avec celles de ses compagnons, tout en laissant les soldats ordinaires continuer à se défendre contre les hommes qui accompagnaient Darius.
+
+Le Destructeur s'impatienta.
+
+— Tu comptes passer ton temps à reculer ?
+
+Rowan ne répondit pas.
+
+Il avait longtemps pensé que vaincre Darius signifiait parvenir à lui imposer une puissance supérieure.
+
+Il comprenait désormais que ce n'était pas nécessairement le cas.
+
+***
+
+Dante détourna un coup qui lui était destiné.
+
+Un lieutenant de Victor tenta de l'atteindre de nouveau.
+
+Nathan activa sa Coordination collective.
+
+Owen se plaça près de lui.
+
+La lueur brune qui enveloppait leurs adversaires vacilla.
+
+Victor se trouvait quelques mètres plus loin.
+
+Il essayait de maintenir le renforcement de ses hommes malgré la diminution de sa réserve.
+
+Dante utilisa son Immobilisation spatiale.
+
+Le lieutenant ralentit suffisamment pour perdre l'avantage qu'il venait d'obtenir.
+
+Nathan et Owen le repoussèrent.
+
+Dante se déplaça.
+
+Victor recula en découvrant qu'il venait de réduire la distance qui les séparait.
+
+Il activa une nouvelle manifestation de son système.
+
+Une lueur brune enveloppa son propre corps.
+
+Dante sentit une force considérable lorsqu'il tenta de détourner son geste.
+
+Victor disposait lui aussi d'un renforcement physique.
+
+— Tu ne comprends toujours pas, dit-il. Je pourrais te donner des moyens que tu n'obtiendras jamais seul.
+
+Dante se rappela les ateliers que Victor lui avait demandé de faire fonctionner dans sa première vie.
+
+Il se rappela les personnes qu'il avait dû laisser derrière lui.
+
+— Je ne suis pas seul.
+
+Il libéra une percussion.
+
+Victor recula.
+
+Dante sentit ses forces diminuer.
+
+Il ne pouvait pas répéter indéfiniment la même attaque.
+
+Nathan lui cria de reprendre son souffle.
+
+Dante regarda ses compagnons.
+
+Iris avait signalé une menace que les autres n'avaient pas remarquée. Owen maintenait son ancrage pendant qu'un autre défenseur venait porter assistance à un blessé.
+
+Les hommes de Victor ne bénéficiaient plus tous de la même puissance.
+
+Plusieurs avaient commencé à s'éloigner.
+
+Dante comprit que son adversaire ne parviendrait plus à maintenir l'avantage collectif dont il avait disposé lors de la première offensive.
+
+Mais Victor refusait encore de renoncer.
+
+***
+
+Darius repoussa Rowan avec une violence qui lui fit perdre l'équilibre.
+
+Une Sentinelle intervint.
+
+Son bouclier éclata.
+
+Rowan se releva.
+
+Il avait demandé à ses compagnons de s'éloigner dès qu'ils ne pourraient plus soutenir leurs protections.
+
+Silas restait près de lui.
+
+— Il commence à fatiguer, dit-il.
+
+Rowan regarda Darius.
+
+La lumière de l'épée diminuait entre les impacts, avant de s'intensifier à nouveau.
+
+Le Destructeur respirait plus bruyamment.
+
+Il ne souriait plus.
+
+— Viens !
+
+Rowan avança.
+
+Darius leva son arme.
+
+Rowan manifesta une protection, puis la libéra dans une contre-impulsion au moment où il sentit la force de la lame l'atteindre.
+
+Il fut projeté en arrière.
+
+Darius chancela.
+
+Silas protégea Rowan d'un nouvel impact. Les dernières Sentinelles unirent leurs efforts aux siens.
+
+Rowan sentit leur réserve diminuer.
+
+Il savait qu'il n'aurait bientôt plus la possibilité de produire un autre bouclier.
+
+Darius leva son épée.
+
+Rowan manifesta sa dernière protection.
+
+Il n'essaya pas de maintenir indéfiniment la surface lumineuse. Il libéra toute la force qu'il pouvait encore mobiliser.
+
+La protection éclata.
+
+Une onde blanche repoussa Darius.
+
+Le Destructeur perdit son arme.
+
+Il tenta de se relever.
+
+Ses jambes cédèrent.
+
+Rowan s'avança avec Silas.
+
+— C'est terminé.
+
+Darius tendit la main vers son épée.
+
+Il n'eut pas la force de l'atteindre.
+
+Silas éloigna l'arme.
+
+Darius regarda Rowan.
+
+— Tu n'as pas gagné tout seul.
+
+Rowan contempla ses hommes, dont plusieurs étaient blessés.
+
+— Je sais.
+
+Il demanda à ses compagnons de prendre Darius en charge et de le maintenir sous surveillance.
+
+Il ne souhaitait pas qu'il puisse recommencer.
+
+Mais il n'avait pas besoin de le tuer pour prouver qu'il l'avait vaincu.
+
+Rowan s'assit.
+
+Il avait réussi.
+
+Non pas en devenant le guerrier que Darius aurait voulu affronter, mais en restant celui qu'il avait choisi d'être.
+
+***
+
+Kira le retrouva quelques instants plus tard.
+
+— Les prisonniers sont en sécurité. Adam s'en occupe.
+
+Rowan hocha la tête.
+
+— Et Dante ?
+
+— Il est encore avec Victor.
+
+Rowan essaya de se lever.
+
+Silas l'en empêcha.
+
+— Tu ne peux plus tenir un bouclier.
+
+Rowan regarda ses mains.
+
+Il savait qu'il avait raison.
+
+Kira se tourna vers lui.
+
+— Je peux aller voir.
+
+Rowan acquiesça.
+
+Il n'était plus capable de rejoindre Dante.
+
+Mais ses hommes pouvaient encore agir.
+
+— Va.
+
+Kira s'éloigna.
+
+Rowan regarda Darius, désormais désarmé.
+
+La grande épée ne brillait plus.
+
+## Tome 1 — Chapitre 35 : La dernière dette
+
+Victor vit les derniers hommes qui bénéficiaient encore de son renforcement reculer.
+
+Il consulta son interface.
+
+[Réserve d'influence mobilisable presque épuisée.]
+
+Il refusa d'y croire.
+
+Des mois de conquêtes. Des quartiers entiers. Des centaines de personnes qui avaient travaillé pour lui.
+
+Il avait accumulé des ressources que personne n'aurait pu réunir seul.
+
+Et cet homme, qui avait commencé avec quelques logements et un atelier, menaçait désormais de lui faire perdre tout cela.
+
+— Tu crois que les gens vont continuer à t'aider quand tu ne pourras plus leur donner ce qu'ils veulent ? demanda-t-il.
+
+Dante ne répondit pas immédiatement.
+
+Il pensa à Elias, qui avait continué à travailler après la destruction de leur localité. À Mila, qui avait réparé des équipements pendant que Soren était prisonnier. À Nathan, qui avait défendu le refuge en son absence.
+
+Il pensa à Adam.
+
+— Ils ne sont pas obligés de rester avec moi.
+
+Victor éclata de rire.
+
+— C'est pour ça que tu finiras par perdre.
+
+Il activa une dernière fois son renforcement.
+
+La lumière brune enveloppa son corps.
+
+Dante sentit une douleur dans son bras lorsqu'il tenta de détourner l'attaque.
+
+Victor le repoussa.
+
+Dante se déplaça, mais il ne put éviter entièrement le choc suivant.
+
+Il tomba.
+
+Le visage de Victor se rapprocha.
+
+Pendant un instant, Dante revit un autre endroit, dans une autre vie.
+
+Il revit Elias au sol.
+
+Il revit les visages des personnes qui attendaient leur ration.
+
+Il revit Adam, penché au-dessus de lui, alors que le monde disparaissait.
+
+Il avait longtemps imaginé ce qu'il ferait s'il pouvait retrouver Victor.
+
+Il s'était représenté cette confrontation comme le moment où il lui rendrait tout ce qu'il avait subi.
+
+Aujourd'hui, des personnes qu'il aimait attendaient son retour.
+
+Il ne voulait plus mourir pour régler une dette avec un homme du passé.
+
+Il se releva.
+
+***
+
+Nathan tenta de le rejoindre.
+
+Un des derniers lieutenants de Victor résistait encore.
+
+Owen se plaça près de lui.
+
+Iris leur signala que plusieurs autres hommes venaient de déposer leurs armes.
+
+Nathan transmit l'information aux défenseurs proches.
+
+Il ne cherchait pas à poursuivre ceux qui renonçaient au combat.
+
+Kira arriva quelques instants plus tard.
+
+— Rowan a gagné !
+
+Nathan leva les yeux.
+
+Il lui demanda d'aider les blessés à s'éloigner.
+
+Kira aperçut Victor et Dante.
+
+— Et lui ?
+
+— Il est encore debout.
+
+Elle regarda la lumière qui entourait Victor.
+
+Elle aurait voulu intervenir.
+
+Dante lui fit signe de s'occuper des autres.
+
+Kira obéit.
+
+Nathan se rapprocha.
+
+Victor n'avait plus qu'un petit nombre de compagnons capables de combattre.
+
+Il tenta de les renforcer de nouveau.
+
+La lumière brune vacilla.
+
+Il regarda son interface avec colère.
+
+Dante comprit que l'effondrement de son organisation venait de modifier leur rapport de force.
+
+Victor avait progressé grâce à la soumission de territoires entiers.
+
+Il perdait maintenant une partie de cet avantage.
+
+Cela ne le rendait pas inoffensif.
+
+Mais il ne disposait plus de la puissance collective qui lui avait permis de dominer tant de gens.
+
+***
+
+Dante activa son Immobilisation spatiale.
+
+Victor résista.
+
+Il parvint à avancer malgré la pression surnaturelle.
+
+Dante ne chercha pas à maintenir l'effet.
+
+Il le relâcha, se déplaça de quelques mètres et libéra une percussion.
+
+Victor heurta le sol.
+
+Il voulut se relever.
+
+Dante sentit qu'il ne pourrait plus reproduire beaucoup de manifestations de cette intensité.
+
+Il avait appris à mieux gérer son effort.
+
+Mais ses pouvoirs n'étaient pas devenus infinis.
+
+Nathan arriva enfin près de lui.
+
+Victor regarda les deux hommes.
+
+— Tu as besoin de lui pour me battre ?
+
+Dante acquiesça.
+
+— Oui.
+
+Victor parut surpris.
+
+Dante regarda les bâtiments.
+
+— J'ai eu besoin de beaucoup de monde pour arriver ici.
+
+Il demanda à Victor de renoncer.
+
+— C'est fini. Tes hommes peuvent partir. Les familles peuvent retrouver leurs proches.
+
+Victor contempla les personnes qui venaient de déposer leurs armes.
+
+Il ne répondit pas.
+
+Dante fit un pas en arrière.
+
+— Rends-toi.
+
+Victor se redressa lentement.
+
+Il regarda Nathan, puis Dante.
+
+— Tu crois que je vais vivre dans un monde que tu contrôles ?
+
+Dante secoua la tête.
+
+— Je ne te demande pas de travailler pour moi.
+
+Victor eut un sourire amer.
+
+Il activa ce qui restait de son renforcement.
+
+La lueur brune ne parvint pas à se maintenir.
+
+Il se précipita sur Dante.
+
+Nathan tenta de l'arrêter.
+
+Dante mobilisa ses dernières forces.
+
+La percussion spatiale frappa Victor.
+
+Celui-ci fut projeté en arrière et heurta violemment la maçonnerie endommagée.
+
+Il retomba sans mouvement.
+
+Dante resta immobile.
+
+Il avait cru qu'il ressentirait autre chose.
+
+Nathan s'approcha de Victor et demanda qu'on fasse venir une personne capable de l'examiner.
+
+Dante s'assit.
+
+Ses mains tremblaient.
+
+Il regarda le bâtiment.
+
+Tout ce qu'il avait imaginé pendant sa première vie venait de s'achever en quelques instants.
+
+***
+
+Adam arriva avec Erin lorsque la situation permit aux soignants de rejoindre les lieux.
+
+Il examina Victor.
+
+Dante regarda son frère.
+
+Adam tenta une stabilisation.
+
+Aucune indication ne lui permit de confirmer une activité vitale susceptible d'être maintenue.
+
+Il recommença son examen, puis releva les yeux.
+
+— Il est mort.
+
+Dante acquiesça.
+
+Il ne demanda pas à Adam de partir.
+
+Il ne lui demanda pas non plus de justifier les efforts qu'il venait de fournir pour tenter de sauver cet homme.
+
+Adam s'approcha.
+
+— Et toi ?
+
+Dante regarda son bras.
+
+— Je crois que j'ai besoin de toi.
+
+Adam l'aida à se relever.
+
+— Ça, je le savais déjà.
+
+Dante eut un rire qui lui fit mal.
+
+Son frère le soutint.
+
+Cette fois, ils quittèrent les lieux ensemble.
+
+***
+
+Martin et Alex retrouvèrent plusieurs responsables des anciens points de distribution.
+
+Les habitants se réunirent pour décider de ce qu'ils feraient des réserves qui restaient.
+
+Dante refusa de revendiquer l'ensemble des biens de Victor.
+
+Certains avaient été pris à des producteurs et à des familles. D'autres avaient servi à maintenir des distributions dont des centaines de personnes dépendaient encore.
+
+Il proposa que les personnes qui connaissaient les stocks contribuent à organiser leur utilisation avec les représentants des quartiers.
+
+Oscar offrit de remettre en relation les commerçants qui avaient perdu leurs fournisseurs.
+
+Le travail prendrait du temps.
+
+La mort de Victor ne rendait pas les ressources plus abondantes.
+
+Mais les habitants pouvaient désormais décider de ce qu'ils voulaient en faire.
+
+***
+
+Dante retrouva Rowan dans l'ancienne gare.
+
+Son allié avait le bras immobilisé.
+
+— Darius ? demanda Dante.
+
+— Vivant. Désarmé et retenu sous surveillance. On va décider de la suite avec ceux qu'il a fait souffrir.
+
+Dante acquiesça.
+
+Rowan lui demanda ce qu'il était advenu de Victor.
+
+— Il est mort.
+
+Rowan ne répondit pas immédiatement.
+
+— Et maintenant ?
+
+Dante regarda les familles qui traversaient le marché.
+
+— Maintenant, il faut qu'on les aide à vivre.
+
+Rowan sourit.
+
+— Ça, c'est plutôt ton domaine.
+
+Dante rit.
+
+Il se souvenait du jour où ils avaient échangé une poignée de main devant les ateliers industriels.
+
+Ils avaient alors tous les deux essayé de comprendre ce qu'ils pouvaient faire de leurs pouvoirs.
+
+Ils avaient trouvé une partie de la réponse.
+
+Dante lui tendit la main.
+
+Rowan la serra.
+
+***
+
+Quelques jours plus tard, Martin apporta la dernière liste des disparus.
+
+Les vingt-trois personnes manquantes après la destruction du secteur secondaire avaient toutes été retrouvées vivantes.
+
+Les quatre habitants morts lors de l'attaque ne reviendraient pas.
+
+Dante demanda à Judith de conserver leurs noms dans le registre de la communauté.
+
+Il voulait que les bâtiments qu'ils allaient reconstruire ne fassent pas oublier ce qu'ils avaient perdu.
+
+Il regarda les chiffres.
+
+Trois cent dix-huit résidents.
+
+Il n'avait pas encore construit la ville dont il rêvait.
+
+Mais Victor ne pouvait plus leur demander de renoncer à ce rêve.
+
+## Tome 1 — Chapitre 36 : Nous sommes encore là
+
+Près de huit mois s'étaient écoulés depuis le début de l'effondrement.
+
+Dante traversa la place de la petite ville avec un panier à la main.
+
+Oscar lui avait demandé de goûter un produit que l'un de ses nouveaux fournisseurs venait de lui apporter. Dante avait accepté, avant de découvrir que plusieurs habitants l'attendaient déjà devant les étals.
+
+— Il faut que tu voies ça, lui dit Martin.
+
+Il lui présenta une nouvelle liste de commandes.
+
+Dante rit.
+
+— Tu n'as pas besoin de mon accord pour tout ça.
+
+— Je sais. C'est pour te montrer.
+
+Les ateliers de la rivière fournissaient désormais du matériel à plusieurs communautés. Soren et Mila avaient développé de nouvelles capacités de production. Leon supervisait les réparations les plus importantes.
+
+Elias avait repris les plans des logements à plusieurs reprises. Le périmètre de la ville s'était étendu à mesure que les habitants acceptaient de remettre en service de nouveaux bâtiments.
+
+Ils avaient également créé de nouveaux espaces de culture avec l'aide des agriculteurs.
+
+La ville n'était pas entièrement autonome.
+
+Certains produits restaient rares. Les installations énergétiques ne permettaient pas encore de faire fonctionner tous les équipements en permanence. Plusieurs familles vivaient dans des logements qu'il fallait encore améliorer.
+
+Mais les enfants allaient à l'école.
+
+Des commerces avaient rouvert.
+
+Des personnes qui avaient passé des mois à attendre de la nourriture devant les points de distribution de Victor pouvaient désormais reprendre leur activité.
+
+Martin lui tendit le registre.
+
+— Mille cent cinquante résidents confirmés.
+
+Dante s'arrêta.
+
+— Combien dans la ville ?
+
+— Mille quarante. Cent dix au refuge principal.
+
+Le reste de leur réseau réunissait des communautés indépendantes, dont celles de Rowan et les exploitations agricoles partenaires. Leurs habitants n'étaient pas comptés parmi ceux de Dante.
+
+Il parcourut les pages.
+
+Huit cent trente-deux nouvelles personnes avaient choisi de les rejoindre au cours des derniers mois, notamment des familles venues des anciens territoires de Victor et des communautés qui cherchaient un endroit où recommencer à vivre.
+
+Certaines avaient préféré rester dans leurs propres quartiers. Dante entretenait avec elles des relations commerciales.
+
+Il n'avait pas besoin de les intégrer toutes pour continuer à se développer.
+
+***
+
+La croissance de sa communauté lui avait rapporté quarante et un mille six cents crédits.
+
+Une grande partie avait déjà été investie dans les infrastructures.
+
+Trois portails supplémentaires reliaient désormais des implantations distinctes à leur réseau : une communauté agricole, un quartier commerçant indépendant et la seconde base de Rowan, avec l'accord de chacun de leurs responsables.
+
+Avec les quatre cadres déjà opérationnels, ils disposaient de sept portails.
+
+Dante avait également consacré dix-huit mille crédits, au fil des travaux, à renforcer les ouvrages, étendre les installations de purification, améliorer les équipements énergétiques et soutenir la production et les soins.
+
+Il ne pouvait pas transformer toute une ville en un seul geste.
+
+Les équipes d'Elias avaient dû préparer les matériaux, examiner les bâtiments et organiser les interventions.
+
+Il leur restait encore beaucoup à faire.
+
+Dante consulta son solde.
+
+[Vingt-deux mille six cents CR disponibles.]
+
+Il referma l'interface.
+
+Il aurait pu acheter de nouvelles compétences dès maintenant.
+
+Mais Nathan souhaitait lui présenter un projet destiné à améliorer la protection de la ville. Adam avait également préparé une liste de besoins médicaux.
+
+Il décida de conserver une partie de ses crédits pour eux.
+
+***
+
+Nathan l'attendait près du centre d'entraînement.
+
+La ville disposait désormais de quatre-vingt-six volontaires pour la défense et l'intervention, dont cinquante-quatre opérationnels. Les équipes travaillaient à différents endroits du territoire et n'avaient plus besoin de se réunir chaque fois que Nathan devait donner une indication.
+
+Owen et Iris assumaient leurs propres responsabilités.
+
+Felix avait retrouvé une grande partie de ses capacités physiques.
+
+Liam participait de nouveau à plusieurs activités de défense, tandis que d'autres habitants préféraient contribuer au soutien.
+
+Rowan était venu avec Silas et Kira.
+
+Les deux groupes continuaient à s'entraîner ensemble.
+
+— Tu as encore réussi à le faire tomber ? demanda Dante à Silas.
+
+Owen protesta.
+
+— Il ne faut pas l'écouter !
+
+Silas éclata de rire.
+
+Rowan les laissa discuter.
+
+Il parla à Dante de sa seconde base. Les travaux avançaient grâce aux matériaux qu'ils obtenaient auprès des ateliers.
+
+Ses soldats continuaient à éveiller leurs classes et à développer de nouvelles capacités.
+
+Darius, lui, restait retenu sous surveillance dans une installation placée sous la responsabilité de Rowan. Les personnes qu'il avait détenues avaient pu faire entendre leurs témoignages. Rowan refusait de minimiser le danger qu'il représentait encore.
+
+Dante ne lui demanda pas de l'intégrer à sa communauté.
+
+Ils avaient tous les deux conservé leurs propres objectifs.
+
+— J'ai trouvé d'autres communautés qui pourraient avoir besoin de vos ateliers, dit Rowan.
+
+Dante sourit.
+
+— Parle-en à Martin.
+
+— C'est ce qu'il m'a dit la dernière fois.
+
+Ils rirent.
+
+***
+
+Le centre médical portait désormais le nom de Cécile.
+
+Adam avait demandé à Judith si les habitants seraient d'accord.
+
+Elle avait accepté.
+
+Dans le bâtiment, des soignants accueillaient des patients venus de la ville et des communautés partenaires. Leona et Oliver avaient rejoint le réseau médical, sans abandonner leur quartier d'origine.
+
+Erin coordonnait une partie de l'accueil et aidait à identifier les patients qui nécessitaient un examen plus approfondi.
+
+Les compétences surnaturelles d'Adam facilitaient certains soins. Elles ne remplaçaient ni les connaissances des autres professionnels ni les équipements indispensables.
+
+Dante le retrouva dans une salle où plusieurs personnes lui posaient des questions.
+
+Adam termina sa conversation avant de le rejoindre.
+
+— Tu as besoin de quelque chose ?
+
+— Non.
+
+Adam le regarda avec surprise.
+
+— Alors qu'est-ce que tu fais ici ?
+
+— Je viens te chercher.
+
+Il lui montra le panier.
+
+— Oscar nous a donné de quoi manger.
+
+Adam sourit.
+
+— Attends deux minutes.
+
+Dante s'assit près de la fenêtre.
+
+Sur la place, Judith accompagnait un groupe d'enfants. Il reconnut Lina parmi eux.
+
+Une femme s'approcha de l'école avec deux enfants. Dante reconnut Sonia. Elle lui avait expliqué quelques semaines auparavant qu'Oscar avait retrouvé une personne qui avait vu son mari dans une communauté éloignée. Ils avaient pu reprendre contact, puis se retrouver.
+
+Toutes les familles n'avaient pas eu cette chance.
+
+Sur un mur du centre médical, une plaque rappelait les noms des habitants qui avaient perdu la vie lors des attaques.
+
+Dante s'arrêta devant celui de Cécile.
+
+Il pensa à Gabriel et à Noraine.
+
+La ville existait aussi grâce à des personnes qui ne pourraient jamais la voir telle qu'elle était devenue.
+
+***
+
+Adam le rejoignit enfin.
+
+Ils quittèrent le centre médical et remontèrent jusqu'à un bâtiment dont Elias avait achevé les travaux quelques jours auparavant.
+
+Dante lui avait demandé d'y aménager deux logements voisins.
+
+Adam découvrit la pièce principale.
+
+Une table, quelques chaises et une fenêtre donnant sur la rivière.
+
+— C'est pour qui ?
+
+— Pour nous.
+
+Adam regarda son frère.
+
+— Tu comptes arrêter de dormir dans la grange ?
+
+— C'était pas si mal.
+
+— Si.
+
+Dante éclata de rire.
+
+Il posa le panier sur la table.
+
+Ils ouvrirent les fenêtres et s'assirent.
+
+Au loin, les lumières de plusieurs bâtiments s'allumaient.
+
+Dante se souvenait du dernier soir de sa première vie.
+
+Il s'était cru incapable de protéger Adam. Il avait consacré ses dernières forces à lutter contre l'idée qu'il n'aurait plus jamais l'occasion de terminer ce qu'il avait commencé.
+
+Il n'avait pas su ce qu'était devenu son frère après sa mort.
+
+Aujourd'hui, Adam lui tendait un morceau de pain.
+
+— Ça va ? demanda-t-il.
+
+Dante acquiesça.
+
+— Oui.
+
+Il regarda la rivière.
+
+Il avait longtemps cru qu'il était revenu pour corriger ses erreurs, éviter les mauvaises rencontres et profiter des connaissances qu'il possédait.
+
+Il avait effectivement changé beaucoup de choses.
+
+Mais il ne pouvait plus prévoir ce qui allait arriver.
+
+Ce monde n'était plus celui dont il se souvenait.
+
+Il ne lui appartenait pas davantage qu'autrefois.
+
+Il avait simplement construit, avec d'autres personnes, un endroit où ils pouvaient choisir ce qu'ils voulaient en faire.
+
+Adam leva les yeux.
+
+— Tu crois qu'on a fini ?
+
+Dante sourit.
+
+— Non.
+
+Son frère éclata de rire.
+
+— Je m'en doutais.
+
+Dante regarda les lumières de la ville.
+
+— Mais cette fois, on a le temps.
+
+***
+
+Le lendemain, Oscar lui apporta un message.
+
+Un de ses fournisseurs avait entendu parler d'une communauté située bien au-delà des secteurs avec lesquels ils commerçaient habituellement.
+
+Les habitants évoquaient des installations qu'aucun équipement ordinaire ne semblait pouvoir expliquer.
+
+Oscar ne disposait pas encore d'informations suffisamment fiables pour savoir de quoi il s'agissait.
+
+— Ça pourrait être quelqu'un comme nous, dit-il.
+
+Dante regarda la carte.
+
+Ils n'avaient exploré qu'une petite partie du monde.
+
+Il ignorait combien d'autres détenteurs avaient reçu un système depuis l'effondrement.
+
+Il ignorait également ce qui leur avait donné ces capacités.
+
+Il demanda à Oscar de poursuivre ses échanges et de lui transmettre les nouvelles qu'il obtiendrait.
+
+Puis il referma la carte.
+
+Il n'était pas nécessaire de partir immédiatement.
+
+Adam l'attendait près de l'école.
+
+Dante sortit.
+
+Les enfants traversaient la place. Des marchands ouvraient leurs boutiques. Nathan discutait avec des habitants devant le centre d'entraînement.
+
+Dante leva les yeux vers les bâtiments.
+
+Dans sa première vie, il avait passé des mois à chercher un endroit où il pourrait survivre.
+
+Dans celle-ci, il avait enfin trouvé un endroit où vivre.
+
+***
+
+Fin du tome 1.
