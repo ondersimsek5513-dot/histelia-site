@@ -4,7 +4,7 @@
 
 — Tu entends ça ?
 
-Leon leva la tête. À plusieurs mètres au-dessus de lui, le bras droit du mecha était suspendu à un portique de maintenance.
+Zack leva la tête. À plusieurs mètres au-dessus de lui, le bras droit du mecha était suspendu à un portique de maintenance.
 
 — Quoi ?
 
@@ -12,11 +12,11 @@ Leon leva la tête. À plusieurs mètres au-dessus de lui, le bras droit du mech
 
 Le pilote actionna les commandes depuis son cockpit. Les cinq doigts métalliques se replièrent les uns après les autres. Un petit bruit sec accompagna le mouvement du pouce.
 
-— Encore une fois, demanda Leon.
+— Encore une fois, demanda Zack.
 
 Le pilote soupira, mais obéit.
 
-Leon se pencha sur son écran de diagnostic. Les courbes étaient normales. Il demanda au système de maintenir la pression dans l'articulation, puis passa sa lampe derrière une plaque de protection.
+Zack se pencha sur son écran de diagnostic. Les courbes étaient normales. Il demanda au système de maintenir la pression dans l'articulation, puis passa sa lampe derrière une plaque de protection.
 
 — Voilà. La bague de guidage a bougé.
 
@@ -26,7 +26,7 @@ Leon se pencha sur son écran de diagnostic. Les courbes étaient normales. Il d
 
 — Peut-être.
 
-Leon n'insista pas. Il avait appris que les pilotes oubliaient beaucoup de choses lorsqu'il s'agissait de remplir leurs rapports d'incident.
+Zack n'insista pas. Il avait appris que les pilotes oubliaient beaucoup de choses lorsqu'il s'agissait de remplir leurs rapports d'incident.
 
 Il remplaça la bague, vérifia les fixations et retira son matériel. Cette fois, la main se referma sans bruit.
 
@@ -36,15 +36,15 @@ Le pilote fit pivoter le poignet, satisfait.
 
 — C'est bon. Tu peux descendre de là.
 
-Leon emprunta l'échelle qui longeait la plateforme. Lorsqu'il atteignit le sol, deux autres pilotes venaient de rejoindre leur collègue.
+Zack emprunta l'échelle qui longeait la plateforme. Lorsqu'il atteignit le sol, deux autres pilotes venaient de rejoindre leur collègue.
 
 — C'est lui qui construit un robot dans son garage ? demanda l'un d'eux.
 
-— Un mecha, corrigea Leon en rangeant ses outils.
+— Un mecha, corrigea Zack en rangeant ses outils.
 
 — Ah, pardon. Un mecha.
 
-L'homme regarda la machine que Leon venait de réparer. Ses plaques de blindage immaculées reflétaient les lumières du hangar.
+L'homme regarda la machine que Zack venait de réparer. Ses plaques de blindage immaculées reflétaient les lumières du hangar.
 
 — Tu comptes faire quoi avec le tien ? Monter les courses à l'étage ?
 
@@ -52,13 +52,13 @@ Son collègue éclata de rire.
 
 — Laisse-le rêver. Il en aura peut-être un vrai quand il aura économisé pendant cinquante ans.
 
-Leon referma sa caisse.
+Zack referma sa caisse.
 
 — Si je le construis correctement, je pourrai au moins réparer le mien sans vous attendre.
 
 Le premier pilote haussa les épaules et rejoignit les vestiaires.
 
-Leon resta un instant au pied du portique. Le modèle au-dessus de lui disposait d'un stabilisateur capable de corriger seul les déséquilibres, d'une transmission presque silencieuse et d'un réseau de capteurs dont il connaissait chaque connecteur.
+Zack resta un instant au pied du portique. Le modèle au-dessus de lui disposait d'un stabilisateur capable de corriger seul les déséquilibres, d'une transmission presque silencieuse et d'un réseau de capteurs dont il connaissait chaque connecteur.
 
 Il aurait aimé en prendre les commandes, ne serait-ce que cinq minutes.
 
@@ -74,7 +74,7 @@ Au milieu de cet endroit, entre les caisses de pièces et les câbles roulés à
 
 Un peu plus de quatre mètres de haut. Deux jambes, deux bras, un cockpit logé dans le torse. Le blindage gris de l'épaule gauche provenait d'une machine de chantier ; l'autre avait été découpé dans une plaque industrielle. Aucune des deux pièces n'avait exactement la même forme.
 
-Leon posa sa main sur le pied métallique.
+Zack posa sa main sur le pied métallique.
 
 — Toi, au moins, tu ne te plains pas.
 
@@ -82,7 +82,7 @@ Il avait passé des années à trouver les éléments nécessaires à sa constru
 
 Pourtant, les jambes supportaient le poids de la machine. Les mains pouvaient saisir une charge. Le cockpit répondait aux commandes.
 
-La première fois que son mecha avait fait trois pas sans être retenu par les chaînes du portique, Leon avait oublié de filmer l'essai. Il avait simplement ri, seul au milieu de son atelier.
+La première fois que son mecha avait fait trois pas sans être retenu par les chaînes du portique, Zack avait oublié de filmer l'essai. Il avait simplement ri, seul au milieu de son atelier.
 
 Depuis, il était arrivé à lui faire soulever une caisse de plusieurs centaines de kilos.
 
@@ -92,7 +92,7 @@ Sa batterie actuelle ne tenait guère plus de quelques minutes sous un effort im
 
 Ce soir-là, il devait se rendre dans un dépôt de récupération avant la fermeture. Le responsable lui avait réservé un lot de composants provenant de plusieurs machines mises au rebut.
 
-Leon espérait y trouver un convertisseur de puissance encore utilisable.
+Zack espérait y trouver un convertisseur de puissance encore utilisable.
 
 Il y trouva autre chose.
 
@@ -100,7 +100,7 @@ Il y trouva autre chose.
 
 — Tout ce qui est sur cette palette, pour le prix convenu.
 
-Leon souleva un faisceau de câbles, examina deux moteurs et découvrit au fond d'une caisse un objet enveloppé dans une toile noire.
+Zack souleva un faisceau de câbles, examina deux moteurs et découvrit au fond d'une caisse un objet enveloppé dans une toile noire.
 
 Il défit les liens.
 
@@ -112,13 +112,13 @@ Le responsable se pencha au-dessus de la caisse.
 
 — Aucune idée. C'était avec un lot de matériel non identifié. Tu le veux ou pas ?
 
-Leon tourna l'objet. Une des lignes changea légèrement de couleur sous la lumière du hangar.
+Zack tourna l'objet. Une des lignes changea légèrement de couleur sous la lumière du hangar.
 
 — Il fonctionne ?
 
 — Si je le savais, je te le vendrais plus cher.
 
-Leon sourit.
+Zack sourit.
 
 Il emporta la caisse.
 
@@ -128,7 +128,7 @@ Il effectua quelques mesures sans parvenir à obtenir de résultat stable.
 
 Puis, lorsqu'il posa son capteur directement contre l'une des lignes argentées, l'écran indiqua une valeur.
 
-Leon fronça les sourcils.
+Zack fronça les sourcils.
 
 La valeur disparut, revint, puis augmenta.
 
@@ -154,7 +154,7 @@ Il vérifia de nouveau ses protections.
 
 ***
 
-Leon monta dans le cockpit. Le siège était étroit, le tableau de bord composé de plusieurs écrans de récupération et les commandes présentaient des traces d'usure.
+Zack monta dans le cockpit. Le siège était étroit, le tableau de bord composé de plusieurs écrans de récupération et les commandes présentaient des traces d'usure.
 
 Il boucla sa ceinture et activa l'alimentation auxiliaire.
 
@@ -168,7 +168,7 @@ Il augmenta légèrement la demande.
 
 Le voyant de puissance passa au vert.
 
-Leon se redressa.
+Zack se redressa.
 
 Le noyau répondait.
 
@@ -182,7 +182,7 @@ Tous les écrans s'éteignirent.
 
 Une seconde plus tard, ils se rallumèrent simultanément. Les chiffres défilaient à une vitesse qu'il n'avait jamais observée.
 
-Leon actionna la coupure de sécurité.
+Zack actionna la coupure de sécurité.
 
 Rien ne changea.
 
@@ -196,7 +196,7 @@ Il tenta de détacher sa ceinture.
 
 Le mecha se mit à vibrer.
 
-À travers la vitre, Leon vit les murs de l'atelier se déformer. Le portique, l'établi, les armoires métalliques semblaient s'éloigner tout en restant à leur place.
+À travers la vitre, Zack vit les murs de l'atelier se déformer. Le portique, l'établi, les armoires métalliques semblaient s'éloigner tout en restant à leur place.
 
 Il voulut crier.
 
@@ -208,7 +208,7 @@ Puis il ne vit plus rien.
 
 Un oiseau chantait.
 
-Leon ouvrit les yeux.
+Zack ouvrit les yeux.
 
 Il lui fallut quelques secondes pour comprendre qu'il était encore assis dans son cockpit. Sa ceinture le maintenait contre le siège. Une douleur sourde lui traversait le crâne.
 
@@ -228,7 +228,7 @@ Il approcha son visage de la vitre.
 
 Des troncs immenses s'élevaient autour du mecha. Des racines recouvertes de mousse traversaient le sol. La lumière du soleil filtrait entre les feuilles.
 
-Leon cligna des yeux.
+Zack cligna des yeux.
 
 Il n'avait jamais vu une forêt aussi dense.
 
@@ -248,7 +248,7 @@ L'indicateur de la batterie principale était presque vide. Pourtant, une second
 
 Le noyau.
 
-Leon porta la main à sa poitrine. La chaleur de tout à l'heure avait disparu, mais une étrange sensation demeurait au bout de ses doigts.
+Zack porta la main à sa poitrine. La chaleur de tout à l'heure avait disparu, mais une étrange sensation demeurait au bout de ses doigts.
 
 Un craquement retentit derrière la machine.
 
@@ -260,11 +260,11 @@ Au premier instant, il crut voir un homme. Un homme anormalement grand.
 
 Puis la silhouette écarta une branche épaisse d'un simple revers de la main.
 
-Elle avait la peau verte, des épaules énormes et deux défenses qui dépassaient de sa mâchoire. Des peaux de bêtes couvraient une partie de son corps. Dans sa main droite, elle tenait une massue presque aussi longue que Leon était grand.
+Elle avait la peau verte, des épaules énormes et deux défenses qui dépassaient de sa mâchoire. Des peaux de bêtes couvraient une partie de son corps. Dans sa main droite, elle tenait une massue presque aussi longue que Zack était grand.
 
 La créature s'arrêta en apercevant le mecha.
 
-Leon ne bougea pas.
+Zack ne bougea pas.
 
 Il avait entretenu des machines de guerre. Il avait même rêvé de piloter un modèle de combat.
 
@@ -272,7 +272,7 @@ Mais la sienne n'avait jamais été conçue pour affronter quoi que ce soit. Ell
 
 La créature poussa un rugissement et souleva sa massue.
 
-Leon agrippa les commandes.
+Zack agrippa les commandes.
 
 — Évidemment. Fallait que ça arrive au premier essai.
 
@@ -282,7 +282,7 @@ La créature chargea.
 
 ## Tome 1 — Chapitre 2 : Un monde alimenté par la magie
 
-Leon tira le levier de droite.
+Zack tira le levier de droite.
 
 Son mecha pivota trop lentement.
 
@@ -292,7 +292,7 @@ La massue s'abattit sur son épaule gauche avec un fracas assourdissant. Le choc
 
 La plaque de protection de l'épaule s'était enfoncée. Un des supports avait cédé.
 
-Leon fixa la créature à travers la vitre. Elle venait de déformer une pièce de métal épaisse avec une arme qui ressemblait davantage à un tronc d'arbre qu'à un équipement militaire.
+Zack fixa la créature à travers la vitre. Elle venait de déformer une pièce de métal épaisse avec une arme qui ressemblait davantage à un tronc d'arbre qu'à un équipement militaire.
 
 Il connaissait le poids de cette plaque. Il l'avait portée à deux avec un collègue avant de l'installer.
 
@@ -300,23 +300,23 @@ Cette chose l'avait pliée d'un seul coup.
 
 Le monstre leva de nouveau son arme.
 
-Leon fit reculer sa machine. La massue s'écrasa là où se trouvait son pied une seconde auparavant, soulevant une gerbe de terre et de feuilles.
+Zack fit reculer sa machine. La massue s'écrasa là où se trouvait son pied une seconde auparavant, soulevant une gerbe de terre et de feuilles.
 
 Il tenta de riposter d'un coup de poing.
 
 Trop haut.
 
-La créature se pencha et frappa le flanc du mecha. Cette fois, le blindage résista, mais le bras de Leon heurta le bord de son siège. Sur l'écran de diagnostic, plusieurs valeurs passèrent à l'orange.
+La créature se pencha et frappa le flanc du mecha. Cette fois, le blindage résista, mais le bras de Zack heurta le bord de son siège. Sur l'écran de diagnostic, plusieurs valeurs passèrent à l'orange.
 
 Il comprit pourquoi les pilotes du centre de maintenance passaient autant de temps dans les simulateurs.
 
 Faire marcher une machine au milieu d'un atelier et se battre avec elle étaient deux choses très différentes.
 
-Le monstre tournait déjà autour de lui. Il était moins grand que le mecha, mais considérablement plus vif. Ses pieds nus trouvaient leurs appuis entre les racines avec une facilité que les jambes métalliques de Leon ne pouvaient pas reproduire.
+Le monstre tournait déjà autour de lui. Il était moins grand que le mecha, mais considérablement plus vif. Ses pieds nus trouvaient leurs appuis entre les racines avec une facilité que les jambes métalliques de Zack ne pouvaient pas reproduire.
 
 La créature chargea de nouveau.
 
-Cette fois, Leon ne chercha pas à l'atteindre avec son poing. Il avança le bras droit et referma sa main sur le manche de la massue.
+Cette fois, Zack ne chercha pas à l'atteindre avec son poing. Il avança le bras droit et referma sa main sur le manche de la massue.
 
 Il sourit.
 
@@ -326,7 +326,7 @@ Il tira.
 
 Le monstre tira dans l'autre sens.
 
-Le sourire de Leon disparut.
+Le sourire de Zack disparut.
 
 Sur le tableau de bord, l'indicateur d'effort du bras grimpa jusqu'à sa limite. Le mecha glissa sur le sol humide.
 
@@ -338,37 +338,37 @@ Il aurait voulu augmenter la puissance. L'écran lui rappela que la réserve inc
 
 Il ne pouvait pas gagner une épreuve de force interminable.
 
-Leon regarda les pieds du monstre, puis le terrain derrière lui. Une énorme racine sortait de terre à quelques mètres de là.
+Zack regarda les pieds du monstre, puis le terrain derrière lui. Une énorme racine sortait de terre à quelques mètres de là.
 
 Il cessa de tirer.
 
-L'adversaire, surpris par l'absence de résistance, ramena brutalement la massue contre lui. Leon avança en même temps et le repoussa de tout le poids de son mecha.
+L'adversaire, surpris par l'absence de résistance, ramena brutalement la massue contre lui. Zack avança en même temps et le repoussa de tout le poids de son mecha.
 
 La créature trébucha contre la racine.
 
 Elle ne tomba pas immédiatement. Elle planta un pied dans la terre, tenta de retrouver son équilibre et poussa un rugissement.
 
-Leon appuya une seconde fois.
+Zack appuya une seconde fois.
 
 Cette fois, elle bascula.
 
 La massue lui échappa des mains.
 
-Leon la ramassa avant même que le monstre ait fini de se relever. Le manche était grossier, mais les doigts de sa machine pouvaient le saisir.
+Zack la ramassa avant même que le monstre ait fini de se relever. Le manche était grossier, mais les doigts de sa machine pouvaient le saisir.
 
 La créature le regarda.
 
-Leon regarda la massue.
+Zack regarda la massue.
 
 — On va essayer autrement.
 
-Le monstre se jeta sur lui. Leon fit un pas de côté, beaucoup moins élégant qu'il ne l'aurait souhaité, et abattit l'arme.
+Le monstre se jeta sur lui. Zack fit un pas de côté, beaucoup moins élégant qu'il ne l'aurait souhaité, et abattit l'arme.
 
 Le choc traversa toute la structure du mecha.
 
 La créature s'effondra.
 
-Leon resta immobile, la massue serrée dans la main droite. Il attendit un mouvement, un grognement, n'importe quel signe annonçant une nouvelle attaque.
+Zack resta immobile, la massue serrée dans la main droite. Il attendit un mouvement, un grognement, n'importe quel signe annonçant une nouvelle attaque.
 
 Rien.
 
@@ -388,7 +388,7 @@ La créature était bien réelle. Il pouvait voir les coutures rudimentaires des
 
 Ce n'était ni un hologramme ni une machine.
 
-Leon leva les yeux vers les arbres.
+Zack leva les yeux vers les arbres.
 
 Pour la première fois, il se demanda s'il était encore sur sa planète.
 
@@ -408,7 +408,7 @@ Il découvrit d'abord des insectes aux ailes translucides, puis une sorte de li�
 
 Le lièvre disparut dans les fougères.
 
-Leon n'essaya pas de le suivre.
+Zack n'essaya pas de le suivre.
 
 Il avançait depuis un moment lorsqu'il entendit un cri.
 
@@ -420,7 +420,7 @@ Il immobilisa sa machine.
 
 Il comprit les mots malgré un accent qu'il ne reconnaissait pas. Cette constatation aurait mérité réflexion si un deuxième cri, plus aigu, n'avait pas immédiatement suivi le premier.
 
-Leon écarta les branches devant lui.
+Zack écarta les branches devant lui.
 
 En contrebas, un chemin de terre traversait la forêt. Une charrette était immobilisée au milieu. Une roue s'était enfoncée dans l'ornière et l'animal qui la tirait s'agitait, retenu par son harnais.
 
@@ -432,7 +432,7 @@ L'une portait un couteau rouillé. Une autre agitait une lance de bois.
 
 L'homme frappa dans le vide pour les tenir à distance. Deux des créatures contournèrent la charrette.
 
-Leon jeta un coup d'œil à son indicateur d'énergie.
+Zack jeta un coup d'œil à son indicateur d'énergie.
 
 Il ignorait combien de temps sa machine pourrait encore marcher.
 
@@ -450,27 +450,27 @@ Elle poussa un cri strident.
 
 Les cinq autres se retournèrent.
 
-Leon brandit la massue qu'il venait de récupérer. Le premier gobelin lui lança sa petite lance. Celle-ci rebondit contre le blindage du torse.
+Zack brandit la massue qu'il venait de récupérer. Le premier gobelin lui lança sa petite lance. Celle-ci rebondit contre le blindage du torse.
 
 Il y eut un bref silence.
 
 Le gobelin recula.
 
-Leon frappa le sol devant les monstres. La terre jaillit autour de la massue. Deux créatures prirent aussitôt la fuite, tandis que les autres se dispersaient.
+Zack frappa le sol devant les monstres. La terre jaillit autour de la massue. Deux créatures prirent aussitôt la fuite, tandis que les autres se dispersaient.
 
 L'une tenta de se glisser derrière la jambe métallique du mecha pour atteindre les enfants.
 
-Leon déplaça son pied, lui barrant le passage. Il la repoussa d'un mouvement de la massue, puis s'interposa entre la famille et les créatures restantes.
+Zack déplaça son pied, lui barrant le passage. Il la repoussa d'un mouvement de la massue, puis s'interposa entre la famille et les créatures restantes.
 
 Celles-ci n'insistèrent pas.
 
 En quelques secondes, elles disparurent dans les bois.
 
-Leon baissa son arme.
+Zack baissa son arme.
 
 L'homme à la hache n'avait pas bougé.
 
-— Ça va ? demanda Leon.
+— Ça va ? demanda Zack.
 
 Sa voix, relayée par le haut-parleur du mecha, résonna dans la clairière.
 
@@ -480,7 +480,7 @@ La femme sursauta. L'homme lâcha presque sa hache.
 
 — Oui. Je parle.
 
-Leon comprit que la situation ne s'arrangerait pas tant qu'il resterait dans le cockpit. Il posa la massue au sol, coupa les moteurs principaux et ouvrit la trappe.
+Zack comprit que la situation ne s'arrangerait pas tant qu'il resterait dans le cockpit. Il posa la massue au sol, coupa les moteurs principaux et ouvrit la trappe.
 
 Il descendit par l'échelle.
 
@@ -506,13 +506,13 @@ L'homme abaissa enfin sa hache.
 
 Le mot ne sembla rien lui évoquer.
 
-— Un artisan, précisa Leon.
+— Un artisan, précisa Zack.
 
 La femme se pencha pour vérifier les bras de ses enfants, puis regarda la forêt.
 
 — Nous devrions partir avant qu'ils reviennent.
 
-Leon acquiesça. Il s'approcha de la charrette. La roue était intacte, mais profondément enfoncée dans la boue.
+Zack acquiesça. Il s'approcha de la charrette. La roue était intacte, mais profondément enfoncée dans la boue.
 
 Il remonta dans le cockpit, remit les moteurs en service et souleva l'arrière de la charrette juste assez pour que l'homme puisse placer des pierres sous la roue.
 
@@ -520,13 +520,13 @@ Le véhicule retrouva son équilibre.
 
 — Vous faites ça avec de la magie ? demanda le garçon.
 
-Leon regarda sa machine.
+Zack regarda sa machine.
 
 — C'est une longue histoire.
 
 L'homme se présenta sous le nom de Bram. Sa famille revenait d'une visite chez des parents. Leur village se trouvait à moins d'une heure de marche.
 
-Lorsque Leon lui expliqua qu'il était perdu et cherchait un endroit où passer la nuit, Bram lui proposa de les accompagner.
+Lorsque Zack lui expliqua qu'il était perdu et cherchait un endroit où passer la nuit, Bram lui proposa de les accompagner.
 
 — Nous n'avons pas une grande maison, mais nous trouverons bien une place pour vous.
 
@@ -534,7 +534,7 @@ Il leva les yeux vers le mecha.
 
 — Pour lui, en revanche…
 
-Leon eut un rire nerveux.
+Zack eut un rire nerveux.
 
 — Il dormira dehors.
 
@@ -542,7 +542,7 @@ Leon eut un rire nerveux.
 
 Le village était entouré d'une palissade de bois. Des champs s'étendaient à proximité des habitations, et un ruisseau passait le long d'un petit moulin.
 
-Leon n'aperçut ni véhicule motorisé ni câble électrique.
+Zack n'aperçut ni véhicule motorisé ni câble électrique.
 
 Il aperçut, en revanche, une dizaine de personnes qui couraient vers les portes du village.
 
@@ -556,7 +556,7 @@ Bram descendit de sa charrette et agita les bras.
 
 La nouvelle se répandit rapidement. Les villageois s'approchèrent avec prudence, certains munis de fourches, d'autres tenant leurs enfants par la main.
 
-Leon immobilisa le mecha à l'extérieur de la palissade.
+Zack immobilisa le mecha à l'extérieur de la palissade.
 
 L'indicateur énergétique clignotait.
 
@@ -580,13 +580,13 @@ La vieille femme plissa les yeux.
 
 — Ça doit être une classe étrangère.
 
-Bram intervint avant que Leon ait à improviser une explication.
+Bram intervint avant que Zack ait à improviser une explication.
 
 Il avait raconté l'attaque des gobelins. Lorsqu'il mentionna la grande massue, un homme près de la porte s'avança pour l'examiner.
 
 — C'est une arme de haut-orc.
 
-Leon se tourna vers lui.
+Zack se tourna vers lui.
 
 — Un haut-orc ?
 
@@ -598,7 +598,7 @@ Les conversations s'interrompirent un instant.
 
 — Tout seul ?
 
-Leon montra l'épaule déformée de sa machine.
+Zack montra l'épaule déformée de sa machine.
 
 — Disons qu'il ne s'est pas laissé faire.
 
@@ -608,7 +608,7 @@ L'homme secoua la tête.
 
 Un peu plus tard, Bram lui montra le petit bâtiment qui servait de relais à la guilde locale. Les aventuriers venaient y chercher des contrats : récoltes de plantes, escortes, élimination de monstres ou travaux que les villageois ne pouvaient pas accomplir eux-mêmes.
 
-Leon retint surtout une chose : les missions étaient rémunérées.
+Zack retint surtout une chose : les missions étaient rémunérées.
 
 S'il devait rester ici, il lui faudrait trouver un moyen de gagner sa vie.
 
@@ -616,13 +616,13 @@ Pour l'instant, cependant, il n'avait qu'une machine immobilisée et une poigné
 
 ***
 
-Le repas fut simple : du pain, une soupe épaisse et des légumes cuits. Leon n'avait jamais autant apprécié un bol de soupe.
+Le repas fut simple : du pain, une soupe épaisse et des légumes cuits. Zack n'avait jamais autant apprécié un bol de soupe.
 
 Les enfants lui posèrent des questions sur son géant de métal. Il tenta de leur expliquer le principe d'un moteur, abandonna au bout de trois phrases et se contenta de dire que sa machine utilisait une énergie stockée pour bouger.
 
 — Comme un golem, alors, dit le garçon.
 
-Leon renonça à le contredire.
+Zack renonça à le contredire.
 
 La nuit tomba rapidement. La mère des enfants, Mira, posa sur la table une petite lampe de métal.
 
@@ -630,7 +630,7 @@ Elle tourna une molette.
 
 Une lumière douce éclaira la pièce.
 
-Leon s'arrêta de manger.
+Zack s'arrêta de manger.
 
 — Vous avez de l'électricité ?
 
@@ -646,7 +646,7 @@ Mira lui tendit l'objet.
 
 — Il faudra bientôt changer le cristal. Celui-là commence à faiblir.
 
-Leon ouvrit le logement de la pierre avec précaution.
+Zack ouvrit le logement de la pierre avec précaution.
 
 — Qu'est-ce qu'il contient ?
 
@@ -654,17 +654,17 @@ Leon ouvrit le logement de la pierre avec précaution.
 
 Elle le regarda comme s'il venait de lui demander pourquoi l'eau était humide.
 
-Leon fit tourner le cristal entre ses doigts. Il pensa aux lignes lumineuses du noyau et à cette seconde réserve apparue sur ses instruments.
+Zack fit tourner le cristal entre ses doigts. Il pensa aux lignes lumineuses du noyau et à cette seconde réserve apparue sur ses instruments.
 
 — Vous en avez d'autres ?
 
-Bram lui apporta un petit sachet contenant deux cristaux de rechange. Leon lui demanda la permission d'en emprunter un pour une expérience.
+Bram lui apporta un petit sachet contenant deux cristaux de rechange. Zack lui demanda la permission d'en emprunter un pour une expérience.
 
 Il retourna aussitôt auprès du mecha.
 
 La nuit était fraîche. Deux villageois montaient la garde près de la palissade. Ils l'observèrent escalader sa machine avec sa pierre bleue et sa sacoche d'outils.
 
-Leon accéda au compartiment du noyau depuis le cockpit. Il brancha son appareil de mesure et approcha le cristal.
+Zack accéda au compartiment du noyau depuis le cockpit. Il brancha son appareil de mesure et approcha le cristal.
 
 Les lignes argentées du noyau s'illuminèrent.
 
@@ -684,7 +684,7 @@ Sur l'écran, la valeur se stabilisa.
 
 Le gain était minime. Il aurait probablement suffi à faire bouger un bras pendant quelques secondes, rien de plus.
 
-Leon contempla la pierre désormais terne.
+Zack contempla la pierre désormais terne.
 
 Il se mit à rire.
 
@@ -702,7 +702,7 @@ Le lendemain matin, Bram lui indiqua la forge.
 
 Le bruit du marteau s'entendait depuis l'autre extrémité de la rue. Un homme massif, aux cheveux grisonnants et aux avant-bras couverts de petites brûlures anciennes, travaillait devant une enclume.
 
-— Doran ? demanda Leon.
+— Doran ? demanda Zack.
 
 L'homme posa son marteau.
 
@@ -712,7 +712,7 @@ L'homme posa son marteau.
 
 — J'ai vu ton épaule. Tu as de la chance que le choc n'ait pas arraché le bras.
 
-Leon sourit.
+Zack sourit.
 
 — C'est justement pour ça que je viens.
 
@@ -720,7 +720,7 @@ Doran abandonna son ouvrage et l'accompagna jusqu'à la machine. Il examina les 
 
 — Comment tu fais bouger ça ?
 
-Leon lui montra une articulation et expliqua le rôle du moteur.
+Zack lui montra une articulation et expliqua le rôle du moteur.
 
 Doran écouta attentivement, puis lui demanda de retirer une protection pour voir la pièce intérieure.
 
@@ -740,11 +740,11 @@ Doran se releva.
 
 Il retourna chercher une chute de métal dans son atelier. Elle avait une teinte légèrement bleutée.
 
-Il la posa sur le sol et invita Leon à essayer de la rayer avec l'un de ses outils.
+Il la posa sur le sol et invita Zack à essayer de la rayer avec l'un de ses outils.
 
 La lime glissa sur la surface.
 
-Leon examina le morceau.
+Zack examina le morceau.
 
 — Qu'est-ce que c'est ?
 
@@ -760,7 +760,7 @@ Doran étudia la fixation, puis la pièce elle-même.
 
 — Dans ce cas, il faudra réduire la matière ici. Et déplacer les attaches.
 
-Leon prit un morceau de charbon et dessina une forme sur une planche.
+Zack prit un morceau de charbon et dessina une forme sur une planche.
 
 Doran se pencha au-dessus du dessin.
 
@@ -770,7 +770,7 @@ Doran se pencha au-dessus du dessin.
 
 Ils recommencèrent le dessin.
 
-Puis ils discutèrent de la massue du haut-orc. Doran remarqua qu'elle contenait des inclusions métalliques forgées autour de sa tête. Leon lui montra comment le manche glissait dans les doigts de sa machine lorsqu'il frappait.
+Puis ils discutèrent de la massue du haut-orc. Doran remarqua qu'elle contenait des inclusions métalliques forgées autour de sa tête. Zack lui montra comment le manche glissait dans les doigts de sa machine lorsqu'il frappait.
 
 Ils imaginèrent une poignée renforcée, adaptée à la main du mecha, et un appui qui empêcherait l'arme de tourner à chaque impact.
 
@@ -780,7 +780,7 @@ Doran n'avait toujours pas repris son travail de la matinée.
 
 — Je peux te remettre cette épaule en état, dit-il finalement. Et modifier ta massue. Pour le reste, il faudra que je voie ce que tu as comme pièces.
 
-Leon lui expliqua qu'il n'avait pas d'argent de ce monde.
+Zack lui expliqua qu'il n'avait pas d'argent de ce monde.
 
 Le forgeron regarda la machine, puis ses outils.
 
@@ -790,9 +790,9 @@ Le forgeron regarda la machine, puis ses outils.
 
 Ils se serrèrent la main.
 
-L'après-midi, Leon démonta les fixations endommagées pendant que Doran préparait les premières pièces. À la tombée du jour, le bras gauche n'était pas encore entièrement réparé, mais la plaque déformée avait été retirée et les nouveaux supports étaient prêts.
+L'après-midi, Zack démonta les fixations endommagées pendant que Doran préparait les premières pièces. À la tombée du jour, le bras gauche n'était pas encore entièrement réparé, mais la plaque déformée avait été retirée et les nouveaux supports étaient prêts.
 
-Leon avait appris davantage en une journée sur les métaux de ce monde qu'il ne l'aurait imaginé.
+Zack avait appris davantage en une journée sur les métaux de ce monde qu'il ne l'aurait imaginé.
 
 Il avait aussi appris le prix des cristaux.
 
@@ -802,7 +802,7 @@ Et sa machine en consommerait beaucoup.
 
 Doran lui conseilla de se renseigner auprès de la guilde. Certaines missions permettaient de récolter directement des cristaux. D'autres rapportaient assez d'argent pour en acheter.
 
-Leon regarda son mecha, immobile à côté de la forge.
+Zack regarda son mecha, immobile à côté de la forge.
 
 Il pouvait réparer sa machine. Il pouvait la recharger. Il pouvait même, avec un peu de travail, l'améliorer grâce à des matériaux inconnus dans son ancien monde.
 
@@ -814,8 +814,490 @@ Doran éclata de rire.
 
 — La plupart n'en ont jamais vu un de leur vie !
 
-Leon rangea sa lime et leva les yeux vers le bâtiment de la guilde.
+Zack rangea sa lime et leva les yeux vers le bâtiment de la guilde.
 
 Demain, il lui faudrait partir en mission.
 
 À pied.
+
+## Tome 1 — Chapitre 3 : Un aventurier peu ordinaire
+
+— Profession précédente ?
+
+— Mécanicien.
+
+La femme derrière le comptoir suspendit sa plume.
+
+— Et ça consiste en quoi ?
+
+Zack regarda par la fenêtre. La tête de son mecha dépassait du toit de la forge, de l'autre côté de la rue.
+
+— À réparer ce genre de choses.
+
+La femme suivit son regard.
+
+— Ah. Vous êtes le propriétaire du géant.
+
+— Zack. Enchanté.
+
+Elle s'appelait Nell et dirigeait le petit relais de la guilde. Son bureau était encombré de registres, de cartes et de contrats. Derrière elle, un panneau de bois portait une dizaine de feuilles fixées par des clous.
+
+— Avez-vous déjà été inscrit dans une autre guilde ?
+
+— Non.
+
+— Formation au combat ?
+
+— Aucune.
+
+— Classe ?
+
+— Aucune idée.
+
+Nell leva les yeux.
+
+— Pourtant, on m'a dit que vous aviez vaincu un haut-orc.
+
+— Avec ma machine.
+
+Elle nota quelque chose.
+
+— Nous ne pouvons pas vous attribuer un rang élevé sur la foi d'un témoignage, même si plusieurs villageois confirment votre histoire. Vous commencerez au rang F. Les contrats sont classés de F à S, mais vous ne verrez probablement jamais ces derniers ici.
+
+Elle sortit d'un tiroir une sphère de verre posée sur un socle de bois.
+
+— Posez la main dessus.
+
+Zack obéit.
+
+Une lueur bleue apparut au centre de la sphère, puis s'étendit jusqu'à former un cercle autour de sa paume.
+
+— Vous avez du mana, constata Nell. Une réserve assez correcte pour un débutant.
+
+— Moi ?
+
+— Vous voyez quelqu'un d'autre toucher la sphère ?
+
+Zack retira sa main. Il repensa à la chaleur qui avait traversé son corps lors de l'activation du noyau.
+
+Cette énergie n'avait donc pas seulement alimenté sa machine.
+
+— Comment on s'en sert ?
+
+— Ça dépend des compétences que vous développez. Les classes donnent accès à certaines aptitudes, mais vous pouvez en acquérir avant d'en obtenir une.
+
+Elle lui présenta ensuite une plaque de cuivre gravée de runes, destinée à enregistrer son statut d'aventurier. Lorsqu'il la prit, des caractères lumineux apparurent devant ses yeux.
+
+Il recula d'un pas.
+
+**Zack**
+
+**Rang d'aventurier : F**
+
+**Classe : aucune**
+
+**Compétences : aucune**
+
+Zack passa une main devant les caractères. Elle les traversa.
+
+— Vous voyez ça aussi ?
+
+— Non. Votre statut vous appartient. La guilde ne peut consulter que les informations que vous acceptez de lui communiquer.
+
+Il regarda alternativement la plaque et les lignes suspendues dans le vide.
+
+Dans son ancien monde, une entreprise aurait dépensé une fortune pour commercialiser une interface de ce genre.
+
+Ici, on lui en distribuait une à l'inscription.
+
+— On peut revenir en arrière ? demanda-t-il.
+
+— Revenir où ?
+
+— Laissez tomber.
+
+Nell lui tendit trois contrats accessibles aux débutants. Zack choisit celui qui promettait une récompense pour la récolte de cristaux dans une petite grotte au nord du village.
+
+Il n'avait pas de quoi acheter une épée.
+
+Heureusement, il connaissait un forgeron.
+
+***
+
+— Tu sais t'en servir ? demanda Doran.
+
+Zack pesa l'épée qu'il venait de lui prêter.
+
+— J'ai déjà manipulé des objets tranchants.
+
+— Ce n'est pas ce que je t'ai demandé.
+
+— Alors non.
+
+Doran lui montra comment tenir l'arme et lui fit répéter quelques mouvements. Au bout d'un quart d'heure, il jugea qu'il risquait surtout de se fatiguer inutilement et lui confia également un petit bouclier.
+
+— Ne cherche pas à jouer au héros. Si tu rencontres quelque chose de plus gros que toi, tu reviens.
+
+— Dans ce cas, j'aurais dû rentrer hier.
+
+— Hier, tu étais dans quatre mètres de ferraille. Aujourd'hui, tu es dans ta chemise.
+
+Zack baissa les yeux.
+
+Il ne trouva rien à répondre.
+
+Il quitta le village avec une carte, une gourde, un sac et son épée empruntée.
+
+La grotte n'était pas un donjon à proprement parler. Les villageois y récoltaient des pierres depuis longtemps. Les galeries proches de l'entrée étaient relativement sûres, à condition de se méfier des petites créatures qui s'y installaient.
+
+Il ne tarda pas à en rencontrer une.
+
+Une masse gélatineuse, grosse comme un melon, glissait le long d'un mur humide.
+
+— Un slime, supposa Zack.
+
+Il avait vu une illustration dans le registre de la guilde.
+
+La créature bondit.
+
+Il leva son bouclier trop tard. Le slime s'écrasa contre son avant-bras et lui colla à la manche.
+
+— Beurk !
+
+Zack secoua le bras, réussit à le décoller et lui porta un coup d'épée. La lame traversa la matière molle sans produire le résultat attendu.
+
+Le slime se reforma.
+
+Il distingua alors une petite bille sombre au centre de son corps.
+
+Au deuxième essai, il atteignit cette bille. Le monstre se liquéfia.
+
+Zack contempla le sol.
+
+— J'ai vaincu un haut-orc et failli perdre contre du flan.
+
+Il progressa avec davantage de prudence.
+
+Les cristaux poussaient dans les fissures de la roche. Il en repéra plusieurs, de tailles différentes, et commença à les détacher avec son petit marteau.
+
+Il était penché sur une veine lorsqu'un bruit de griffes le fit se retourner.
+
+Une créature ressemblant à un rat, mais presque aussi grosse qu'un chien, surgit d'une galerie latérale.
+
+Zack recula. Son talon heurta une pierre.
+
+Le rat bondit sur son bouclier.
+
+La violence du choc le surprit. Il parvint à le repousser, mais l'animal revint aussitôt. Zack sentit ses bras s'alourdir. Il n'avait pas l'endurance des aventuriers qu'il avait croisés au village.
+
+La créature s'élança une troisième fois.
+
+Il pensa à son mecha, à ses moteurs, à cette puissance qui lui avait tant manqué depuis qu'il avait quitté le cockpit.
+
+Une chaleur familière remonta le long de son bras.
+
+Son bouclier repoussa le rat avec une force inattendue.
+
+Zack ne s'arrêta pas pour comprendre. Il avança, frappa de son épée et immobilisa la créature contre la roche. Quelques instants plus tard, il put enfin reprendre son souffle.
+
+Des lettres bleues apparurent.
+
+**Compétence acquise : Renforcement physique — Niveau 1.**
+
+Il fixa son bras.
+
+— Sérieusement ?
+
+Il tenta de reproduire la sensation. En concentrant son attention sur sa main, il sentit la chaleur revenir. Il souleva une pierre qui, quelques secondes auparavant, lui aurait demandé un effort important.
+
+Puis la chaleur disparut et son avant-bras se mit à trembler.
+
+La puissance n'était pas gratuite. Elle consommait son propre mana, et son corps devait encore apprendre à la supporter.
+
+Mais il possédait désormais une capacité qu'il n'avait jamais eue.
+
+Et celle-ci fonctionnait sans moteur.
+
+***
+
+Deux heures plus tard, Zack avait un autre problème.
+
+Son sac était plein.
+
+Il avait découvert une petite cavité riche en cristaux, mais les pierres récoltées pesaient de plus en plus lourd. Il avait également apporté trop d'outils, comme chaque fois qu'il partait réparer une machine loin de son atelier.
+
+Il essaya de réorganiser son chargement.
+
+Une clé métallique glissa de sa sacoche. Il la rattrapa du bout des doigts.
+
+— Si seulement je pouvais ranger tout ça quelque part…
+
+Il pensa à son statut. À cette interface qui apparaissait sans écran. À la façon dont sa main traversait ses caractères.
+
+Il se concentra sur la clé en imaginant un endroit vide où la déposer.
+
+La chaleur revint, cette fois au creux de sa paume.
+
+La clé disparut.
+
+Zack se figea.
+
+— Non.
+
+Il secoua sa main, regarda à ses pieds et fouilla ses poches.
+
+Puis une notification se dessina devant lui.
+
+**Compétence acquise : Inventaire spatial — Niveau 1.**
+
+Une nouvelle fenêtre lui présenta un espace de stockage. À l'intérieur figurait une seule ligne.
+
+**Clé métallique : 1.**
+
+Il toucha mentalement cette ligne.
+
+La clé réapparut dans sa main.
+
+Zack éclata de rire.
+
+Il essaya avec un cristal. Le cristal disparut, puis revint. Il recommença avec son marteau et une poignée de pierres.
+
+Les objets s'accumulaient dans l'inventaire sans alourdir son sac.
+
+Il tenta ensuite d'y ranger son épée.
+
+**Dimensions incompatibles avec le niveau actuel.**
+
+— Évidemment.
+
+Un petit caillou entra sans difficulté. Une pierre de la taille de son torse fut refusée. Après plusieurs essais, l'inventaire lui signala également que sa capacité totale approchait de sa limite.
+
+Cela ne lui permettrait pas de vider une mine entière.
+
+Pour un mécanicien habitué à transporter des caisses d'outils, c'était déjà extraordinaire.
+
+Il consulta son statut une dernière fois.
+
+Deux compétences.
+
+Il n'avait même pas encore passé une journée entière comme aventurier.
+
+Il pensa au mecha stationné devant la forge.
+
+Quatre mètres de haut. Plusieurs tonnes de métal.
+
+Si cet inventaire pouvait un jour évoluer…
+
+Zack reprit sa récolte avec une énergie nouvelle.
+
+***
+
+— Vous avez appris deux compétences ? répéta Nell.
+
+Zack déposa les cristaux correspondant au contrat sur le comptoir. Il fit apparaître le dernier directement dans sa main.
+
+Nell cligna des yeux.
+
+— Un inventaire spatial ?
+
+— Vous connaissez ?
+
+— Certains marchands et aventuriers en possèdent un. C'est une compétence peu courante. La plupart commencent avec un espace assez réduit.
+
+— Et ça peut évoluer ?
+
+— Avec l'expérience et la pratique, oui. Mais il est impossible de prévoir jusqu'où chaque personne pourra aller.
+
+Zack sourit.
+
+Il venait de trouver un nouvel objectif.
+
+Nell pesa la récolte et lui versa la rémunération convenue. La guilde n'exigeait qu'une partie des cristaux. Il avait donc pu conserver le reste pour son mecha.
+
+Il acheta un repas, quelques provisions et de quoi remplacer la manche que le slime avait abîmée.
+
+Puis il retourna à la forge.
+
+Doran avait terminé la nouvelle plaque de l'épaule. Elle avait une forme moins élégante que l'ancienne, mais les deux attaches renforcées correspondaient aux dessins qu'ils avaient réalisés ensemble.
+
+La massue, elle aussi, avait changé. Son manche était désormais cerclé de métal et possédait une poignée conçue pour la main mécanique.
+
+Zack remonta les pièces avec Doran.
+
+Il plaça ensuite les cristaux récoltés dans le compartiment du noyau, un à un.
+
+La réserve augmenta.
+
+Elle était encore loin d'être pleine, mais il pouvait enfin remettre la machine en mouvement.
+
+Avant de monter dans le cockpit, il posa la paume contre le pied métallique.
+
+— Inventaire.
+
+Rien.
+
+**Dimensions incompatibles avec le niveau actuel.**
+
+Il tenta avec la massue.
+
+Même résultat.
+
+Doran le regardait, perplexe.
+
+— Qu'est-ce que tu fais ?
+
+Zack fit disparaître sa clé, puis la fit revenir.
+
+Le forgeron siffla.
+
+— Pratique. Tu peux me ranger mon enclume ?
+
+— Pas encore.
+
+— Dommage. Elle me tue le dos.
+
+***
+
+Le premier contrat qu'il accepta avec son mecha ne consistait pas à tuer des monstres.
+
+Il devait transporter des troncs depuis une coupe de bois jusqu'au village.
+
+Nell lui avait expliqué que les bûcherons manquaient de bras et que l'un de leurs attelages était blessé. Le travail devait normalement occuper plusieurs personnes pendant une journée.
+
+Zack calcula le trajet et vérifia sa réserve.
+
+Il n'avait aucune raison d'utiliser toute la puissance de ses moteurs. Les troncs étaient lourds, mais il pouvait les déplacer lentement sans solliciter brutalement ses articulations.
+
+Lorsqu'il arriva sur le chantier, les bûcherons cessèrent de travailler.
+
+— C'est toi, le remplaçant ?
+
+— Oui.
+
+— Et les autres ?
+
+Zack désigna sa machine.
+
+— Ils sont tous là-dedans.
+
+Il souleva le premier tronc sous les yeux des hommes, le déposa sur le chariot de transport et revint chercher le suivant.
+
+Un des bûcherons se mit à rire.
+
+— Si tu continues comme ça, on va pouvoir rentrer manger à midi !
+
+Ils ne rentrèrent pas tout à fait à midi. Il fallut organiser le chargement, dégager un passage et tenir compte du terrain. Mais le travail fut terminé bien avant la fin de la journée.
+
+Zack put également aider à déplacer un tronc tombé en travers du chemin sans réclamer de paiement supplémentaire.
+
+De retour à la guilde, il compara la rémunération au prix des cristaux nécessaires pour retrouver sa réserve de départ.
+
+Il lui restait un bénéfice.
+
+Il recommença son calcul.
+
+Toujours un bénéfice.
+
+Dans son atelier d'autrefois, sa machine n'avait fait que lui coûter de l'argent. Elle venait de lui en rapporter pour la première fois.
+
+Zack acheta immédiatement de nouveaux cristaux.
+
+***
+
+Les jours suivants, le village s'habitua au bruit de ses pas métalliques.
+
+Zack alterna les travaux de transport, les petites récoltes à pied et les contrats de chasse accessibles à son rang. Il évitait de sortir le mecha pour éliminer une seule créature lorsque le prix de l'énergie dépassait la récompense.
+
+Il s'entraînait aussi à manier son épée. Les premiers résultats étaient médiocres, mais le renforcement physique lui permettait désormais de mieux tenir son bouclier.
+
+Un après-midi, deux aventuriers de passage acceptèrent de l'accompagner pour éliminer un groupe de sangliers à cornes qui ravageaient des cultures.
+
+— Avec cette chose, tu vas surtout écraser les champs, remarqua l'un d'eux.
+
+Zack lui montra le chemin dégagé qu'il avait préparé avec les cultivateurs.
+
+— Alors faites-les venir jusqu'ici.
+
+Les aventuriers rabattirent les bêtes hors des cultures. Zack les attendait avec sa massue.
+
+Le premier sanglier chargea sa jambe métallique. Le choc ne déplaça pas la machine d'un centimètre.
+
+Zack le repoussa, frappa le second et empêcha les autres de retourner vers les champs. Ses deux partenaires achevèrent le travail.
+
+Au retour, l'aventurier qui s'était montré sceptique lui adressa un signe de tête.
+
+— Tu es plutôt utile, finalement.
+
+— Je vais prendre ça comme un compliment.
+
+La guilde enregistra le contrat à son actif.
+
+Après plusieurs journées de travail, Zack avait suffisamment gagné pour acheter des réserves de mana et rembourser à Doran le coût du métal avancé.
+
+Le forgeron compta les pièces.
+
+— Je ne pensais pas te revoir aussi vite avec ça.
+
+— Je vous avais dit que je trouverais un moyen.
+
+— Bon. Maintenant, tu vas pouvoir me payer un verre.
+
+— Ça, c'était pas prévu dans le devis.
+
+Doran éclata de rire.
+
+Zack conserva une petite réserve d'argent. Il continua à loger chez Bram et Mira, mais tenait désormais à contribuer aux dépenses de la maison.
+
+Les enfants s'amusaient à lui demander de faire disparaître leurs jouets dans son inventaire. Il refusait de stocker le chat, ce qui semblait beaucoup les décevoir.
+
+Chaque soir, il vérifiait sa machine, entretenait ses nouvelles pièces et s'entraînait à utiliser ses compétences.
+
+Son statut finit par lui annoncer un gain d'expérience suffisant pour élargir légèrement la capacité de son inventaire. Il était toujours au niveau 1, et son épée refusait obstinément d'y entrer, mais il pouvait désormais ranger davantage de petits outils.
+
+Cela lui convenait.
+
+Pour le moment.
+
+***
+
+Un matin, Nell l'appela avant même qu'il ait consulté le panneau.
+
+— Nous avons reçu une demande du relais de la vallée. Ils recherchent des aventuriers pour éliminer des monstres dans le premier secteur d'un donjon.
+
+Elle déroula une carte.
+
+Le donjon se trouvait à quelques kilomètres du village, dans une ancienne formation rocheuse. Ses salles extérieures étaient suffisamment vastes pour accueillir de grandes créatures. Plusieurs galeries avaient été cartographiées, et les aventuriers novices pouvaient intervenir dans les secteurs autorisés.
+
+— Vous n'aurez pas accès aux zones profondes avec votre rang, précisa-t-elle. Et vous n'avez aucune obligation de combattre un adversaire qui dépasse vos capacités.
+
+Zack regarda les dimensions approximatives de l'entrée.
+
+— Mon mecha passerait ?
+
+— Probablement. Mais personne ne pourra vous promettre qu'il passe partout à l'intérieur.
+
+— Ça me suffit.
+
+Il accepta le contrat.
+
+Doran lui recommanda une dernière fois de surveiller l'épaule réparée. Zack chargea son noyau, vérifia sa massue et emporta une petite réserve de cristaux dans son inventaire.
+
+En milieu de matinée, il atteignit le donjon.
+
+Deux colonnes de pierre encadraient une ouverture immense dans la montagne. Au-delà, des cristaux naturels diffusaient une lueur pâle sur des parois que l'érosion avait creusées en formes étranges.
+
+Zack inclina la tête de son mecha pour examiner le plafond.
+
+Il n'avait jamais été aussi heureux d'avoir construit une machine de seulement quatre mètres.
+
+Il franchit l'entrée.
+
+Quelque part dans les profondeurs, un bruit de pas lourds résonna.
+
+Puis une petite voix s'éleva.
+
+— Attends-moi ! Tu vas trop vite !
+
+Zack s'immobilisa.
+
+Il n'était manifestement pas seul.
