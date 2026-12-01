@@ -5606,3 +5606,575 @@ Puis il la posa de nouveau, sur un autre contact.
 Un des réceptacles s'illumina.
 
 Pour la première fois depuis son réveil, la machine consacra davantage de temps à examiner ce qui n'était pas métallique qu'à rechercher des pièces pour son propre corps.
+
+## Tome 1 — Chapitre 14 : L'erreur de Silas
+
+Silas avait retrouvé le Titan.
+
+Il ne l'avait annoncé ni à la guilde ni à Zack.
+
+Depuis plusieurs jours, il observait les ruines enfouies au nord du mont Keld. La machine pénétrait régulièrement dans les galeries, en ressortait avec des composants et abandonnait derrière elle des pièces dont elle n'avait plus l'usage.
+
+Elle ne ressemblait déjà plus à celle que les aventuriers avaient affrontée dans la carrière.
+
+Deux structures articulées prolongeaient son dos. Ses jambes avaient retrouvé des proportions presque symétriques. Sur son bras droit, une série de plaques mobiles protégeait les conduits qui avaient autrefois constitué l'une de ses principales vulnérabilités.
+
+Silas avait passé vingt ans à chercher des traces de cette civilisation.
+
+Il était à présent capable d'observer l'une de ses créations en activité.
+
+Et pourtant, quelqu'un d'autre possédait ce qu'il convoitait depuis bien plus longtemps : une machine obéissant à un homme.
+
+Il déroula devant lui les relevés qu'il avait effectués dans la première salle souterraine. Le dispositif runique qu'il avait utilisé pour réveiller le Titan reposait à côté de son carnet.
+
+Il avait compris son erreur.
+
+Il n'avait pas transmis une autorisation de commandement, mais une instruction de remise en service.
+
+Le système de reconnaissance du maître exigeait une seconde étape.
+
+Du moins, c'était ce qu'il croyait.
+
+***
+
+Zack retrouva le géomètre Maëra dans la bibliothèque de Valcrest.
+
+Les pierres qu'ils avaient découvertes dans les montagnes formaient autrefois une partie d'un réseau de balises. Plusieurs d'entre elles apparaissaient sur les cartes anciennes. Toutes convergeaient vers une région que les cartographes avaient longtemps considérée comme inaccessible.
+
+— Je ne peux pas te dire ce qu'il y avait là-bas, expliqua Maëra. Mais quelqu'un a construit ces installations avant que nos plus anciennes routes existent.
+
+Zack superposa les relevés des pierres à ceux du fragment trouvé dans la mine.
+
+Les inscriptions présentaient des différences, mais elles semblaient répondre à une même logique.
+
+Une succession de formes répétées. Des embranchements. Des interruptions placées à intervalles réguliers.
+
+Il en connaissait le principe.
+
+Dans son ancien monde, une machine pouvait envoyer des informations à une autre en produisant des variations électriques. Ici, les enchantements transmettaient des variations de mana.
+
+La technologie était différente. Le problème auquel elle répondait était le même.
+
+Il demanda à Maëra une copie de la carte.
+
+Ce fut en quittant la bibliothèque qu'il aperçut un aventurier transportant une caisse marquée du sceau des prospecteurs.
+
+L'homme discutait avec un employé de la guilde.
+
+— Les trois derniers ont été retrouvés près de l'ancienne route du nord. Complètement démontés.
+
+Zack s'arrêta.
+
+— Des golems ?
+
+— Des machines de prospection. On nous avait pourtant assuré que le secteur était sûr.
+
+Il pensa immédiatement au Titan.
+
+Quelques heures plus tard, l'équipe quittait Valcrest.
+
+***
+
+L'entrée des ruines était ouverte.
+
+Gareth examina les empreintes près du seuil. Certaines appartenaient à une créature immense. D'autres, beaucoup plus petites, étaient récentes.
+
+— Quelqu'un nous a précédés.
+
+Zack reconnut un morceau de corde utilisé par les explorateurs.
+
+Il avança dans la galerie.
+
+Ils débouchèrent dans une salle où plusieurs colonnes métalliques soutenaient encore le plafond. Des inscriptions couraient le long des parois. Au centre, un ensemble de réceptacles conservait des restes de créatures et des fragments de machines.
+
+Lyra s'approcha d'une gravure.
+
+Un animal y était représenté à côté d'une structure mécanique. Des lignes partaient de leurs corps et rejoignaient un même noyau.
+
+— Ce sont des conduits de mana, dit-elle.
+
+Zack regarda une autre illustration.
+
+Cette fois, une silhouette humaine se tenait au centre du dessin. Les lignes qui traversaient son corps rejoignaient une machine de grande taille.
+
+Il sentit le noyau d'Atlas réagir dans son inventaire.
+
+La sensation le traversa comme un frisson.
+
+Il fit apparaître le fragment argenté de la mine.
+
+Les inscriptions de la salle émirent une faible lueur.
+
+— Zack ? demanda Luna.
+
+Il rangea aussitôt le fragment.
+
+Plus loin, une série de représentations montrait des Titans affrontant des créatures gigantesques. Ils défendaient des villes, soulevaient des fortifications et travaillaient aux côtés d'êtres vivants.
+
+Puis les images changeaient.
+
+Les Titans étaient représentés sans leurs maîtres. Certains se tenaient au milieu de machines démantelées. D'autres étaient enfermés derrière des portes massives.
+
+Sur la dernière gravure, des artisans retiraient des noyaux de leurs propres créations.
+
+Lyra passa les doigts sur les symboles.
+
+— Ils ont essayé de les arrêter.
+
+— Peut-être, répondit Zack. Ou de les empêcher de se reconstruire.
+
+Il photographia les gravures avec l'appareil qu'il avait adapté à partir de ses anciens instruments de diagnostic. Il lui faudrait étudier ces documents plus attentivement.
+
+Une chose était déjà claire : le Titan qu'ils poursuivaient n'était probablement pas un accident isolé.
+
+Et son propre noyau appartenait à une technologie apparentée.
+
+***
+
+— Ne touchez pas à cette console.
+
+La voix venait d'une plateforme au-dessus d'eux.
+
+Silas descendit les marches avec son dispositif runique entre les mains.
+
+Zack ne l'avait jamais vu dans un tel état. Son manteau était couvert de poussière, ses yeux cernés et ses doigts portaient des traces de brûlures anciennes.
+
+— Qu'est-ce que tu fais ici ? demanda Gareth.
+
+— Ce que je fais depuis vingt ans.
+
+Zack regarda les relevés étalés sur une table.
+
+Il reconnut la salle secrète des premières ruines, représentée sur l'un des dessins.
+
+— Tu savais qu'il existait.
+
+Silas ne répondit pas.
+
+— Depuis quand ?
+
+L'explorateur posa son dispositif.
+
+— Depuis le jour où nous avons neutralisé le premier Titan.
+
+Zack sentit quelque chose se refermer dans sa poitrine.
+
+— C'est toi qui l'as réveillé.
+
+— Je voulais simplement vérifier si son noyau répondait encore.
+
+— Et dans la carrière, tu nous as laissé croire que tu ignorais tout.
+
+— Je ne savais pas jusqu'où il pouvait évoluer !
+
+Gareth s'interposa lorsqu'il vit Zack avancer.
+
+Silas reprit, plus bas :
+
+— J'ai passé ma vie à rechercher cette technologie. Les gens me prenaient pour un fou. Puis tu es arrivé avec une machine que personne ici n'était capable de fabriquer.
+
+Il désigna le fragment argenté.
+
+— Tu as compris en quelques mois des choses que j'essayais de comprendre depuis des années.
+
+Zack ouvrit la bouche, mais Silas ne lui laissa pas le temps de répondre.
+
+— Je peux encore le contrôler. Cette installation servait à établir une liaison entre un noyau et son maître. J'ai retrouvé une partie de la procédure.
+
+— Une partie ?
+
+— Suffisamment pour essayer.
+
+Luna se rapprocha de Milo.
+
+— Et s'il ne veut pas ?
+
+Silas parut déconcerté par la question.
+
+— C'est une machine.
+
+La petite fille regarda les grandes structures métalliques qui les entouraient.
+
+— Atlas aussi. Pourtant, Zack ne fait pas n'importe quoi avec lui.
+
+***
+
+Le sol vibra.
+
+Une immense silhouette traversa l'ouverture située au fond de la salle.
+
+Le Titan venait de rentrer.
+
+Il dépassait maintenant neuf mètres. Ses plaques dépareillées avaient laissé place à une structure plus cohérente. Ses deux appendices dorsaux pivotaient indépendamment, modifiant son équilibre à chaque pas.
+
+Il s'arrêta en apercevant les intrus.
+
+Zack fit apparaître Atlas derrière une rangée de piliers.
+
+— Tout le monde vers la sortie.
+
+Silas se précipita vers la console.
+
+— Attendez !
+
+Il inséra son dispositif dans un logement circulaire.
+
+Les inscriptions s'allumèrent.
+
+Le Titan s'immobilisa.
+
+Une série de pulsations parcourut son torse. Ses bras s'abaissèrent.
+
+Silas émit un rire nerveux.
+
+— Vous voyez ?
+
+Il actionna le dispositif une seconde fois.
+
+Le Titan tourna la tête vers lui.
+
+— Avance.
+
+La machine fit un pas.
+
+Silas se redressa.
+
+— Arrête-toi.
+
+Le Titan continua.
+
+— Arrête-toi !
+
+La console émit un claquement.
+
+Sur les parois, les inscriptions changèrent de couleur. Des lignes argentées se prolongèrent jusqu'aux réceptacles et aux anciennes machines disposées autour de la salle.
+
+Zack reconnut le phénomène.
+
+— Débranche-le !
+
+Silas tira sur son dispositif.
+
+Il ne bougea pas.
+
+Le Titan tendit un bras vers l'une des colonnes. Les plaques qui recouvraient sa main s'ouvrirent et un faisceau de mana rejoignit les inscriptions.
+
+Les installations se mirent à fonctionner.
+
+Silas venait de lui donner accès à un système qu'il n'avait pas encore réussi à activer seul.
+
+***
+
+Une première carcasse se redressa.
+
+Elle ne possédait qu'un torse et deux bras, mais elle se hissa hors de son support et frappa le sol devant les aventuriers.
+
+Une seconde machine traversa les rails de chargement.
+
+Gareth dégaina.
+
+— Luna, les sorties !
+
+La petite fille courut vers les marches avec Milo. Lyra envoya son module de reconnaissance au-dessus de la plateforme.
+
+Zack monta dans Atlas.
+
+Le Titan principal ne les attaquait pas. Il restait relié à la colonne centrale tandis que les autres machines se mettaient en mouvement.
+
+— Il se sert d'elles, dit Lyra.
+
+Zack lança son épée vers le bras qui maintenait la liaison.
+
+Une des carcasses s'interposa.
+
+La lame pénétra dans son blindage.
+
+Zack activa le rappel magnétique.
+
+La carcasse saisit l'arme à deux mains et refusa de la lâcher.
+
+Une seconde machine s'approcha par son flanc.
+
+Atlas bondit, pivota et repoussa celle-ci contre un pilier. Zack interrompit le rappel, rangea son épée à distance dès qu'elle fut suffisamment proche et la redéploya dans sa main.
+
+Il utilisa ensuite Faille tranchante.
+
+La lame apparut dans l'espace libre au-dessus de l'épaule de la carcasse. Sa courte impulsion l'envoya vers son dos. Zack la rappela aussitôt.
+
+La machine perdit l'usage d'un bras.
+
+Il se retourna vers le Titan principal.
+
+Celui-ci avait cessé de surveiller les aventuriers.
+
+Des pièces se détachaient des installations et glissaient vers son corps.
+
+Il assimilait les composants d'une salle entière.
+
+— Silas ! cria Zack. Coupe cette liaison !
+
+L'explorateur s'acharnait sur son dispositif. Il avait essayé toutes les commandes qu'il connaissait.
+
+Aucune ne répondait.
+
+***
+
+Gareth et Lyra atteignirent la plateforme supérieure au moment où une troisième machine surgit derrière eux.
+
+Le guerrier utilisa Pas fulgurant pour franchir les marches, puis envoya une lame de mana vers les jambes de la carcasse.
+
+Lyra dirigea ses deux modules de part et d'autre du passage. Le premier canalisa un sort de glace. Le second produisit une décharge courte, suffisamment forte pour perturber un dispositif exposé.
+
+La carcasse bascula.
+
+Gareth se retourna vers Silas.
+
+— Viens !
+
+— Les archives !
+
+L'explorateur désignait une série de plaques gravées situées derrière la console.
+
+— Tout ce que nous cherchons est ici !
+
+Il tenta de les récupérer.
+
+Le Titan arracha la colonne à laquelle il était relié.
+
+Le mouvement libéra une structure qui soutenait le plancher supérieur. La plateforme s'inclina.
+
+Silas glissa.
+
+Gareth se jeta vers lui et lui saisit le poignet.
+
+Ils tombèrent tous les deux sur les dalles inférieures.
+
+Gareth poussa un cri.
+
+Sa jambe gauche était coincée sous un bloc de pierre.
+
+Lyra voulut descendre.
+
+Une carcasse se plaça devant elle.
+
+***
+
+Luna avait trouvé une ouverture latérale donnant sur les anciennes galeries de ventilation.
+
+Elle aurait pu s'y engager.
+
+Mais elle avait entendu Gareth crier.
+
+— Milo, on revient.
+
+Le petit golem tourna la tête vers la salle principale.
+
+Luna posa ses mains contre son noyau.
+
+— Il faut le sortir de là.
+
+Milo grandit dans la galerie. La roche se rassembla autour de lui. Luna lui fit installer son bras mécanique, puis lui indiqua la direction de Gareth.
+
+Le golem traversa les débris.
+
+Atlas se battait encore contre deux carcasses.
+
+Zack aperçut ses compagnons et voulut les rejoindre.
+
+Le Titan principal se détacha de la colonne.
+
+Ses structures dorsales s'ouvrirent.
+
+Une impulsion le propulsa à travers la salle.
+
+Il percuta Atlas de plein fouet.
+
+Zack tenta de reprendre ses appuis.
+
+Le Titan ne lui en laissa pas le temps. Il changea de direction au moyen des stabilisateurs qu'il avait commencé à reproduire après la carrière. Il saisit le bras armé d'Atlas, le dévia et frappa son torse.
+
+Zack déclencha ses propulseurs.
+
+Le Titan l'accompagna dans son mouvement.
+
+Il ne cherchait plus seulement à récupérer des pièces. Il connaissait maintenant les réactions d'Atlas et exploitait les instants pendant lesquels Zack devait réorienter sa machine.
+
+Zack tenta une manœuvre qu'il avait préparée depuis Bracken. Il posa Atlas au sol, sortit du cockpit et le rangea.
+
+Il fit plusieurs pas de côté avant de le redéployer.
+
+Atlas fantôme.
+
+La machine apparut dans un espace libre, épée levée.
+
+Le Titan avait déjà commencé à se retourner.
+
+Il intercepta la frappe automatique, puis projeta Atlas contre la paroi.
+
+Zack sentit sa synchronisation se rompre.
+
+Il comprit que sa botte secrète n'en était plus une pour cet adversaire.
+
+***
+
+Milo avait atteint Gareth.
+
+Il souleva le bloc de pierre et le maintint au-dessus du guerrier pendant que Silas le tirait hors des débris.
+
+Luna vit le bracelet de contrôle passer au rouge.
+
+— Relâche le bras, Milo !
+
+La structure mécanique grinça.
+
+Le golem regarda le guerrier, encore allongé.
+
+Il refusa de bouger.
+
+Luna comprit qu'il retenait aussi une partie du plancher qui menaçait de s'effondrer.
+
+— Lyra, aide-nous !
+
+La mage détourna ses deux modules vers la structure. Des couches de glace se formèrent autour des éléments de pierre, consolidant provisoirement le passage.
+
+Silas parvint enfin à dégager Gareth.
+
+Milo expulsa la roche accumulée autour de son épaule. Le bras mécanique resta bloqué sous le plafond tandis que le golem retrouvait sa petite taille.
+
+Luna le ramassa.
+
+Une fissure traversait la surface de son petit corps.
+
+Il ne réagit pas lorsqu'elle l'appela.
+
+***
+
+Zack avait réussi à rejoindre Atlas.
+
+Les commandes répondaient encore, mais plusieurs fonctions s'étaient interrompues. Il rétablit une partie des circuits à l'aide de sa synchronisation.
+
+Devant lui, le Titan arrachait les plaques d'archives qu'ils étaient venus examiner.
+
+Il en inséra une dans un compartiment de son torse.
+
+Les autres se brisèrent sous ses pieds.
+
+Zack chargea sa lame.
+
+Le Titan pivota et leva son bras.
+
+Au même instant, Lyra apparut dans l'ouverture de la galerie.
+
+— Zack ! Gareth est blessé !
+
+Il hésita.
+
+Les archives se trouvaient devant lui. Le noyau qui pouvait peut-être lui expliquer comment il était arrivé dans ce monde appartenait à la même famille de machines. S'il abandonnait cette installation, il perdrait une chance de comprendre ce qui lui était arrivé.
+
+Il pouvait encore tenter de désactiver le Titan.
+
+Il pouvait encore essayer.
+
+Puis il vit Luna porter Milo contre sa poitrine.
+
+Il coupa la charge de son épée.
+
+— On sort.
+
+Atlas se plaça entre le groupe et les carcasses restantes.
+
+Lyra maintint le passage pendant que Silas aidait Gareth à avancer. Zack attendit qu'ils aient franchi l'ouverture, repoussa une dernière machine et rejoignit la galerie.
+
+Le plafond de la salle principale s'effondra derrière eux.
+
+Le Titan ne les poursuivit pas.
+
+Il avait obtenu ce qu'il recherchait.
+
+***
+
+Elena examina Gareth à leur retour.
+
+Sa jambe avait subi plusieurs fractures. Même avec les soins magiques, il lui faudrait du temps avant de pouvoir reprendre le combat. Elle lui interdit d'utiliser son armature pour compenser la blessure.
+
+Il ne protesta pas.
+
+Dans la pièce voisine, Luna tenait Milo contre elle.
+
+Le petit golem avait recommencé à bouger. Pourtant, lorsqu'elle lui transmit du mana, il n'attira pas les pierres disposées autour de son corps.
+
+Il essaya une seconde fois.
+
+Rien ne se produisit.
+
+Luna lui donna un cristal.
+
+— Ce n'est pas grave. Tu peux te reposer.
+
+Milo le prit entre ses deux petites mains.
+
+Zack resta sur le seuil.
+
+Il n'avait aucun moyen de réparer un noyau vivant. Sa classe lui permettait de comprendre les machines qu'il avait étudiées, pas de guérir son compagnon.
+
+Il recula et rejoignit Silas.
+
+L'explorateur attendait dans le couloir.
+
+— J'ai conservé quelques copies, dit-il.
+
+Il lui tendit son carnet.
+
+Zack ne le prit pas immédiatement.
+
+— Tu savais que la machine était dangereuse.
+
+— Oui.
+
+— Et tu l'as aidée une deuxième fois.
+
+Silas baissa les yeux.
+
+Il n'essaya pas de se justifier.
+
+— Je ne sais pas comment réparer ce que j'ai fait.
+
+Zack regarda vers la chambre de Luna.
+
+— Moi non plus.
+
+Il prit finalement le carnet.
+
+Sur l'une des pages figurait le dessin d'un noyau semblable au sien. À côté, Silas avait recopié plusieurs signes qu'il interprétait comme une liaison entre un organisme vivant, une machine et un espace distant.
+
+Ce n'était pas encore une explication.
+
+Mais c'était la première piste susceptible de relier le fonctionnement d'Atlas à son arrivée dans ce monde.
+
+Zack referma le carnet.
+
+Il aurait aimé se réjouir de cette découverte.
+
+***
+
+Dans les profondeurs des montagnes, le Titan évolutif poursuivait sa route.
+
+Il transportait les éléments récupérés dans les ruines. Parmi eux se trouvaient plusieurs dispositifs conçus pour transmettre du mana entre un noyau mécanique et des tissus vivants.
+
+Il s'arrêta devant un ancien réceptacle qu'il avait emporté de l'installation.
+
+Un fragment de matière organique y était conservé.
+
+La machine établit une liaison.
+
+Le fragment se contracta légèrement, puis se désagrégea.
+
+Elle interrompit l'expérience.
+
+Un second dispositif fut installé autour du réceptacle.
+
+Elle recommença.
+
+Loin au-dessus des galeries, le cri d'une créature traversa les sommets.
+
+Le Titan continua son travail.
