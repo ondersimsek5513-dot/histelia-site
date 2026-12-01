@@ -4271,3 +4271,461 @@ Elle recommença.
 L'impulsion suivante fut plus stable.
 
 Dans le silence des galeries, elle répéta le mouvement.
+
+## Tome 1 — Chapitre 11 : Deux combattants, une seule volonté
+
+— Le bras gauche, encore une fois.
+
+Borin, debout sur une plateforme, observa l'articulation d'Atlas. Zack se trouvait au sol, la main posée contre le pied du mecha.
+
+Le bras se leva, s'arrêta à mi-hauteur, puis redescendit.
+
+— Tu as une perte de puissance ? demanda le nain.
+
+— Non. Le retour de mana est irrégulier entre le coude et l'épaule.
+
+Borin ouvrit la plaque correspondante. Un conduit s'était légèrement déplacé lorsque la nouvelle protection avait été installée.
+
+— Bien vu.
+
+Depuis leur retour de la carrière, Zack consacrait une partie de chaque journée à sa synchronisation mécanique. Au début, il n'avait perçu que des résistances et des interruptions. Il distinguait maintenant les variations de mana entre différents circuits connus.
+
+Une notification apparut lorsqu'il parvint à localiser une seconde anomalie sans consulter ses instruments.
+
+**Mécanomancien — Niveau 2.**
+
+**Synchronisation mécanique — Niveau 2.**
+
+Zack ouvrit sa main.
+
+Atlas maintint son bras levé.
+
+Il lui adressa une nouvelle commande. La machine ramena son membre contre son corps, pivota légèrement et se plaça devant un mannequin.
+
+Il n'avait pas contrôlé chacune de ses articulations. Il avait demandé un mouvement à un ensemble de mécanismes dont il comprenait le fonctionnement.
+
+— Et maintenant, protège-moi, dit-il.
+
+Atlas adopta une posture défensive.
+
+Borin lança un petit sac de sable en direction du mannequin. Le mecha leva son avant-bras. Le sac rebondit contre la protection métallique.
+
+Un second sac arriva depuis le côté.
+
+Atlas tourna trop lentement.
+
+— Mort, annonça le nain.
+
+— Merci, Borin.
+
+Le mode Sentinelle était encore imparfait. Atlas pouvait reconnaître un obstacle en mouvement dans un secteur défini, protéger une position et répondre par quelques gestes préparés. Il ne savait pas distinguer seul toutes les menaces ni poursuivre un ennemi avec discernement.
+
+Mais Zack n'était plus obligé de lui donner une instruction à chaque seconde.
+
+Les réparations durèrent plusieurs semaines. Le module de stabilisation emporté par le Titan fut remplacé par un modèle que Zack avait conçu à partir de ses relevés. Il en installa deux autres, plus petits, pour mieux répartir les corrections.
+
+Au premier essai, Atlas resta suspendu au-dessus de la carrière pendant quatre secondes.
+
+Il retomba lourdement.
+
+Quatre secondes.
+
+Zack les nota dans son carnet comme s'il venait de découvrir une nouvelle planète.
+
+Le rappel magnétique de son épée connut lui aussi une amélioration. En intégrant une correction de trajectoire au dispositif de la poignée, il put enfin faire revenir la lame entre les doigts d'Atlas à faible distance.
+
+Il expérimenta ensuite une idée plus ambitieuse.
+
+Il rangea l'épée, la fit ressortir à l'horizontale au-dessus d'un espace dégagé et activa le rappel.
+
+La lame tomba presque verticalement, puis glissa de travers.
+
+Borin leva un sourcil.
+
+— Ce n'est pas parce qu'elle sort dans la bonne direction qu'elle se mettra à voler.
+
+— Je viens de le constater.
+
+Zack ramassa ses notes. Il lui faudrait un véritable dispositif de lancement.
+
+***
+
+Gareth marchait étrangement.
+
+Luna le regarda traverser l'atelier en tenant ses bras légèrement écartés.
+
+— Tu ressembles à un canard.
+
+— Je m'habitue.
+
+Les renforts de ses jambes étaient reliés à ceux de son dos. Des articulations assistées accompagnaient ses genoux et ses chevilles. Zack avait prévu trois intensités, que Gareth pouvait modifier d'un geste de la main.
+
+Le guerrier essaya une accélération.
+
+Il traversa presque toute la cour avant de parvenir à s'arrêter.
+
+— Trop de puissance ? demanda Zack.
+
+Gareth contempla le mur à quelques centimètres de son nez.
+
+— Pas assez de frein.
+
+Ils travaillèrent sur ce problème ensemble. Gareth montra à Zack comment un combattant répartissait son poids avant une esquive ou une frappe. Le mécanicien ajusta les corrections de l'armature en conséquence.
+
+Quelques jours plus tard, le guerrier pouvait accélérer sur une courte distance, s'arrêter et repartir dans une autre direction.
+
+Il baptisa cette technique Pas fulgurant.
+
+Lyra avait, de son côté, imaginé un appareil rond, un peu plus grand qu'une assiette, muni de trois petits bras autour d'un cristal. Des runes de sustentation, inspirées de celles que l'on employait dans les ateliers de Valcrest, lui permettaient de flotter.
+
+Le dispositif suivait les indications transmises par le bâton de la mage.
+
+— Si je le place là-bas, expliqua-t-elle, je peux faire arriver mon sort depuis le côté au lieu de le lancer directement devant moi.
+
+Elle dirigea le module vers une cible.
+
+Un éclair jaillit de son bâton et une seconde décharge, plus faible, partit du dispositif.
+
+Luna applaudit.
+
+— Tu as deux bâtons maintenant !
+
+— Et une seule réserve de mana, précisa Lyra.
+
+Le module ne produisait aucun sort par lui-même. Elle devait l'alimenter et maintenir sa position. Lorsqu'elle tentait de contrôler simultanément deux effets complexes, il avait tendance à dériver.
+
+Elle passa plusieurs soirées à résoudre ce problème.
+
+Milo reçut la pièce la plus imposante.
+
+Zack et Borin avaient construit un bras mécanique destiné à s'intégrer à sa forme géante. Une structure métallique accueillait la roche que le golem attirait autour de lui. Des articulations enchantées accompagnaient ses mouvements sans les remplacer.
+
+Luna disposait d'un bracelet qui lui indiquait, à l'aide de trois petites pierres lumineuses, si le bras était correctement fixé et alimenté.
+
+Milo grandit, enfila son nouveau membre et ferma la main.
+
+Les doigts métalliques se replièrent.
+
+Il attrapa délicatement une pomme que Luna lui tendait.
+
+La pomme éclata.
+
+Milo baissa les yeux.
+
+Luna en sortit une deuxième.
+
+— On va s'entraîner.
+
+***
+
+La mission qui les conduisit dans la forêt de Sombrefeuille ne devait initialement durer que deux jours.
+
+Trois équipes d'aventuriers avaient signalé une activité anormale près d'un ancien sanctuaire. Deux d'entre elles avaient cessé de transmettre leurs rapports.
+
+La guilde chargea Gareth et ses compagnons de retrouver les disparus.
+
+La forêt était si dense qu'Atlas ne pouvait progresser qu'en détruisant les arbres sur son passage. Zack le conserva donc dans son inventaire.
+
+Ils rencontrèrent d'abord des loups dont les corps semblaient constitués de brume. Les lames ordinaires traversaient leurs flancs lorsqu'ils se dissipaient. Gareth dut apprendre à attendre les instants où ils se matérialisaient pour attaquer.
+
+Lyra les força à changer de trajectoire avec son module flottant. Zack en intercepta un grâce à ses jambières. Milo, sous sa petite forme, avertit Luna lorsqu'une créature se glissa derrière un tronc.
+
+Plus loin, une plante carnivore saisit la botte de Gareth.
+
+Le guerrier la trancha.
+
+Une seconde saisit son autre jambe.
+
+— Je déteste cette forêt.
+
+Luna éclata de rire.
+
+Ce fut elle qui repéra les premiers signes du passage des aventuriers : une corde rompue, puis des morceaux de tissu accrochés aux branches.
+
+Ils retrouvèrent quatre personnes au pied d'un arbre gigantesque. Deux étaient incapables de marcher. Une jeune archère tenait encore son arc, tandis qu'un mage blessé tentait de maintenir une barrière autour du groupe.
+
+— Ne restez pas ici, souffla l'archère.
+
+Gareth s'agenouilla près d'elle.
+
+— Qu'est-ce qui vous a attaqués ?
+
+Un craquement traversa la forêt.
+
+Les oiseaux s'envolèrent.
+
+— Elle revient.
+
+***
+
+Cinq têtes apparurent au-dessus des arbres.
+
+Le corps de l'hydre émergea lentement de la végétation, soulevant les racines qui emprisonnaient ses pattes. Des écailles vert sombre recouvraient son dos. Sur l'une de ses têtes, des plaques bleutées luisaient comme du givre. Une autre laissait échapper une vapeur brûlante entre ses crocs.
+
+Zack déploya Atlas dans la clairière, près des blessés.
+
+— Sentinelle. Protection.
+
+La machine se plaça entre eux et la créature, épée levée.
+
+Luna ordonna à Milo de grandir et fit fixer son bras mécanique. Gareth entraîna les blessés derrière les jambes d'Atlas.
+
+La première tête de l'hydre cracha un jet de flammes.
+
+Atlas interposa son bouclier minéral. Les pierres noircirent, se fissurèrent et retombèrent devant lui.
+
+Une autre tête s'abattit sur son flanc.
+
+Le mecha exécuta un mouvement défensif, mais ses capteurs n'avaient pas correctement anticipé cette seconde attaque. Ses pieds s'enfoncèrent dans la terre.
+
+Zack, à une dizaine de pas de la machine, sentit l'interruption de sa séquence.
+
+Il lui ordonna de reprendre sa position.
+
+Une troisième tête surgit devant lui.
+
+— À gauche ! cria Gareth.
+
+Zack activa son assistance de jambes et se jeta derrière un tronc. La gueule se referma sur l'arbre et en arracha l'écorce.
+
+Gareth utilisa son Pas fulgurant.
+
+Il passa sous le cou de la créature, frappa de son épée et ressortit du côté opposé avant qu'une seconde tête puisse l'atteindre.
+
+L'hydre recula, mais sa blessure commença presque immédiatement à se refermer.
+
+— Ça, c'est ennuyeux, dit-il.
+
+Lyra déplaça son module flottant derrière un amas de racines. Un souffle de glace ralentit la tête cracheuse de feu tandis qu'une décharge venue de l'autre côté obligeait deux autres gueules à se détourner.
+
+Milo saisit l'occasion.
+
+Il repoussa une tête avec son bras mécanique, puis concentra des pierres autour de son poing libre.
+
+L'impact fit trembler le sol.
+
+Mais pendant qu'il frappait, une autre tête mordit son épaule.
+
+Luna sentit son lien avec le golem se troubler.
+
+— Milo, lâche-la ! Recule !
+
+Il obéit. Des morceaux de roche tombèrent autour de lui.
+
+La créature avait beau posséder cinq têtes, elle ne les utilisait pas comme cinq adversaires indépendants. Lorsqu'une tête attaquait, les autres surveillaient les ouvertures. Elles se croisaient, se protégeaient et obligeaient leurs ennemis à modifier constamment leur position.
+
+Zack n'avait encore jamais affronté un monstre aussi difficile à surprendre.
+
+***
+
+L'hydre se concentra sur les blessés.
+
+Zack lui lança plusieurs pierres pour détourner son attention. Elle ne réagit presque pas.
+
+Il rangea l'épée d'Atlas et fit apparaître la lame au-dessus d'un espace situé près de la créature. Il activa son rappel, espérant lui donner une trajectoire oblique.
+
+Une tête frappa l'arme avant qu'elle ait parcouru deux mètres.
+
+La lame s'enfonça dans le sol.
+
+— Mauvaise idée.
+
+Atlas se retrouvait désarmé.
+
+Une tête cracha un liquide corrosif sur son bouclier. Zack ordonna à la machine de ramener les blessés derrière un affleurement rocheux. Le mecha souleva prudemment le mage et l'archère, mais les deux autres aventuriers devaient encore être déplacés.
+
+Gareth vit la difficulté.
+
+— Ne cherche pas à la tuer pour l'instant ! Gagne-nous du temps !
+
+Lyra dirigea son module derrière l'hydre. Elle produisit une série de petites décharges qui firent se détourner deux têtes.
+
+Luna aperçut alors des cristaux minéraux à la base de l'affleurement.
+
+— Lyra ! Tu peux mettre de la magie dans les pierres de Milo ?
+
+La mage regarda les cristaux.
+
+— S'il les projette juste après !
+
+Milo attira les fragments autour de son avant-bras rocheux. Lyra les imprégna d'une fine couche de glace. Luna indiqua au golem le moment où les gueules se rassemblaient.
+
+Milo projeta les pierres.
+
+Les fragments éclatèrent contre les cous de l'hydre, dispersant une multitude d'éclats glacés qui ralentirent leurs mouvements.
+
+— Tempête de cristal ! cria Luna.
+
+Une tête tenta de poursuivre Milo, mais Gareth lui barra le passage.
+
+Zack put enfin déplacer les deux derniers blessés derrière Atlas. Il récupéra l'épée grâce à son rappel magnétique, cette fois sur une trajectoire dégagée, et la remit dans la main de la machine.
+
+Le mecha s'interposa de nouveau.
+
+Il ne poursuivit pas le monstre.
+
+Il resta là où Zack lui avait demandé de tenir.
+
+***
+
+Gareth avait observé le comportement de l'hydre depuis le début de l'affrontement.
+
+Ses blessures se refermaient tant que les têtes restaient proches de son corps. Mais chaque fois qu'une gueule s'étendait trop loin, des veines lumineuses apparaissaient brièvement à la base de son cou.
+
+Il rejoignit Lyra.
+
+— Tu vois ces lignes ?
+
+— Oui. Elles convergent toutes vers le même endroit.
+
+— Il faut qu'elle étende ses têtes. Toutes en même temps.
+
+Ils échangèrent quelques mots.
+
+Puis Gareth repartit.
+
+Lyra positionna son module d'un côté de la clairière et se plaça de l'autre. Milo avança au centre, son bras mécanique levé.
+
+Zack commanda à Atlas de garder sa position près des blessés.
+
+Il rejoignit Gareth à pied.
+
+La créature attaqua.
+
+Milo retint une gueule entre ses doigts métalliques. La structure de son bras grinça. Luna vérifia son bracelet : deux pierres étaient passées à l'orange.
+
+— Ne la retiens pas trop longtemps !
+
+Lyra lança une prison de glace autour de la tête cracheuse de flammes. Son module détourna une troisième gueule par une décharge électrique.
+
+Gareth partit sur la droite.
+
+Zack attira les deux dernières têtes en courant vers les racines d'un arbre. Il sauta, s'accrocha à une branche basse et changea de direction au dernier instant. Les gueules se croisèrent derrière lui.
+
+L'hydre déploya ses cous.
+
+Gareth accéléra.
+
+Il évita un premier balayage en glissant sous une tête, planta son pied contre une racine et se propulsa vers la base des cous. Son armature accompagna le mouvement de son épaule lorsqu'il leva son arme.
+
+Lyra concentra le mana restant de son module vers l'épée du guerrier.
+
+— Tonnerre d'acier !
+
+La lame chargée de foudre fendit les écailles qui protégeaient le réseau de veines lumineuses.
+
+L'hydre se tordit.
+
+Gareth sentit ses jambes trembler sous le poids de son propre mouvement. Il n'avait pas encore terminé.
+
+Il activa son renforcement physique, pivota sur le pied droit et fit suivre son premier coup d'une frappe assistée par toute son armature.
+
+— Brise-garde !
+
+La protection céda.
+
+Son épée pénétra dans le point où convergeaient les lignes de mana.
+
+La lumière disparut.
+
+Les cinq têtes s'affaissèrent, les unes après les autres.
+
+Gareth roula sur le côté avant que le corps de la créature ne s'effondre près de lui.
+
+Il resta allongé quelques secondes.
+
+Lyra arriva la première.
+
+— Tu es vivant ?
+
+— Oui.
+
+— Tu as encore cassé quelque chose ?
+
+Il leva son bras.
+
+Une pièce de son armature pendait près de son coude.
+
+— Probablement.
+
+Zack et Luna les rejoignirent. Milo s'assit lourdement, son bras mécanique toujours fixé à l'épaule.
+
+Le guerrier regarda l'hydre.
+
+Puis il tourna les yeux vers ses compagnons.
+
+— Beau travail.
+
+***
+
+L'archère secourue reconnut la créature.
+
+— Nous l'avions déjà rencontrée il y a quelques mois. Elle n'avait que trois têtes. Elle n'était pas aussi grande non plus.
+
+Sous les écailles de l'hydre, près du point où Gareth avait porté son dernier coup, Lyra découvrit une marque sombre.
+
+Un cercle traversé de trois griffes.
+
+Ce n'était ni une peinture ni un objet accroché à la créature. Le dessin était inscrit dans les tissus, entouré de traces de mana.
+
+Gareth le reconnut immédiatement.
+
+— Encore eux.
+
+L'archère expliqua que l'hydre avait changé de territoire. Elle avait abandonné son ancien marécage pour occuper la forêt et attaquait désormais quiconque approchait du sanctuaire.
+
+Zack pensa au général minotaure.
+
+Il leur avait parlé d'un souverain capable d'offrir aux monstres la force de dépasser leurs limites.
+
+À Dornheim, ces paroles lui avaient paru être une menace.
+
+Il avait désormais devant lui les conséquences possibles de cette promesse.
+
+Ils ramenèrent les blessés à Valcrest, où la guilde transmit le rapport aux autres cités.
+
+***
+
+Quelques jours plus tard, Zack réussit à remettre en place un petit module détachable d'Atlas en s'aidant de son inventaire et de sa synchronisation.
+
+Les attaches s'alignèrent sous l'effet de son mana. Il dut encore les verrouiller à la main.
+
+Il nota le résultat. Ce n'était pas un assemblage instantané, mais c'était un début.
+
+Gareth apporta les éléments endommagés de son armature.
+
+Lyra posa son module flottant à côté d'eux.
+
+Luna arriva avec Milo et une nouvelle liste de choses qu'ils souhaitaient améliorer.
+
+Borin examina l'établi, où plus aucun espace n'était libre.
+
+— Vous allez finir par avoir besoin de votre propre atelier.
+
+Zack regarda autour de lui.
+
+L'idée lui plaisait.
+
+Avant qu'il ait pu répondre, Gareth déposa une lettre de la guilde devant lui.
+
+— Tu te souviens de notre ami des montagnes ?
+
+Zack ouvrit le document.
+
+Le dragon rouge avait été aperçu près du mont Keld. Les éclaireurs qui l'avaient observé affirmaient que son aile était guérie.
+
+Il contempla Atlas.
+
+Quatre secondes de vol stationnaire.
+
+C'était encore bien trop peu.
+
+Il ressortit les dessins qu'il avait abandonnés après le sauvetage de Rochemont et les étala sur l'établi.
+
+Lyra se pencha à côté de lui.
+
+— Tu comptes vraiment recommencer ?
+
+Zack sourit.
+
+— Cette fois, on ira le chercher là-haut.
