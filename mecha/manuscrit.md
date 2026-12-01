@@ -6178,3 +6178,553 @@ Elle recommença.
 Loin au-dessus des galeries, le cri d'une créature traversa les sommets.
 
 Le Titan continua son travail.
+
+## Tome 1 — Chapitre 15 : Dépasser ses limites
+
+Le premier jour où Gareth réussit à traverser la salle sans sa canne, personne ne l'applaudit.
+
+Elena lui demanda simplement de recommencer.
+
+Il fit demi-tour, posa prudemment le pied gauche devant lui et parcourut la même distance. Une douleur remonta jusqu'à son genou.
+
+— C'est suffisant pour aujourd'hui.
+
+— Je peux continuer.
+
+— Tu peux aussi recommencer six semaines de soins. À toi de choisir.
+
+Gareth s'assit.
+
+Depuis leur retour des ruines, il avait assisté à tous les entraînements de ses compagnons sans pouvoir y participer. Au début, il avait vécu cette situation comme une humiliation. Puis Zack lui avait demandé de superviser les essais de ses nouvelles machines.
+
+Il avait découvert qu'il était possible d'être utile sans tenir une épée.
+
+Dans la pièce voisine, Luna disposait de petites pierres autour de Milo. Une vieille Golemancienne de Valcrest lui avait appris à reconnaître les variations de son noyau et à lui transmettre son mana par petites quantités, sans le contraindre à reconstruire son enveloppe.
+
+Pendant les premières semaines, rien n'avait bougé.
+
+La fissure qui traversait le petit corps du golem s'était lentement refermée, mais son ancienne force ne revenait pas.
+
+Un matin, Luna aperçut un caillou qui tremblait.
+
+Milo tendait les bras vers lui.
+
+La pierre roula de quelques centimètres.
+
+La fillette se mit à pleurer.
+
+Milo abandonna aussitôt son exercice et se précipita contre elle. Il lui tapota maladroitement le menton, comme elle avait l'habitude de le faire lorsqu'il était contrarié.
+
+— Je suis contente, idiot.
+
+Elle le serra contre elle.
+
+— Je suis vraiment contente.
+
+Zack les observait depuis la porte. Il avait conçu plusieurs instruments pour mesurer la circulation du mana autour du golem, mais aucun d'entre eux n'avait accéléré sa guérison.
+
+Il avait fallu du temps, les connaissances d'une Golemancienne et la patience de Luna.
+
+Pour un homme habitué à démonter ce qui ne fonctionnait plus, cette leçon avait été difficile à accepter.
+
+***
+
+L'ancien entrepôt se trouvait à la limite du quartier des artisans.
+
+Son toit était assez haut pour accueillir Atlas. Deux grandes portes donnaient sur une cour, et une succession de salles abandonnées pouvait servir de réserves, de chambres ou d'espaces de travail.
+
+Borin remit les clés à Zack.
+
+— Le propriétaire accepte de vous le louer pour un an. À condition que vous répariez les portes.
+
+— Les deux ?
+
+— Les quatre. Il y en a deux derrière.
+
+Zack découvrit également que le toit fuyait.
+
+Il se mit à rire en pensant à son ancien atelier.
+
+— Certaines choses ne changent jamais.
+
+Doran arriva quelques jours plus tard avec un chargement de métal et de pièces préparées dans sa forge. Il avait appris par Nell que Zack souhaitait ouvrir son propre établissement.
+
+— Je me suis dit que j'allais voir ce que tu étais devenu.
+
+Il contourna Atlas en silence.
+
+Il s'arrêta devant l'épée du gardien, examina les propulseurs et passa un long moment à observer les articulations qu'il avait autrefois aidé Zack à protéger.
+
+— Tu as bien changé, mon garçon.
+
+— J'ai eu de bons professeurs.
+
+Doran lui donna une tape sur l'épaule.
+
+— Alors, montre-moi ce que je ne connais pas encore.
+
+Il avait apporté des nouvelles de Bram, de Mira et de leurs enfants. Le village se portait bien, même si les récoltes avaient souffert de l'augmentation du prix des outils et des transports. Les enfants demandaient régulièrement quand le géant de métal reviendrait.
+
+Luna annonça qu'ils iraient les voir dès que Milo serait rétabli.
+
+En attendant, il fallait financer l'atelier.
+
+Zack ne pouvait pas consacrer toutes leurs économies à Atlas. Avec Borin et Doran, il entreprit donc de fabriquer des appareils beaucoup plus simples : renforts pour les ouvriers, systèmes d'assistance au levage, dispositifs de manutention alimentés par des cristaux ordinaires.
+
+Les premiers clients furent les artisans du quartier. Puis des marchands vinrent leur demander de réparer des mécanismes qu'ils auraient autrement dû remplacer.
+
+Atlas reprit même du service pour transporter de lourdes marchandises.
+
+Cela rappelait à Zack ses premiers contrats au village, à une différence près : il n'était plus seul à organiser le travail.
+
+Lyra gérait les enchantements. Gareth établissait les priorités et les délais. Luna connaissait bientôt la moitié des commerçants de la rue. Quant à Milo, il apprit à trier les pièces par taille, malgré une tendance à mettre de côté les cristaux qui lui plaisaient.
+
+Au-dessus de la grande porte, Doran fixa une enseigne.
+
+ATELIER ATLAS.
+
+Zack la contempla longtemps.
+
+Dans son ancien monde, personne n'aurait misé sur lui pour ouvrir un établissement de cette taille.
+
+Ici, il venait d'en franchir le seuil avec ses amis.
+
+***
+
+La reconstruction d'Atlas commença par une décision que Zack aurait jugée absurde quelques mois auparavant.
+
+Il renonça à faire de sa machine un modèle capable de tout accomplir dans une seule configuration.
+
+La protection supplémentaire augmentait son poids. Les propulseurs devaient fournir davantage d'énergie. Les pièces prévues pour absorber les chocs limitaient certains mouvements. Chaque amélioration ajoutait une contrainte à l'ensemble.
+
+— Alors pourquoi ne pas choisir avant de combattre ? demanda Lyra.
+
+Ils étudièrent deux configurations.
+
+La première conservait des plaques légères et des propulseurs plus performants, avec des stabilisateurs permettant de modifier rapidement la direction d'Atlas. Elle privilégiait la vitesse et l'autonomie aérienne.
+
+La seconde associait un blindage renforcé, des supports d'articulation plus résistants et un large bouclier métallique que l'aspiration lithique pouvait compléter. Atlas pourrait encaisser des efforts considérables, mais ses propulseurs ne lui permettraient plus de voler durablement.
+
+Les deux configurations utiliseraient le même châssis et le même noyau.
+
+Zack prépara les pièces dans son inventaire. Grâce à l'assemblage mécanique assisté, il parvenait à remplacer plusieurs modules sans devoir démonter entièrement la machine.
+
+Le changement exigeait encore un arrêt, une position stable et plusieurs dizaines de secondes de concentration.
+
+Mais il pouvait enfin adapter Atlas à une situation sans retourner à la forge.
+
+Il réserva ensuite une partie de son travail à des créations plus petites.
+
+La première, haute d'une quarantaine de centimètres, marchait sur quatre pattes articulées. Elle pouvait transporter des cristaux, observer un passage ou poser une pièce de rechange à proximité de la machine.
+
+La seconde possédait un petit dispositif de sustentation, inspiré des modules de Lyra. Elle pouvait servir de relais de communication et déplacer des objets légers.
+
+Il les baptisa simplement les Auxiliaires.
+
+Son véritable objectif était de les contrôler tout en utilisant Atlas.
+
+Pendant plusieurs jours, il échoua. Dès qu'il se concentrait sur l'une des machines, l'autre s'arrêtait. Lorsqu'il tentait de diriger les trois simultanément, les ordres se mélangeaient.
+
+Gareth, assis au bord de la cour, lui fit remarquer qu'il essayait encore de tout faire lui-même.
+
+— Donne-leur des tâches, pas des mouvements.
+
+Zack modifia son approche.
+
+Atlas reçut l'ordre de garder une porte. Le premier Auxiliaire devait rejoindre un point précis avec une pièce de rechange. Le second devait rester au-dessus de la zone d'essai.
+
+Cette fois, les trois machines continuèrent leur travail.
+
+Zack avança entre elles, modifia la destination de l'Auxiliaire terrestre, puis rappela le module volant sans interrompre le mouvement défensif d'Atlas.
+
+Une notification apparut.
+
+**Mécanomancien — Niveau 4.**
+
+**Commandement mécanique multiple — Niveau 1.**
+
+Il ne percevait pas chacune des articulations de ses créations en permanence. Les ordres complexes exigeaient toujours toute son attention. Mais il pouvait désormais maintenir plusieurs séquences indépendantes, modifier leurs priorités et reprendre le contrôle direct d'une machine lorsque la situation l'exigeait.
+
+Gareth hocha la tête.
+
+— Maintenant, on va pouvoir travailler.
+
+***
+
+La première fois que Zack affronta Gareth avec sa nouvelle armure personnelle, il perdit son épée au bout de dix secondes.
+
+Elena avait enfin autorisé le guerrier à reprendre progressivement l'entraînement. Il portait une armature complète, dont les renforts descendaient le long de ses jambes et remontaient jusqu'à ses épaules. De petits dispositifs d'impulsion accompagnaient certains déplacements, sans jamais soulever complètement son corps.
+
+Gareth avait insisté pour que l'armure puisse fonctionner en mode passif. Si sa réserve de mana était épuisée, elle ne devait pas devenir une prison.
+
+Zack, lui, portait une protection légère autour du torse, des bras et des jambes. Il pouvait effectuer des accélérations courtes, absorber une partie des chocs et stabiliser ses appuis lorsqu'il utilisait son renforcement physique.
+
+Gareth lui rendit son épée.
+
+— Tu regardes encore trop la mienne.
+
+— Je sais.
+
+— Alors pourquoi tu continues ?
+
+Zack ne répondit pas.
+
+Au deuxième échange, il activa son armure et se déporta sur la droite. Gareth suivit son mouvement. Zack ralentit volontairement, puis changea de direction au moment où le guerrier s'apprêtait à le rejoindre.
+
+Une silhouette métallique se dressa derrière eux.
+
+Atlas, déployé à quelques mètres de Gareth, effectua un mouvement de son bras gauche.
+
+Le guerrier esquiva et se retrouva face à Zack.
+
+Cette fois, les deux adversaires attaquèrent ensemble.
+
+Gareth dévia la lame de Zack, passa sous le bras d'Atlas et recula hors de leur portée.
+
+— Voilà. Continue.
+
+Zack n'essaya pas de faire combattre Atlas comme s'il se trouvait dans le cockpit. Il lui confia des enchaînements simples, conçus pour modifier le terrain autour de son adversaire.
+
+Atlas fermait une ouverture. Zack exploitait une autre direction.
+
+Lorsque le guerrier se rapprochait de la machine, Zack pouvait interrompre sa propre attaque pour modifier les ordres du mecha.
+
+Ils appelèrent cette technique **Double assaut**.
+
+Ils travaillèrent également sur une variante de son déploiement spatial. Atlas pouvait disparaître après avoir terminé une séquence, puis réapparaître dans un nouvel espace dégagé, à condition que Zack soit à portée et que le cockpit reste vide.
+
+**Éclipse.**
+
+Gareth ne tarda pas à trouver une manière de la contrer.
+
+Il se rapprocha suffisamment de Zack pour l'empêcher de consacrer toute son attention au redéploiement.
+
+— Ton Titan fera pareil, lui expliqua-t-il. Il sait déjà que tu peux faire apparaître Atlas derrière lui.
+
+Zack acquiesça.
+
+Une botte secrète n'avait de valeur que tant qu'elle obligeait l'adversaire à prendre une décision difficile.
+
+Ils reprirent l'entraînement.
+
+De son côté, Lyra avait transformé ses deux modules flottants.
+
+Elle avait remplacé les anciens supports de cristal par des chambres interchangeables. Chacune permettait de concentrer un élément et de le libérer à distance, sous le contrôle de son bâton.
+
+Elle ne voulait plus simplement reproduire ses sorts habituels depuis deux positions différentes.
+
+Elle dirigea son premier module vers une cible de pierre.
+
+Une lance de glace jaillit.
+
+Le second se plaça derrière la cible et projeta un courant d'air qui dispersa les fragments.
+
+— Maintenant, imagine un adversaire qui attaque quelqu'un à vingt pas de moi.
+
+Elle orienta son bâton.
+
+Une barrière de glace se forma à proximité du premier module.
+
+Zack leva les yeux.
+
+— Tu viens de protéger quelqu'un sans être à côté de lui.
+
+— C'est l'idée.
+
+La barrière était moins résistante que celle qu'elle aurait produite directement. Elle devait rester attentive à la position de ses appareils et à leur alimentation.
+
+Mais elle pouvait désormais défendre un compagnon tout en combattant sur un autre front.
+
+Lyra passa les jours suivants à développer une artillerie élémentaire mobile. Elle demanda à Zack de ne modifier que les éléments mécaniques qu'elle lui désignait.
+
+Le reste, elle voulait le concevoir elle-même.
+
+***
+
+Lorsque Milo atteignit enfin la taille d'un homme, Luna interrompit immédiatement l'exercice.
+
+— Ça suffit.
+
+Le golem protesta.
+
+— Demain.
+
+Il croisa les bras.
+
+Luna croisa les siens.
+
+Milo céda le premier.
+
+La Golemancienne qui suivait son rétablissement leur avait expliqué que sa capacité à attirer des pierres était revenue avant son endurance. Une croissance trop rapide risquait de rouvrir les fissures de son enveloppe.
+
+Au cours des semaines suivantes, Milo augmenta progressivement sa taille.
+
+Zack avait préparé pour lui une structure composée de segments indépendants. Plutôt qu'un bras unique, il disposait désormais de renforts pour ses deux membres, ses épaules et le haut de son dos. Ces pièces s'intégraient à son enveloppe rocheuse et répartissaient les efforts sur plusieurs points d'appui.
+
+Luna refusa que l'ensemble soit relié directement au noyau de Milo.
+
+Elle avait compris ce qui l'avait blessé dans les ruines.
+
+Il avait continué à soutenir le plafond bien après avoir atteint ses limites, incapable de dégager son bras sans mettre Gareth en danger.
+
+Avec Zack, elle conçut un dispositif permettant à Milo de libérer chaque segment indépendamment.
+
+Son propre équipement se composait d'un bracelet de coordination, d'une protection légère et d'un bouclier capable de transmettre des signaux aux Auxiliaires.
+
+Elle pouvait ainsi indiquer une zone à protéger, demander le transport d'un cristal ou avertir Zack lorsqu'un élément de l'armature de Milo devenait instable.
+
+Les signaux ne commandaient pas le golem.
+
+Ils l'aidaient à décider.
+
+— Tu veux essayer ? demanda-t-elle.
+
+Milo observa les pièces disposées devant lui.
+
+Il recula d'abord.
+
+Luna attendit.
+
+Puis le petit golem s'approcha et posa une main contre l'un des renforts.
+
+Une pierre roula vers lui.
+
+Une seconde la rejoignit.
+
+Il grandit lentement, jusqu'à dépasser la taille d'Atlas.
+
+Lorsque les éléments mécaniques furent fixés, il bougea chaque membre avec précaution. Il détacha volontairement un avant-bras, le remit en place et leva les deux poings.
+
+Luna sourit.
+
+— Tu vois ? C'est toi qui choisis.
+
+Milo hocha la tête.
+
+Il se tourna vers Atlas.
+
+Zack déploya le mecha dans sa configuration lourde. Les deux géants avancèrent côte à côte, en disposant leurs protections de manière à couvrir un espace beaucoup plus large que chacun d'eux séparément.
+
+Gareth et Lyra traversèrent la cour derrière eux.
+
+Lorsque Zack déclencha une projection lithique, Milo referma son propre bouclier pour couvrir l'ouverture.
+
+Ils inversèrent ensuite leurs rôles.
+
+— Forteresse jumelle ! annonça Luna.
+
+Cette fois, elle ne se contentait pas d'encourager ses compagnons.
+
+Elle leur indiquait les positions et le moment où chacun devait prendre le relais.
+
+***
+
+Le dernier entraînement de l'équipe ne ressembla pas aux précédents.
+
+Gareth avait disposé plusieurs cibles mobiles dans la carrière. Il avait demandé à Borin de préparer des masses suspendues, capables de descendre à différents moments.
+
+Le but était de traverser le terrain en protégeant trois mannequins.
+
+Zack commença dans Atlas, puis quitta son cockpit et déploya sa machine sous le contrôle de Sentinelle. Il rejoignit Gareth à pied.
+
+Lyra plaça ses deux canons élémentaires de part et d'autre du parcours.
+
+Milo avançait avec Luna.
+
+Une première masse descendit.
+
+Gareth activa son armature et projeta une lame de mana que Lyra enveloppa d'électricité.
+
+Le Tonnerre d'acier traversa la cible.
+
+Une seconde masse descendit sur le côté opposé.
+
+Zack fit apparaître l'épée du gardien au-dessus d'un espace libre. Le dispositif fixé à sa poignée libéra une impulsion plus précise que lors de leur affrontement à Bracken.
+
+La lame frappa la cible, puis revint vers Atlas.
+
+Milo protégea les mannequins pendant que le mecha récupérait son arme.
+
+Gareth interrompit l'exercice.
+
+— On peut faire mieux.
+
+Il désigna la position d'Atlas.
+
+— Pourquoi attendre qu'il prenne de la vitesse tout seul ?
+
+Zack suivit son regard jusqu'à Milo.
+
+Ils essayèrent d'abord avec une masse inerte, préparée pour reproduire une partie du poids d'Atlas. Milo fléchit les jambes et la projeta vers une zone dégagée.
+
+Elle retomba beaucoup plus près que prévu.
+
+Ils recommencèrent en modifiant la position des pieds du golem et l'angle de lancement.
+
+La troisième tentative fut suffisamment concluante pour que Zack accepte un essai avec Atlas, dans sa configuration légère et sans pilote.
+
+Milo souleva la machine en s'appuyant sur les renforts de son ossature.
+
+Luna surveilla les signaux de charge.
+
+— Maintenant !
+
+Milo lança Atlas vers le haut et vers l'avant.
+
+Les propulseurs du mecha s'allumèrent après la séparation.
+
+Atlas franchit la première cible, corrigea son inclinaison et atterrit derrière elle.
+
+Zack se précipita vers sa machine.
+
+Les fixations du dos avaient tenu.
+
+Milo, en revanche, s'assit lourdement. Son enveloppe minérale avait perdu plusieurs blocs.
+
+Luna interrompit l'essai.
+
+— Une fois, pas deux.
+
+Zack accepta.
+
+La **Catapulte céleste** venait de leur offrir une possibilité nouvelle. Elle ne pouvait toutefois pas être employée sans suffisamment d'espace, une trajectoire préparée et une parfaite coordination entre Milo, Luna et Atlas.
+
+Ils avaient encore beaucoup à apprendre.
+
+Mais lorsqu'ils observèrent les résultats de l'entraînement, aucun d'eux ne put nier le chemin parcouru.
+
+Ils n'étaient plus cinq aventuriers possédant de bons équipements.
+
+Ils avaient commencé à construire une manière de combattre qui leur appartenait.
+
+***
+
+Silas travaillait désormais sous la surveillance de la guilde.
+
+Il avait remis ses carnets, ses cartes et le dispositif qu'il avait utilisé dans les ruines. On lui avait interdit de reprendre ses expéditions seul.
+
+Zack lui rendit visite à plusieurs reprises.
+
+Ensemble, ils tentèrent de déchiffrer les signes associés à son noyau. Une partie des inscriptions semblait décrire un transfert entre deux emplacements éloignés, mais la destination et les conditions du passage restaient inconnues.
+
+Silas avait également découvert une distinction essentielle entre deux familles de noyaux.
+
+Les premiers étaient conçus pour coopérer avec un être vivant. Les seconds cherchaient à se maintenir en activité, à se reconstruire et à s'adapter à leur environnement.
+
+— Le tien appartient probablement à la première famille, expliqua-t-il.
+
+— Et celui du Titan à la seconde.
+
+— C'est ce que je crains.
+
+Zack referma le carnet.
+
+— Tu dois transmettre tout ce que tu sais aux autres chercheurs.
+
+— Je le ferai.
+
+— Même les choses qui risquent de prouver que tu t'es trompé pendant vingt ans.
+
+Silas acquiesça.
+
+Ils ne redevinrent pas amis ce jour-là.
+
+Mais l'explorateur commença à comprendre qu'il pouvait encore être utile sans posséder ce qu'il recherchait.
+
+***
+
+À plusieurs journées de Valcrest, les lieutenants du souverain des monstres s'étaient rassemblés autour d'une table de pierre.
+
+Le Roi des géants déposa un rapport sur la surface.
+
+— Les cités humaines renforcent leurs routes. Leurs aventuriers interviennent de plus en plus loin.
+
+Une silhouette se tenait à l'autre extrémité de la salle.
+
+Les monstres présents avaient cessé de parler dès son arrivée.
+
+— Nous ne pouvons pas attendre qu'ils réunissent leurs forces.
+
+Le souverain posa sa main sur la carte.
+
+Dornheim, Bracken, Valcrest.
+
+Puis les villages qui alimentaient les grandes cités.
+
+— Nous avancerons sur plusieurs fronts. Ils devront choisir ce qu'ils souhaitent défendre.
+
+Le Roi des géants observa les symboles qui représentaient les petites communautés humaines.
+
+— Et ceux qui ne portent pas d'armes ?
+
+Le souverain retira sa main.
+
+— Ils peuvent quitter les terres que nous revendiquons.
+
+— Et s'ils refusent ?
+
+Un silence parcourut la salle.
+
+— Alors ils auront choisi leur camp.
+
+Le géant inclina la tête, sans répondre.
+
+***
+
+Le soir où Zack termina le montage des dernières plaques d'Atlas, Riven entra dans l'atelier sans frapper.
+
+Son manteau était couvert de boue.
+
+— Vous avez entendu les nouvelles ?
+
+Gareth se leva.
+
+— Quelles nouvelles ?
+
+Riven déroula une carte annotée par les éclaireurs de la guilde.
+
+Des attaques avaient été signalées dans plusieurs régions. Des convois avaient disparu. La commandante Elara demandait des renforts, tandis que des groupes de monstres avançaient vers les villages situés à l'ouest de Valcrest.
+
+Doran s'approcha de la carte.
+
+Il posa un doigt sur la vallée.
+
+— C'est chez nous.
+
+Zack reconnut le chemin qu'il avait emprunté le jour de son arrivée dans ce monde.
+
+Le village de Bram et de Mira se trouvait sur l'un des axes de progression de l'armée.
+
+Luna saisit Milo.
+
+— Il faut y aller.
+
+Gareth regarda Elena, venue vérifier l'état de sa jambe.
+
+La guérisseuse lui tendit son équipement.
+
+— Tu peux reprendre le combat. Mais si tu sens une douleur inhabituelle, tu t'arrêtes.
+
+Il lui adressa un signe de tête.
+
+Lyra rangea ses cristaux. Doran courut prévenir les artisans. Riven retourna chercher son équipe.
+
+Zack contempla les deux configurations d'Atlas, les modules de rechange, les Auxiliaires et les équipements qu'ils n'avaient pas encore fini de tester.
+
+Il aurait aimé disposer de quelques semaines supplémentaires.
+
+Il n'en avait plus.
+
+Les portes de l'atelier s'ouvrirent.
+
+— Tout le monde est prêt ?
+
+Gareth prit sa place à ses côtés.
+
+— On le sera en chemin.
+
+Zack posa la main contre le pied d'Atlas.
+
+La machine disparut.
+
+Pour la première fois depuis qu'ils avaient ouvert leur atelier, l'enseigne au-dessus des portes se balança dans une cour entièrement vide.
