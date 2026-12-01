@@ -4782,289 +4782,258 @@ Il pouvait voler. Il ne pouvait pas encore se permettre de rester longtemps dans
 
 Il lui faudrait choisir ses moments.
 
-***
-
-Les cartes de la guilde montraient plusieurs passages entre le mont Keld et les plaines. Depuis la réapparition du dragon, les marchands avaient abandonné la route la plus courte. Le détour imposait plusieurs journées supplémentaires de voyage.
-
-Gareth proposa de reconnaître les environs avant de s'engager.
-
-Ils passèrent une nuit sur un plateau d'où ils pouvaient observer les mouvements de la créature. Le dragon descendait à la tombée du jour pour chasser les troupeaux sauvages, puis regagnait les falaises. À deux reprises, il s'aventura vers les fermes de la vallée.
-
-Zack suivit sa silhouette à travers ses instruments optiques.
-
-Son aile avait effectivement guéri.
-
-Il aurait aimé le savoir moins rapide.
-
-— On pourrait attendre qu'il se pose, suggéra Gareth.
-
-— Et s'il s'envole en plein combat, nous voilà revenus à Rochemont.
-
-Lyra dessina plusieurs cercles sur leur carte.
-
-— Il emprunte presque toujours cette gorge pour quitter les montagnes. Si on le détourne vers le plateau, il ne pourra pas rejoindre les villages sans passer devant nous.
-
-Luna se pencha par-dessus son épaule.
-
-— Et si on fait semblant de partir ?
-
-Les adultes la regardèrent.
-
-— Quand Milo veut jouer avec quelqu'un et que la personne s'en va, il lui court après. Peut-être que le dragon fera pareil avec Atlas.
-
-Milo protesta en tapant doucement du poing sur le sol.
-
-— Je ne dis pas que tu es un dragon !
-
-Zack réfléchit. La créature lui avait déjà témoigné une attention particulière lors de leur affrontement. Si elle reconnaissait Atlas, elle pourrait le poursuivre. Le plateau, éloigné des habitations, leur offrirait un espace dégagé et suffisamment de roches pour que Milo puisse grandir.
-
-Ils décidèrent de tenter cette approche, avec une condition imposée par Gareth : si Zack ne parvenait pas à revenir vers le plateau avant d'épuiser ses réserves, l'équipe se retirerait.
-
-— Même si le dragon est blessé, insista-t-il.
-
-Zack accepta.
 
 ***
 
-Au matin, Atlas apparut sur une crête rocheuse.
+La guilde avait fermé le passage du mont Keld. Les marchands qui empruntaient cette route devaient désormais effectuer un détour de plusieurs jours, et les patrouilles n'osaient plus s'aventurer jusqu'aux crêtes.
 
-Le dragon le vit presque aussitôt.
+Le rapport remis à Gareth ne demandait pas d'abattre le dragon.
 
-Il quitta sa corniche, déploya ses ailes et descendit vers le géant métallique. Zack leva son épée puis tourna le dos à la créature.
+Il fallait déterminer s'il occupait toujours les montagnes et trouver un itinéraire qui permettrait de rétablir les échanges sans exposer les voyageurs à son souffle.
 
-Il sauta dans le vide.
+— On pourrait profiter de l'occasion pour en finir avec lui, suggéra Zack.
 
-La chute lui arracha un cri qu'il fut heureux de ne pas transmettre sur son haut-parleur.
+Gareth posa un doigt sur la carte.
 
-Les propulseurs s'activèrent.
+— Tu viens de voler une minute et vingt secondes, sur un terrain parfaitement dégagé. Lui, il vit là-haut.
 
-Atlas rasa la pente, les jambes repliées et l'épée maintenue contre son flanc. Il contourna une avancée rocheuse avant de remonter vers la lumière.
+Zack suivit les courbes qui représentaient les versants.
 
-Derrière lui, le dragon rugit.
+Il se souvenait de Rochemont. Le dragon avait incendié des maisons, et Atlas n'avait pu l'atteindre qu'en profitant d'une erreur de trajectoire. Il aurait aimé prendre sa revanche.
 
-Le plan de Luna avait fonctionné.
+Mais à cette altitude, une seule mauvaise manœuvre pouvait le précipiter au fond d'un ravin.
 
-Beaucoup trop bien.
+— On commence par reconnaître les lieux, concéda-t-il.
 
-Une gerbe de flammes passa au-dessus du cockpit. Zack plongea, puis corrigea l'inclinaison d'Atlas pour éviter une paroi qui approchait à une vitesse inquiétante.
+Ils rejoignirent les montagnes avec un géomètre de la guilde, une femme nommée Maëra. Elle connaissait les anciennes voies de passage et portait sur son dos un appareil de mesure constitué de deux anneaux runiques.
 
-Le dragon arriva sur sa droite.
+Luna lui demanda ce qu'il faisait.
 
-Zack releva l'épée pour dévier ses griffes. Le contact fit tourner Atlas sur lui-même. Il coupa brièvement la poussée, laissa la machine basculer et réactiva les modules au moment où ses pieds se retrouvèrent orientés vers la falaise.
+— Il indique les variations du relief. Ça m'aide à déterminer si une pente est praticable.
 
-Atlas bondit dans la direction opposée.
+— Même quand on ne voit pas le sol ?
 
-Le dragon le dépassa.
+Maëra sourit.
 
-Zack profita de cette ouverture pour revenir vers lui. Son épée traça une longue courbe qui arracha plusieurs écailles au flanc de la créature.
+— À condition de savoir lire les indications.
 
-Le dragon replia une aile.
+Zack tendit l'oreille.
 
-Il pivota dans les airs et frappa Atlas de sa queue.
-
-Zack réussit à accompagner le mouvement plutôt qu'à le contrer. Le paysage tourna autour du cockpit. Il stabilisa sa machine, observa la position du dragon et repartit vers le plateau.
-
-Il n'avait plus que quelques dizaines de secondes de propulsion.
-
-Il ne chercha pas à frapper une nouvelle fois.
+Il venait de trouver quelqu'un avec qui il aurait beaucoup de choses à échanger.
 
 ***
 
-Sur la hauteur, Lyra avait envoyé son module flottant au-dessus d'un groupe de rochers. Une petite colonne lumineuse signalait à Zack la limite du plateau.
+Le premier passage leur apparut au terme d'une journée de marche. Une bande de roche étroite longeait une paroi abrupte avant de disparaître derrière un éperon.
 
-Gareth surveillait la gorge.
+Maëra s'arrêta.
 
-— Il arrive trop vite.
+— Le chemin s'est effondré.
 
-Atlas franchit la crête et descendit vers le sol. Le dragon suivait de près.
+Au-delà de l'éperon, plusieurs dizaines de mètres de piste avaient disparu. Il ne restait qu'un vide entre deux versants. Sur la rive opposée, d'anciens poteaux de pierre indiquaient la direction de la route.
 
-Zack effectua une dernière impulsion pour freiner. Ses pieds heurtèrent la pierre, glissèrent sur quelques mètres et s'immobilisèrent.
+— Il existe un autre chemin, expliqua-t-elle. Mais personne ne l'a emprunté depuis des années. Il faudrait vérifier où il rejoint la vallée.
 
-La créature allait se poser devant lui.
+Lyra déploya son module flottant et le fit avancer au-delà de l'éperon. La petite machine dériva sous l'effet du vent.
 
-Mais elle changea de direction.
+Elle la ramena près d'elle.
 
-Elle s'élança vers le passage qui menait à la vallée.
+— Je ne peux pas la maintenir là-bas. Les courants sont trop forts.
 
-— Luna !
+Zack examina la distance jusqu'au versant opposé.
 
-Le sol trembla.
+Pour une fois, Atlas n'avait pas besoin de vaincre quoi que ce soit. Il pouvait simplement atteindre un endroit où aucun d'eux ne pouvait se rendre à pied.
 
-Milo grandit parmi les éboulis, son bras mécanique se refermant autour d'un bloc de pierre. Il lança celui-ci devant la créature. Lyra déploya un courant d'air chargé de poussière sur le passage, dissimulant les rochers.
+Il déploya sa machine sur une portion suffisamment large de la piste.
 
-Le dragon remonta brusquement.
+— Je vais voir.
 
-Il ne cherchait pas à risquer ses ailes au milieu de l'obstacle.
+Gareth attacha une pièce de tissu orange au bout d'un poteau, pour lui fournir un repère visuel.
 
-Gareth s'était déplacé sur un promontoire. Il projeta plusieurs croissants de mana successifs, non pour atteindre les zones les plus épaisses du blindage naturel, mais pour rendre l'approche du passage désagréable.
+— Et tu reviens avant d'entamer ta réserve de secours.
 
-La créature se détourna, irritée, et revint vers Atlas.
+Zack monta dans le cockpit.
 
-— Il est revenu ! annonça Luna.
+La traversée fut beaucoup moins confortable que son essai à Valcrest.
 
-Zack remplaçait déjà les cristaux de la réserve de propulsion. Il n'avait pas le temps de remettre toute son énergie à niveau. Deux recharges partielles, préparées avant le départ, attendaient dans son inventaire.
+Dès qu'Atlas quitta la roche, le vent le repoussa vers la paroi. Zack corrigea son inclinaison trop brutalement et dut recommencer dans l'autre sens. Il finit par cesser de lutter contre chaque variation. La machine dériva légèrement, mais il retrouva une trajectoire stable.
 
-Le dragon fondit sur lui.
+En dessous, les arbres étaient si loin qu'il ne distinguait plus leurs branches.
 
-Atlas saisit un rocher et le lança à sa rencontre, puis se propulsa vers la gauche. Les griffes du dragon labourèrent la pierre à l'endroit qu'il venait de quitter.
+Il atteignit l'autre rive, se posa et coupa les propulseurs.
 
-Le mecha se releva en tournant son épée.
+À quelques mètres de lui, une ancienne piste montait vers une terrasse naturelle.
 
-Cette fois, Zack ne visa pas la tête.
+Il consulta ses instruments optiques. Des bornes subsistaient le long du chemin. Elles menaient vers une seconde gorge, à l'écart de celle que les patrouilles avaient signalée comme territoire du dragon.
 
-Il accompagna le mouvement du dragon, laissant la lame glisser le long de ses protections. Lorsque la créature tenta de s'élever, il bondit avec elle et la frappa sous le ventre.
+Zack transmit ses observations à Maëra à l'aide des signaux qu'ils avaient convenus.
 
-Le dragon s'éloigna en rugissant.
-
-Atlas retomba sur le plateau.
-
-Zack attendit.
-
-Un instant plus tard, la créature recommença son attaque.
+Il s'apprêtait à repartir lorsqu'un cri strident résonna au-dessus de lui.
 
 ***
 
-Elle ne répétait plus ses plongées de la même façon.
+Une créature aux larges ailes membraneuses surgit de la falaise.
 
-Elle arrivait désormais par le côté, ouvrait ses ailes au dernier moment et tentait de déséquilibrer Atlas avant de souffler ses flammes. Zack dut choisir entre rester au sol, où il disposait de toute la puissance de ses jambes, et s'élever pour éviter la chaleur.
+Elle ressemblait à un poisson aplati, muni d'une longue queue et de deux pattes minuscules. Une seconde apparut derrière elle, puis une dizaine d'autres.
 
-Il finit par choisir une troisième solution.
+Maëra les reconnut depuis l'autre versant.
 
-Au moment où le dragon descendit, Atlas lança son épée.
+— Des raies des cimes ! Elles nichent dans ces rochers !
 
-La créature esquiva la lame comme Zack s'y attendait, puis ouvrit sa gueule en direction du mecha désarmé.
+La première plongea vers Atlas.
 
-Atlas s'éleva brutalement.
+Zack leva son avant-bras. Les griffes glissèrent contre le métal. La créature reprit aussitôt de la hauteur.
 
-Les flammes balayèrent le terrain en dessous de lui.
+Les autres se rassemblèrent.
 
-Zack réactiva le rappel magnétique.
+Il aurait pu utiliser la lame du gardien. Mais ce n'était manifestement pas une troupe organisée pour attaquer les voyageurs. Il venait de se poser trop près d'une colonie.
 
-L'épée, tombée sur une portion dégagée du plateau, revint vers Atlas. Le dragon vit le géant tendre le bras et tenta d'intercepter l'arme.
+Il recula vers le bord du plateau.
 
-Zack coupa l'attraction.
+Les raies le suivirent.
 
-La lame retomba.
+Une d'entre elles fondit vers les modules de son dos au moment où il préparait son décollage.
 
-La créature avait modifié sa trajectoire pour rien.
+Atlas pivota, lança une poignée de gravier et sauta dans le vide.
 
-Atlas plongea à sa rencontre et lui asséna un coup d'épaule. Le dragon fut repoussé sur le côté, suffisamment pour que Zack puisse retourner au sol et rappeler son épée depuis une position stable.
+La machine plongea sous la nuée.
 
-Lyra sourit.
+Les créatures se laissèrent tomber derrière elle. Zack changea de direction. Elles suivirent le mouvement avec une facilité déconcertante.
 
-— Il commence à se battre comme un guerrier.
+Il engagea une courte impulsion latérale, puis inclina Atlas de façon à remonter entre deux pitons rocheux.
 
-— Il commence à ne plus regarder uniquement son arme, corrigea Gareth.
+Une raie se plaça devant son cockpit.
 
-Le dragon s'éleva au-dessus de la crête. Ses ailes battaient plus irrégulièrement. Ses blessures l'avaient ralenti, mais sa taille et son endurance lui donnaient encore un avantage.
+Zack coupa la propulsion.
 
-Zack consulta ses réserves.
+Atlas tomba de quelques mètres. La créature passa au-dessus de lui et il ralluma ses modules avant de reprendre sa trajectoire.
 
-Il lui restait assez de mana pour un dernier vol, à condition de ne pas prolonger la poursuite.
+— Il ne pourra pas toutes les distancer, murmura Lyra.
 
-La créature descendit vers le versant opposé.
+Luna observait les animaux.
 
-Il aurait pu la laisser partir.
+— Elles retournent toujours vers le même rocher après avoir attaqué.
 
-Mais elle prenait de nouveau la direction de la vallée.
+Elle pointa une cavité dans la paroi.
 
-— Je vais la devancer.
+— Elles protègent quelque chose.
 
-— Ne la suis pas au-delà du plateau ! répondit Gareth.
+Gareth fit signe à Zack de s'écarter de la falaise. Lyra orienta son module vers l'extérieur de la gorge et produisit plusieurs éclats de lumière dans une direction opposée aux nids.
 
-Zack engagea ses propulseurs.
+Une partie des créatures se détourna, intriguée.
 
-Atlas s'éleva presque à la verticale, puis bascula vers l'avant. Il ne chercha pas à rattraper le dragon par derrière. Il coupa à travers le ciel, empruntant une trajectoire plus courte jusqu'à l'entrée de la gorge.
+Atlas profita de ce répit pour s'éloigner. Zack ne chercha plus à rejoindre directement ses compagnons. Il suivit le mouvement du vent vers une terrasse inférieure, se posa et attendit que les raies retournent à leur colonie.
 
-La créature tenta de le contourner.
+Il lui restait suffisamment de mana pour rejoindre la piste après une recharge partielle.
 
-Zack plongea devant elle.
+Lorsqu'il retrouva les autres, Maëra avait déjà commencé à dessiner le nouvel itinéraire.
 
-Les deux silhouettes se croisèrent entre les falaises.
+— Vous n'avez pas essayé de les tuer ?
 
-Le dragon leva ses griffes. Atlas se déporta, fit passer son épée au-dessus de son épaule et la ramena d'un mouvement oblique tandis que les ailes de son adversaire se refermaient.
+— Je n'avais aucune raison de le faire.
 
-La lame entailla profondément le flanc déjà blessé.
+Luna sourit en caressant la tête de Milo.
 
-Le dragon heurta Atlas en passant.
-
-Zack perdit de l'altitude.
-
-Il vit la roche se rapprocher et déclencha sa poussée de secours, puis se laissa glisser sur une pente pierreuse.
-
-Plus haut, le dragon tenta de reprendre de la hauteur. Il battit des ailes une fois, deux fois, sans parvenir à stabiliser sa trajectoire.
-
-Il s'abattit sur le plateau.
-
-Atlas se remit debout.
-
-Le dragon leva la tête. Une faible lueur rouge apparut au fond de sa gorge, puis s'éteignit.
-
-Zack s'approcha lentement, l'épée baissée.
-
-La créature essaya de se redresser encore. Ses griffes raclèrent la pierre. Elle retomba.
-
-Il resta longtemps face à elle.
-
-Le dragon qui lui avait paru invincible à Rochemont respirait avec difficulté. Il ne représentait plus une menace immédiate, mais ses blessures étaient trop graves pour qu'il puisse se remettre debout.
-
-Zack acheva le combat d'un seul mouvement.
-
-Puis il coupa ses moteurs.
+— Il a appris.
 
 ***
 
-Lorsque ses compagnons le rejoignirent, personne ne parla de la récompense.
+Le lendemain, l'équipe atteignit une hauteur depuis laquelle on pouvait apercevoir les sommets du mont Keld.
 
-Luna observa le dragon.
+Maëra installa son appareil. Gareth étudiait les traces laissées sur les roches. Lyra observait les variations de vent en faisant évoluer son module à faible distance.
 
-— Il était vraiment grand.
+Zack déploya Atlas et utilisa ses instruments pour examiner une corniche éloignée.
 
-Zack hocha la tête.
+Il découvrit les restes d'un troupeau sauvage. Des griffures profondes entaillaient la pierre et des branches calcinées jonchaient les alentours.
 
-Il avait rêvé de ce combat depuis Rochemont. Il avait imaginé la sensation de voler, le plaisir de prendre sa revanche, le moment où Atlas dépasserait enfin les limites de sa première machine.
+Puis une ombre traversa les nuages.
 
-Il avait éprouvé tout cela.
+Le dragon rouge.
 
-Pourtant, devant cette créature désormais immobile, ce n'était pas la victoire qui lui revenait à l'esprit, mais les maisons incendiées et les familles qui avaient dû abandonner leur village.
+Zack reconnut immédiatement la forme de ses ailes.
 
-Gareth lui posa une main sur l'épaule lorsqu'il descendit.
+L'ancienne blessure n'était plus visible. La créature volait sans difficulté, bien au-dessus des crêtes.
 
-— Tu as tenu parole. Tu n'as pas quitté le plateau pour le poursuivre.
+Il posa machinalement la main sur les commandes de propulsion.
 
-— J'ai failli.
+Quelques semaines plus tôt, il aurait été incapable de l'atteindre.
 
-— C'est la différence qui compte.
+Aujourd'hui, il pouvait au moins essayer.
 
-Ils signalèrent la fin de la menace à la guilde. Une équipe spécialisée devait venir examiner la dépouille et récupérer les matériaux qui pourraient être transportés sans détériorer le site. Zack demanda à réserver une partie des membranes et des écailles, curieux de comprendre leur résistance à la chaleur et leur légèreté.
+Il observa les indicateurs.
 
-Il n'avait encore aucun projet précis pour elles.
+La hauteur du dragon dépassait largement celle de ses essais. Entre lui et la créature s'étendaient plusieurs kilomètres de relief. Il ne connaissait ni les courants de cette partie du massif ni la quantité d'énergie nécessaire pour rentrer.
 
-Avant de quitter la montagne, il fit une dernière vérification de ses propulseurs. La réserve de secours était presque vide.
+Il relâcha les commandes.
 
-— Tu vas les améliorer ? demanda Lyra.
+Le dragon ne descendit pas vers la vallée. Il poursuivit son vol en direction du nord, où les sommets disparaissaient derrière une épaisse couverture de nuages.
 
-— Évidemment. Mais je vais d'abord apprendre à mieux m'en servir.
+Zack le suivit du regard jusqu'à ce qu'il disparaisse.
 
-Elle le regarda, surprise.
+— Tu ne pars pas ? demanda Gareth.
 
-— Ça, c'est nouveau.
+— Non.
+
+Le guerrier acquiesça sans commentaire.
+
+Maëra nota la direction de la créature sur sa carte.
+
+Le dragon avait changé ses habitudes. Rien ne garantissait qu'il ne reviendrait pas, mais les indices recueillis leur permettaient de proposer un passage plus éloigné de ses terrains de chasse.
+
+Il restait du travail avant que la guilde puisse l'ouvrir.
 
 ***
 
-Le retour à Valcrest leur réserva une autre forme de reconnaissance.
+Ils consacrèrent deux journées à reconnaître la route de remplacement. Milo déplaça plusieurs blocs qui barraient une ancienne piste. Gareth traversa les sections étroites pour vérifier les points d'appui, tandis que Lyra signalait à Maëra les endroits où les courants devenaient trop violents.
 
-Un marchand qui avait perdu plusieurs semaines de travail à cause du dragon vint leur serrer la main. À la guilde, les employés retirèrent les avis de fermeture concernant le passage du mont Keld.
+Atlas franchit les ravins pour transporter du matériel d'un versant à l'autre. Zack apprit à utiliser les ascendances pour économiser sa réserve, plutôt que de demander constamment davantage de puissance à ses propulseurs.
+
+Sur une terrasse, ils retrouvèrent un alignement de pierres gravées, à moitié enfouies sous les éboulis. Maëra crut d'abord à d'anciennes bornes.
+
+Zack en dégagea une.
+
+Des traits argentés traversaient la surface sombre de la pierre.
+
+Il s'accroupit.
+
+Le dessin n'était pas identique aux inscriptions des ruines qu'ils avaient explorées avec Silas. Mais les courbes, les raccordements et certaines interruptions lui rappelaient les vestiges des Titans.
+
+Il en releva soigneusement les formes.
+
+— Qu'est-ce que c'est ? demanda Luna.
+
+— Je ne sais pas.
+
+Maëra consulta ses cartes.
+
+— Il y a d'autres traces de constructions anciennes plus au nord. Beaucoup sont devenues inaccessibles avec les éboulements.
+
+Zack regarda la direction dans laquelle le dragon avait disparu.
+
+Il rangea ses notes.
+
+Rien ne prouvait que les deux découvertes avaient un rapport. Mais il aurait aimé pouvoir explorer ces montagnes sans compter chaque seconde de vol.
+
+***
+
+De retour à Valcrest, Maëra remit son rapport à la guilde. Le nouveau passage pourrait être aménagé et placé sous surveillance. Le mont Keld, en revanche, resterait interdit tant que le territoire du dragon n'aurait pas été déterminé.
+
+Zack n'avait gagné ni trophée ni compétence.
+
+Il avait appris à piloter dans les courants, à se servir du relief et à reconnaître les situations où sa machine n'avait pas besoin de se battre.
+
+C'était déjà beaucoup.
 
 Zack se rendit ensuite chez Borin avec les relevés de vol.
 
 Le nain les examina sans dire un mot.
 
-— Tu es revenu avec les deux bras et les deux jambes.
+— Alors, les montagnes ?
 
-— Oui.
+— Plus grandes que sur les cartes.
 
-— Alors, pour une fois, tu vas pouvoir me parler d'autre chose que de réparations.
+— Et ta machine ?
+
+— Elle fonctionne encore.
 
 Zack lui montra ses dessins d'un atelier qu'il aimerait louer.
 
