@@ -6728,3 +6728,565 @@ Zack posa la main contre le pied d'Atlas.
 La machine disparut.
 
 Pour la première fois depuis qu'ils avaient ouvert leur atelier, l'enseigne au-dessus des portes se balança dans une cour entièrement vide.
+
+## Tome 1 — Chapitre 16 : La guerre des deux peuples
+
+Doran fut le premier à reconnaître le moulin.
+
+Son toit dépassait encore des arbres, mais la roue avait cessé de tourner. Au-delà du ruisseau, de la fumée s'élevait derrière la palissade.
+
+— On est trop tard ?
+
+Zack ne répondit pas.
+
+Il dépassa le forgeron, gravit le dernier talus et fit apparaître Atlas au bord du chemin.
+
+Le village où il avait découvert la magie était encerclé par des hommes-lézards. Une partie de la palissade avait été abattue. Des soldats transportaient les sacs de grain que les habitants avaient entreposés pour l'hiver.
+
+Un groupe de villageois s'était retranché dans la forge de Doran.
+
+Zack monta dans le cockpit.
+
+Gareth le rejoignit par le canal de communication que l'Auxiliaire volant relayait entre leurs équipements.
+
+— Attends. Il y a des gens au milieu.
+
+Zack aperçut une petite silhouette qui courait entre deux bâtiments. Un homme-lézard lui barra la route.
+
+Il serra les commandes.
+
+— Je les vois.
+
+Atlas était dans sa configuration légère. Il s'éleva au-dessus de la palissade, passa devant le moulin et se posa entre la forge et les soldats. Le souffle des propulseurs dispersa la poussière de la cour.
+
+Les hommes-lézards reculèrent.
+
+L'un d'eux reconnut la machine.
+
+— Le chevalier de métal !
+
+Zack déploya son bouclier lithique.
+
+— Vous allez poser vos armes.
+
+Un soldat lança sa javeline. Elle se brisa contre les pierres.
+
+Lyra avait déjà envoyé ses deux canons flottants au-dessus des toits. Une barrière de glace se dressa entre les villageois et les assaillants. Gareth traversa l'ouverture dans la palissade avec les aventuriers de Riven.
+
+Les hommes-lézards hésitèrent, puis se replièrent vers le ruisseau, abandonnant une partie des vivres qu'ils avaient chargés.
+
+Zack ne les poursuivit pas.
+
+Il descendit d'Atlas.
+
+Une femme sortit de la forge, le visage noirci par la fumée.
+
+— Zack ?
+
+Mira.
+
+Elle se précipita vers lui et le serra dans ses bras.
+
+— Je savais que tu reviendrais.
+
+Bram apparut à son tour, une bande de tissu nouée autour du front. Derrière lui, les deux enfants observaient Atlas avec une expression que Zack connaissait bien.
+
+— Il a changé ! s'exclama le garçon.
+
+Zack sourit malgré lui.
+
+— Un peu.
+
+Doran passa devant eux et contempla les restes de sa forge. Une partie de son toit s'était effondrée. Son enclume avait disparu.
+
+Il ne dit rien pendant un moment.
+
+Puis il se retroussa les manches.
+
+— Bon. On va avoir besoin de bras.
+
+Milo grandit à ses côtés.
+
+***
+
+La bataille du village n'avait duré que quelques minutes.
+
+La guerre, elle, se déroulait sur des dizaines de kilomètres.
+
+Nell avait reçu des messages de plusieurs relais de la guilde avant que les communications ne soient interrompues. Au sud, les troupes du souverain avaient franchi la frontière de Dornheim. À l'est, des convois entiers étaient réquisitionnés. À l'ouest, les villages perdaient leurs réserves les uns après les autres.
+
+— Ils ne cherchent pas seulement à prendre les grandes villes, expliqua-t-elle en étalant les derniers rapports sur une table. Ils veulent couper ce qui les nourrit.
+
+Gareth examina les cartes.
+
+Le village de Bram se trouvait près d'une route secondaire qui rejoignait Valcrest. Si les soldats du souverain s'emparaient du carrefour situé à quelques kilomètres, plusieurs communautés seraient isolées.
+
+Riven proposa d'y conduire son équipe.
+
+— On peut tenir le carrefour, mais il faudra que quelqu'un fasse parvenir les renforts.
+
+— Je m'en charge, répondit Zack.
+
+Nell lui tendit une lettre portant le sceau d'Elara. La commandante avait regroupé les défenseurs de plusieurs vallées. Elle comptait organiser une contre-offensive depuis les hauteurs plutôt que d'attendre un nouveau siège.
+
+— Elle a besoin de connaître les positions ennemies avant demain.
+
+Zack déploya l'Auxiliaire terrestre, qui se glissa sous un chariot renversé pour récupérer des caisses encore intactes.
+
+Puis il regarda Atlas.
+
+Il pouvait reconnaître les routes depuis les airs. Il pouvait transporter des messages, franchir les zones coupées et intervenir rapidement là où les combattants étaient en difficulté.
+
+Mais il ne pouvait pas être partout.
+
+Gareth posa trois pierres sur la carte.
+
+— Riven et moi, au carrefour. Lyra, tu protèges les convois qui évacuent les villages. Luna, Milo et Doran restent ici jusqu'au départ du dernier groupe.
+
+Luna ouvrit la bouche.
+
+— Et toi ?
+
+— Je te rejoins dès que les renforts arrivent, répondit Gareth.
+
+Zack leva les yeux de la carte.
+
+Autrefois, il aurait essayé de participer à chaque affrontement.
+
+Aujourd'hui, son travail consistait aussi à permettre aux autres de mener les leurs.
+
+***
+
+Le premier vol lui donna une idée de l'ampleur de l'offensive.
+
+Dans les plaines, des colonnes de monstres se déplaçaient entre les champs. Certaines contournaient les habitations, tandis que d'autres transportaient des vivres et des machines de siège.
+
+Atlas survola un pont détruit, se posa sur une hauteur et remplaça une partie de ses cristaux avant de repartir.
+
+Zack reporta les positions sur les cartes de la guilde.
+
+Il découvrit que les troupes ennemies évitaient une région boisée située entre deux collines. Plusieurs chemins y convergeaient pourtant.
+
+Il se posa à la lisière.
+
+Des familles de gobelins et d'hommes-lézards occupaient des abris improvisés. Des enfants jouaient près d'un feu. Une vieille créature distribuait de la nourriture.
+
+À quelques mètres de là, deux soldats surveillaient des chariots.
+
+Zack comprit qu'il observait une communauté déplacée.
+
+Les monstres n'avaient pas seulement amené des armées.
+
+Ils avaient amené des gens qui espéraient s'installer sur les terres conquises.
+
+Un des soldats aperçut Atlas. Il saisit sa lance, mais la vieille créature se plaça devant les enfants.
+
+Zack abaissa son arme.
+
+Il ne s'approcha pas davantage.
+
+Dans son rapport à Elara, il distingua les campements militaires de ceux où vivaient les familles.
+
+Cette guerre lui paraissait déjà beaucoup moins simple que lorsqu'il avait affronté son premier orc dans la forêt.
+
+***
+
+Au carrefour, Gareth combattait depuis près d'une heure.
+
+Les troupes du souverain avaient tenté de franchir la route à trois reprises. Riven et ses compagnons tenaient le versant nord, tandis que Gareth défendait le passage entre les deux collines.
+
+Un troll cuirassé s'avança vers lui, armé d'un marteau.
+
+Gareth activa les renforts de son exosquelette.
+
+Le troll frappa.
+
+Au lieu de bloquer directement le marteau, le guerrier accompagna sa chute, pivota sur sa jambe droite et laissa l'arme s'enfoncer dans la terre. Les mécanismes de ses bras absorbèrent une partie de la pression.
+
+Il riposta avant que son adversaire puisse se redresser.
+
+**Contre absolu.**
+
+Le troll s'écroula.
+
+Gareth ressentit une douleur sourde dans son ancienne blessure. Il réduisit immédiatement la puissance de son armature et recula vers les autres aventuriers.
+
+Riven le vit revenir.
+
+— Tu es blessé ?
+
+— Je ne vais pas attendre de l'être.
+
+Il lui indiqua la colline.
+
+— Prends ma place. Je vais coordonner les autres.
+
+Riven acquiesça sans faire de remarque.
+
+Quelques instants plus tard, une partie des soldats tenta de contourner leur position. Gareth le remarqua depuis son nouveau poste et fit déplacer deux groupes avant que le passage ne soit ouvert.
+
+Les assaillants se retrouvèrent face à une ligne de défense qu'ils pensaient avoir évitée.
+
+Gareth n'avait pas besoin de porter chaque coup.
+
+Il commençait à comprendre qu'il pouvait gagner une bataille sans en être le combattant le plus fort.
+
+***
+
+Sur la route de Valcrest, Lyra avançait avec les premiers convois.
+
+Les harpies apparurent au-dessus des arbres.
+
+Elle envoya l'un de ses canons sur le côté du chemin. Une série de traits de glace s'éleva vers les créatures et les obligea à remonter.
+
+Son second module resta près des chariots.
+
+Lorsqu'une harpie fondit sur les chevaux, une barrière magique se forma devant elle. La créature heurta la protection et dévia sa trajectoire.
+
+Lyra déplaça son premier canon vers l'arrière du convoi.
+
+Elle ne cherchait plus à détruire tous les adversaires avec un sort spectaculaire. Elle les empêchait de choisir l'endroit où ils pouvaient attaquer.
+
+La deuxième vague arriva par deux directions.
+
+La mage produisit un puissant courant d'air entre ses modules. Les harpies luttèrent contre les turbulences, leurs ailes devenant difficiles à contrôler.
+
+Puis elle libéra plusieurs arcs électriques dans le courant.
+
+**Tempête conductrice.**
+
+Les créatures se dispersèrent.
+
+Lyra ramena ses appareils près des chariots et remplaça les cristaux de canalisation. Elle économisa son propre mana pendant que les conducteurs reprenaient la route.
+
+Une fillette qui voyageait avec sa mère leva la tête vers les deux machines.
+
+— C'est toi qui les as fabriquées ?
+
+— Oui, répondit Lyra.
+
+Pour une fois, elle n'eut pas besoin de préciser qu'un mécanicien l'avait aidée.
+
+***
+
+À la fin de la journée, les dernières familles quittèrent le village de Bram.
+
+Luna et Milo les accompagnèrent jusqu'au carrefour, où une partie des troupes d'Elara venait de rejoindre les aventuriers.
+
+Zack était déjà revenu.
+
+Il avait posé Atlas au milieu d'une ancienne aire de chargement pour changer sa configuration. Les pièces légères de ses épaules disparurent dans son inventaire. Des plaques épaisses et de nouveaux supports prirent leur place, maintenus pendant que les attaches enchantées se verrouillaient.
+
+Le bouclier lourd fut installé en dernier.
+
+— Trente-huit secondes, annonça Gareth.
+
+Zack vérifia les liaisons.
+
+Il aurait préféré en mettre dix.
+
+Une clameur s'éleva au-delà du carrefour.
+
+La nouvelle armée ne marchait pas derrière des trolls ou des hommes-lézards.
+
+Elle marchait derrière le Roi des géants.
+
+Le lieutenant de Bracken s'arrêta au sommet de la pente.
+
+Il reconnut Atlas.
+
+— Encore toi.
+
+Zack monta dans son cockpit.
+
+— On dirait.
+
+Le géant examina les défenseurs et les derniers chariots.
+
+— Retirez-vous. Ces terres ne vous appartiendront bientôt plus.
+
+Bram, qui aidait Doran à charger des outils, leva la tête.
+
+— Ma famille vit ici depuis trois générations !
+
+Le géant posa les yeux sur lui.
+
+— La mienne vivait dans les montagnes depuis bien davantage.
+
+— Et moi, qu'est-ce que je t'ai fait ?
+
+Le lieutenant ne répondit pas.
+
+Derrière lui, un officier leva sa lance et ordonna aux soldats de reprendre leur progression.
+
+Le géant tendit le bras.
+
+— Attendez.
+
+Zack descendit la pente avec Atlas.
+
+— Cette fois, on ne vous laissera pas prendre les gens.
+
+Le géant ôta son manteau.
+
+— Alors montre-moi ce que ta machine a appris.
+
+***
+
+Le premier choc fit trembler le sol.
+
+Atlas avait reçu le coup derrière son bouclier. Ses pieds s'étaient enfoncés dans la terre, mais les nouveaux supports avaient résisté.
+
+Zack repoussa le géant.
+
+L'adversaire allégea aussitôt son corps, se déporta et frappa le côté du mecha.
+
+Atlas pivota.
+
+Le géant attendait la riposte de son épée.
+
+Il reçut une projection lithique en pleine poitrine.
+
+Les pierres ne lui firent presque aucun mal. Elles lui firent néanmoins perdre le contact visuel avec Atlas.
+
+Lorsqu'il écarta la poussière, la machine avait disparu.
+
+Zack se tenait devant lui, dans son armure personnelle.
+
+Le géant fit un pas.
+
+Atlas réapparut sur son flanc, bouclier en avant.
+
+Le lieutenant para le mouvement, comme il avait déjà appris à le faire à Bracken.
+
+Mais Zack avait changé le rôle de sa machine.
+
+Il ne lui avait pas ordonné de frapper.
+
+Atlas repoussa le bras du géant, se fixa dans une posture défensive et lui interdit de poursuivre son mouvement vers Zack.
+
+Le mécanicien libéra l'épée du gardien depuis un espace dégagé, à proximité de la main d'Atlas. Une impulsion la projeta vers le sol devant les pieds du lieutenant.
+
+Celui-ci recula.
+
+Zack rappela la lame.
+
+Atlas la saisit.
+
+— Tu t'améliores, admit le géant.
+
+Il bondit au-dessus du bouclier.
+
+Une silhouette de pierre l'attendait de l'autre côté.
+
+Milo.
+
+Il frappa de ses deux bras renforcés et repoussa le lieutenant vers le centre du carrefour.
+
+Le Roi des géants tenta d'entraîner le golem avec lui. Milo libéra aussitôt l'un des segments mécaniques que son adversaire avait saisis, retrouvant son équilibre avant de rattacher le membre avec l'aide de Luna.
+
+Le lieutenant contempla la pièce abandonnée un instant plus tôt.
+
+— Vous êtes décidément étranges.
+
+Luna indiqua à Milo de se retirer.
+
+Elle venait de repérer une nouvelle troupe qui approchait des chariots.
+
+Atlas prit sa place.
+
+La Forteresse jumelle ne servait plus simplement à protéger une position. Elle permettait à chacun des deux géants de quitter le combat lorsque les autres avaient besoin de lui.
+
+***
+
+Le lieutenant et Zack poursuivirent leur affrontement au milieu de l'ancienne aire de chargement.
+
+Le géant alternait des frappes extrêmement lourdes et des déplacements rapides. Atlas ne pouvait pas le suivre en vitesse dans sa configuration d'assaut.
+
+Zack resta à pied.
+
+Il confia au mecha des mouvements courts, modifia ses positions dès que l'adversaire cherchait à les anticiper et utilisa ses propres accélérations pour maintenir la distance.
+
+Gareth, revenu près de lui avec Riven, comprit ce qu'il cherchait à faire.
+
+— Je vais t'ouvrir un passage.
+
+Il lança une lame de mana vers le sol devant le lieutenant. Zack déploya Atlas derrière le géant, dans une zone libre.
+
+**Double sentence.**
+
+Le lieutenant tourna sur lui-même et dévia le bouclier d'Atlas. Il esquiva ensuite Gareth, mais cette manœuvre l'obligea à abandonner le terrain qu'il occupait.
+
+Lyra avait atteint le carrefour.
+
+Son premier canon projeta une couche de glace sur la pente. Le second força les soldats qui tentaient de rejoindre leur chef à rester à distance.
+
+Le géant comprit qu'il se retrouvait seul face à toute l'équipe.
+
+Il renforça sa densité et frappa Atlas de toutes ses forces.
+
+Le bouclier céda de quelques centimètres.
+
+Zack ordonna au mecha de reculer au lieu de résister.
+
+Le géant poursuivit son mouvement.
+
+Gareth et Lyra déclenchèrent ensemble le Tonnerre d'acier.
+
+La lame électrifiée atteignit le lieutenant au côté.
+
+Il chancela, se redressa et tenta de rejoindre ses soldats.
+
+Milo lui barra la route, tandis qu'Atlas avançait derrière lui.
+
+Le Roi des géants baissa lentement les poings.
+
+— Vous avez gagné votre duel.
+
+Zack ne chargea pas son épée.
+
+— Alors arrêtez la bataille.
+
+Le géant regarda derrière lui.
+
+Une partie de ses soldats s'était retrouvée isolée par l'arrivée des renforts d'Elara. Plusieurs blessés étaient encore au sol.
+
+— Laissez-moi les emmener.
+
+Zack acquiesça.
+
+— Tous ceux qui déposeront leurs armes pourront repartir avec vous.
+
+Le géant transmit l'ordre.
+
+Les soldats hésitèrent, mais obéirent.
+
+Au-delà du carrefour, le bruit des combats diminua progressivement.
+
+***
+
+Un messager arriva avant la tombée de la nuit.
+
+Il ne portait pas les couleurs de la guilde.
+
+Un oiseau à quatre ailes se posa sur un rocher près du Roi des géants. Une plaque de mana fixée à sa patte s'illumina.
+
+Une voix s'éleva.
+
+— Tu as interrompu ton avancée.
+
+Le lieutenant se redressa malgré sa blessure.
+
+— Mes hommes sont encerclés. Continuer ne servirait à rien.
+
+— Je ne t'ai pas ordonné de les préserver.
+
+Les lignes autour de la plaque se mirent à vibrer.
+
+Le symbole des trois griffes, fixé à l'épaule du géant, émit une lueur rouge.
+
+Il porta une main à son bras.
+
+Ses jambes fléchirent brusquement.
+
+Zack aperçut les lignes de mana qui parcouraient sa peau. Elles s'éteignirent par endroits.
+
+— Qu'est-ce qui lui arrive ?
+
+Le lieutenant arracha la plaque de son épaule et la jeta au sol.
+
+La douleur diminua, mais il ne retrouva pas immédiatement son équilibre.
+
+La voix reprit.
+
+— Tu as oublié ce que tu étais avant que je t'accorde cette force.
+
+Gareth se plaça près du géant.
+
+— Est-ce qu'il contrôle votre évolution ?
+
+Le lieutenant se releva péniblement.
+
+— Il nous l'a offerte.
+
+Il regarda la plaque.
+
+— Je croyais qu'elle nous appartenait.
+
+L'oiseau s'envola.
+
+Au même moment, des éclaireurs d'Elara arrivèrent du versant sud. Ils apportaient une nouvelle inquiétante : une partie de l'armée ennemie s'était regroupée autour d'une ancienne forteresse qui dominait la route de Bracken.
+
+Le souverain s'y trouvait en personne.
+
+***
+
+Le lendemain, les défenseurs avancèrent jusqu'aux hauteurs.
+
+Les forces du souverain avaient perdu plusieurs positions. Les convois humains circulaient de nouveau sur les routes occidentales. À Dornheim, les troupes d'Elara avaient repoussé les premiers assauts.
+
+Mais la forteresse de Bracken demeurait entre leurs mains.
+
+Zack aperçut la silhouette du souverain depuis un promontoire.
+
+Elle ne dépassait pas la taille d'un homme.
+
+Une longue crinière pâle descendait sur ses épaules. Deux cornes sombres encadraient son visage, dont les traits rappelaient ceux des peuples bestiaux rencontrés dans ce monde. Des marques lumineuses parcouraient ses bras jusqu'au bout de ses doigts.
+
+Autour de lui, plusieurs monstres s'inclinèrent.
+
+Il posa sa main sur le front d'une créature blessée.
+
+Les marques de son corps répondirent.
+
+L'animal se redressa. Ses muscles se contractèrent et de nouvelles plaques apparurent sur ses épaules.
+
+Lyra abaissa son instrument d'observation.
+
+— C'est lui qui les fait évoluer.
+
+Le Roi des géants, qui avait accepté de rencontrer Elara pour négocier le retrait de ses hommes, observa la scène avec une expression amère.
+
+— Il nous a promis un monde où personne ne pourrait nous chasser. C'est pour cela que je l'ai suivi.
+
+— Et maintenant ? demanda Zack.
+
+Le géant resta silencieux.
+
+Dans la forteresse, le souverain leva la tête.
+
+Il sembla regarder directement vers les hauteurs où se trouvaient les aventuriers.
+
+Puis il fit signe à ses soldats de refermer les portes.
+
+***
+
+Au nord du mont Keld, une créature bien différente progressait entre les falaises.
+
+Le Titan évolutif avait appris à maintenir une liaison avec des organismes vivants de petite taille.
+
+Les premiers essais avaient été trop violents. Les tissus n'avaient pas supporté le passage du mana. Même après plusieurs modifications, la plupart des liaisons s'interrompaient en quelques instants.
+
+Il lui fallait une source capable de supporter un flux bien plus important.
+
+Sur une corniche, il découvrit plusieurs écailles rouges.
+
+Les dispositifs récupérés dans les anciennes installations réagirent à leur présence.
+
+Le Titan examina les traces qui se prolongeaient vers les sommets. Il suivit leur direction, franchit une succession de ravins grâce à ses propulseurs et s'immobilisa devant une vallée encaissée.
+
+Au fond, parmi les roches calcinées, reposait le dragon de Rochemont.
+
+La créature souleva la tête.
+
+Ses yeux se fixèrent sur le géant métallique.
+
+Le Titan ne s'approcha pas.
+
+Il étendit ses capteurs et enregistra les variations de mana qui parcouraient le corps du dragon.
+
+Pour la première fois, la source d'énergie qu'il observait dépassait considérablement la capacité de son propre noyau.
+
+Il resta immobile sur la corniche.
+
+Le dragon déploya ses ailes.
