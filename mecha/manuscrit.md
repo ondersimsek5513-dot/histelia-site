@@ -3737,3 +3737,537 @@ Elle s'arrêta lorsque ses réserves d'énergie devinrent insuffisantes.
 Puis elle recommença.
 
 Elle avait trouvé les pièces dont elle avait besoin pour se remettre debout.
+
+## Tome 1 — Chapitre 10 : Le Titan sans maître
+
+Gareth n'avait pas quitté Zack des yeux depuis le début de l'entraînement.
+
+— Tu es certain que ta machine est dans ton inventaire ?
+
+— Absolument.
+
+— Alors pourquoi Milo regarde derrière moi ?
+
+Gareth se retourna.
+
+Atlas apparut à six mètres de lui, dans un espace dégagé de la carrière. Son bras droit se leva et abattit une épée de bois sur un mannequin.
+
+Le mannequin éclata.
+
+Gareth contempla les débris.
+
+— Tu comptes faire ça à chaque adversaire ?
+
+— Seulement à ceux qui se retourneront.
+
+— Dans ce cas, tu viens de gâcher ton effet de surprise.
+
+Zack sourit.
+
+Il avait passé plusieurs jours à expérimenter son inventaire. Au début, Atlas ne pouvait ressortir qu'à proximité immédiate de lui. En apprenant à mieux définir les contours de l'espace de destination, il était parvenu à choisir un point plus éloigné et une orientation précise.
+
+Il devait voir l'emplacement et disposer d'un espace suffisamment grand. La moindre obstruction empêchait le déploiement.
+
+La seconde difficulté concernait le mouvement automatique.
+
+Atlas disposait depuis sa construction d'un programme de diagnostic capable de commander ses articulations sans pilote. Zack avait adapté ce programme pour lui faire exécuter des gestes simples : lever un bras, avancer d'un pas, abaisser une arme.
+
+Grâce à sa synchronisation mécanique, il pouvait désormais transmettre une commande élémentaire à sa machine lorsqu'elle se trouvait à quelques mètres de lui.
+
+Mais il ne pouvait pas diriger simultanément toutes ses articulations. Pour l'instant, Atlas suivait des séquences préparées à l'avance et s'arrêtait dès qu'il rencontrait une résistance inattendue.
+
+Zack avait nommé son premier enchaînement Atlas fantôme.
+
+Il souriait encore lorsque Gareth lui donna un coup de son épée d'entraînement sur les côtes.
+
+— Et pendant que tu regardes ton géant, qui surveille ton adversaire ?
+
+Zack se plia en deux.
+
+— D'accord. Deuxième problème à résoudre.
+
+***
+
+De l'autre côté de la carrière, Lyra et Gareth avaient commencé à mettre au point une technique dont Zack n'était pas à l'origine.
+
+Gareth projetait une lame de mana entre deux piliers. Lyra tentait de l'imprégner de foudre au moment où elle quittait son épée.
+
+La première tentative produisit une décharge qui se dispersa dans le sol.
+
+La deuxième brûla le manche de l'arme.
+
+— Tu avais dit que ça marcherait, protesta Gareth.
+
+— J'avais dit que c'était théoriquement possible.
+
+Ils recommencèrent après avoir ajusté leurs flux respectifs. Cette fois, la lame traversa la carrière en crépitant. Elle fendit la cible et une décharge parcourut les plaques métalliques disposées derrière elle.
+
+Lyra bondit de joie.
+
+— Tonnerre d'acier !
+
+— Pourquoi c'est toi qui choisis le nom ?
+
+— Parce que ton nom aurait été « lame de mana avec de la foudre ».
+
+Gareth ne trouva rien à répondre.
+
+Milo s'entraînait, lui aussi. Au lieu de répartir également la roche autour de son corps, Luna l'aidait à concentrer une masse plus importante autour d'un seul bras.
+
+Le poing du golem frappa un bloc.
+
+La pierre se fendit.
+
+Milo contempla son énorme main avec satisfaction, puis tenta de la lever au-dessus de sa tête.
+
+Le poids l'entraîna en arrière.
+
+Luna se précipita vers lui.
+
+— C'était presque parfait !
+
+Borin, qui observait les essais depuis l'entrée, se tourna vers Zack.
+
+— Tu as conscience que vous êtes en train de détruire ma carrière ?
+
+— On va réparer.
+
+— Vous dites toujours ça.
+
+Sur l'établi, une autre expérience attendait Zack. Deux anneaux runiques avaient été fixés autour de la poignée de l'épée du gardien. Un dispositif correspondant occupait la paume droite d'Atlas.
+
+L'idée était simple : créer une attraction magique dirigée uniquement vers le métal enchanté de l'arme.
+
+Les résultats l'étaient beaucoup moins.
+
+Lors du premier essai, l'épée avait parcouru la moitié de la distance prévue avant de s'enfoncer dans la terre. Au deuxième, elle était revenue si brutalement qu'Atlas avait dû la laisser tomber pour préserver ses doigts.
+
+— On évitera de montrer celui-là à Gareth, murmura Zack.
+
+***
+
+Les disparitions commencèrent dans les exploitations situées au nord de Valcrest.
+
+Un golem de chargement ne revint jamais à son poste. Puis deux autres machines enchantées furent retrouvées démantelées, leurs pièces les plus complexes arrachées. Dans une ancienne carrière, les mineurs découvrirent des traces de pas métalliques.
+
+Le propriétaire demanda l'intervention de la guilde.
+
+Silas se présenta à l'auberge le lendemain.
+
+Il avait entendu parler des incidents et consulté les cartes de la région. Toutes les disparitions avaient eu lieu à proximité d'anciens sites de construction.
+
+— Il pourrait s'agir de quelqu'un qui récupère des vestiges, suggéra-t-il.
+
+— Quelqu'un de très bien équipé, répondit Zack.
+
+Silas acquiesça sans ajouter un mot.
+
+Il ne leur parla pas de la salle secrète.
+
+Le groupe partit le lendemain matin.
+
+Cette fois, Zack voyageait à pied avec ses compagnons. Atlas dormait dans son inventaire. Luna trouvait encore étrange de ne plus entendre les pas métalliques derrière elle.
+
+Ils traversèrent un ancien village minier avant d'atteindre une carrière abandonnée, encaissée entre deux falaises.
+
+Des restes de passerelles dominaient le fond de l'excavation. Un ancien chariot reposait sur des rails tordus. De gros blocs de minerai encombraient le passage.
+
+Gareth s'accroupit près d'une empreinte.
+
+— Ce n'est pas Atlas.
+
+— Merci, répondit Zack.
+
+Milo pointa le fond de la carrière.
+
+Une forme bougeait derrière un amas de rochers.
+
+Elle se redressa.
+
+Le silence tomba.
+
+La machine dépassait les sept mètres. Son bras gauche portait un blindage épais, tandis que le droit était constitué d'éléments disparates. Une de ses jambes paraissait plus courte que l'autre. Des conduits couraient à découvert le long de son dos.
+
+Entre ses plaques dépareillées, des lignes argentées pulsaient.
+
+Zack reconnut un morceau du torse du Titan qu'ils avaient neutralisé dans les ruines.
+
+— Impossible.
+
+La machine tenait entre ses doigts les restes d'un golem de chargement. Elle en détacha une articulation métallique, l'approcha de son avant-bras et la fixa dans une ouverture.
+
+Le reste de la carcasse tomba au sol.
+
+Silas fit un pas en avant.
+
+— Extraordinaire…
+
+Gareth le retint par le col.
+
+La tête du Titan pivota.
+
+Une lumière traversa ses capteurs.
+
+Zack déploya Atlas dans un espace libre, à sa droite.
+
+Le Titan lâcha aussitôt la carcasse du golem.
+
+Il n'avait plus d'yeux que pour le mecha.
+
+***
+
+Zack grimpa dans le cockpit tandis que Gareth et Lyra se dispersaient. Luna entraîna Silas derrière un ancien mur de soutènement. Milo resta auprès d'elle, prêt à grandir.
+
+Atlas dégaina son épée.
+
+Le Titan avança de travers, sa jambe la plus courte raclant le sol.
+
+Zack crut d'abord qu'il aurait l'avantage en mobilité.
+
+Il attaqua par le côté faible.
+
+Le Titan pivota sur sa jambe valide, intercepta la lame avec son bras blindé et fit glisser l'épée vers le bas. Son autre main se referma sur le poignet d'Atlas.
+
+Zack inversa la poussée de ses moteurs.
+
+Trop tard.
+
+Le Titan l'attira vers lui et lui asséna un coup de tête qui fendit une partie de la protection du cockpit.
+
+Atlas recula en projetant des pierres entre les deux machines.
+
+Le Titan traversa le nuage de poussière.
+
+Une impulsion jaillit du bas de son dos. Malgré sa démarche irrégulière, il franchit la distance qui les séparait en un instant.
+
+Zack plongea sur le côté.
+
+Le poing métallique pulvérisa le bloc derrière lequel il se trouvait une seconde plus tôt.
+
+— D'accord. Il a gardé les propulseurs.
+
+Il fit pivoter Atlas sur son pied droit, remonta son épée et tailla dans les conduits exposés du Titan. Un faisceau lumineux s'interrompit. La machine vacilla.
+
+Gareth, arrivé sur son flanc, projeta une lame de mana vers la jambe la plus courte.
+
+Le Titan recula de deux pas.
+
+Puis il arracha une pièce du chariot abandonné.
+
+Sous les yeux de Zack, il l'approcha de son articulation endommagée. Deux attaches se refermèrent sur le métal. Le mouvement reprit, plus irrégulier qu'auparavant, mais suffisant pour soutenir son poids.
+
+— Il se répare !
+
+— Pas complètement, observa Lyra. Regarde sa jambe.
+
+Elle lança une pointe de glace sous son pied.
+
+Le Titan glissa. Atlas bondit et frappa en diagonale. Le choc fit sauter une plaque de son épaule.
+
+La machine abandonna son bras à demi levé et répliqua avec le genou.
+
+Atlas perdit l'équilibre.
+
+Avant de tomber, Zack déclencha une seconde impulsion qui le projeta en arrière, sur une portion de terrain dégagée.
+
+Le Titan regarda les modules de propulsion de ses jambes.
+
+Puis il baissa les yeux vers les siens.
+
+***
+
+L'affrontement avait fragilisé une ancienne passerelle suspendue au-dessus de la carrière.
+
+Lorsque le Titan tenta de rejoindre Atlas, un de ses coups manqua sa cible et heurta un support de pierre. La passerelle s'effondra entre les combattants.
+
+Gareth fut contraint de sauter sur une plateforme inférieure.
+
+Lyra se retrouva isolée près des rails.
+
+— Luna !
+
+La jeune fille avait déjà réagi. Milo grandit et souleva une poutre qui menaçait de basculer sur Silas. Luna fit déployer son bouclier pour les protéger des petits débris.
+
+— Passez dessous ! cria-t-elle.
+
+Silas hésita.
+
+Il observait la machine avec une fascination que Luna ne comprenait pas.
+
+— Maintenant !
+
+Il obéit.
+
+Au fond de la carrière, le Titan maintenait Atlas contre un rocher. Ses doigts s'enfonçaient entre deux plaques du torse.
+
+Zack donna une impulsion latérale, mais son bras gauche resta coincé.
+
+Une alarme retentit.
+
+Le Titan arracha une partie de son blindage.
+
+Puis il saisit le petit module de correction aérienne fixé près de son épaule.
+
+— Non !
+
+Atlas repoussa son adversaire d'un coup de genou. Le module céda.
+
+Le Titan le fixa contre son propre torse. Les lignes argentées parcoururent sa surface, puis s'interrompirent.
+
+La pièce ne s'intégrait pas correctement.
+
+Il la détacha et la maintint dans sa main.
+
+Zack comprit qu'il cherchait à emporter le dispositif pour l'étudier ou l'adapter.
+
+Il chargea son épée.
+
+Le Titan s'abrita derrière un rocher avant même que Zack ait terminé son mouvement.
+
+— Il a reconnu la préparation…
+
+Zack relâcha l'enchantement. Sa réserve diminuait trop vite.
+
+Derrière lui, Lyra cria.
+
+Une partie du sol s'était effondrée sous ses pieds. Elle se tenait au bord d'une excavation, son bâton à plusieurs mètres d'elle.
+
+Le Titan tourna la tête vers la mage.
+
+Zack abandonna son attaque.
+
+***
+
+Atlas récupéra Lyra avec sa main droite et la déposa sur une plateforme stable.
+
+Mais le Titan s'était rapproché.
+
+Zack vit qu'il n'aurait pas la place de manœuvrer dans ce passage étroit.
+
+Il descendit du cockpit, rangea Atlas et activa ses jambières.
+
+Le Titan s'arrêta.
+
+Zack courut vers les rails. La machine le suivit, son bras blindé levé.
+
+Il attendit d'apercevoir un espace dégagé sur le flanc de l'adversaire.
+
+— Maintenant.
+
+Atlas apparut derrière le Titan, orienté vers son épaule.
+
+Le mouvement programmé se déclencha.
+
+L'épée du gardien s'abattit et trancha deux conduits.
+
+Le Titan se retourna avec une violence inouïe, mais Atlas s'était déjà arrêté, son programme terminé.
+
+Zack activa sa synchronisation.
+
+— Recule !
+
+La machine exécuta un pas.
+
+Pas suffisamment.
+
+Le Titan saisit son épaule et le frappa au torse. Zack sentit une résistance dans son propre bras, une impression désagréable qui lui fit perdre sa concentration.
+
+Atlas cessa de répondre à distance.
+
+Zack s'élança vers lui, sauta sur un rail puis sur son pied métallique, et remonta dans le cockpit tandis que le Titan cherchait à reprendre son équilibre.
+
+Atlas fantôme avait fonctionné.
+
+Mais sa surprise n'avait duré que quelques secondes.
+
+Gareth réapparut sur une plateforme surélevée.
+
+— Lyra ! On essaie ?
+
+La mage venait de retrouver son bâton. Elle hocha la tête.
+
+Gareth se plaça au bord de la plateforme. Lyra leva son arme dans son dos.
+
+Une lame de mana quitta l'épée du guerrier.
+
+La foudre la rejoignit.
+
+— Tonnerre d'acier !
+
+L'arc lumineux pénétra dans l'ouverture du bras du Titan. La décharge remonta le long de ses conduits et sa main s'ouvrit.
+
+Le module d'Atlas tomba parmi les rochers.
+
+Milo surgit sur le côté. Son bras droit grossit jusqu'à devenir presque aussi large que le torse de la machine.
+
+Il frappa.
+
+Le Titan fut projeté contre la paroi.
+
+Luna leva les deux bras.
+
+— Poing colossal !
+
+Le golem tenta de retirer sa main des débris.
+
+— Milo, réduis ton bras !
+
+La roche se détacha, libérant son articulation.
+
+Il bondit en arrière avant que le Titan puisse le saisir.
+
+***
+
+Atlas avançait vers la machine endommagée lorsqu'elle lui lança un morceau de rail.
+
+Zack dévia le projectile, puis remarqua que le Titan reculait en direction d'une ancienne galerie.
+
+Il lança son épée.
+
+La lame tourna dans les airs, heurta l'épaule du Titan et se ficha dans la paroi derrière lui.
+
+Zack activa le rappel magnétique.
+
+L'épée vibra.
+
+Elle resta coincée.
+
+— Évidemment !
+
+Le Titan chargea Atlas, désormais désarmé.
+
+Zack leva son bouclier minéral et encaissa le premier coup. Le deuxième brisa la roche. Il recula, attirant la machine loin de la paroi.
+
+— Lyra, dégage-toi de l'axe !
+
+Elle aperçut l'épée qui tremblait derrière le Titan et se précipita vers le côté.
+
+Zack augmenta brièvement la puissance de rappel.
+
+La lame se libéra.
+
+Elle revint vers Atlas, heurta le dos du Titan et rebondit contre une de ses jambes. Zack coupa l'attraction avant qu'elle ne frappe sa propre machine.
+
+L'épée retomba à quelques mètres de lui.
+
+Ce n'était pas le retour précis qu'il avait imaginé.
+
+Mais le Titan venait de perdre l'usage de sa jambe endommagée.
+
+Gareth descendit de sa plateforme. Milo s'empara du bras blindé de la machine et le plaqua au sol.
+
+Atlas récupéra son épée.
+
+Zack dirigea sa lame vers le torse du Titan.
+
+Les attaches de l'épaule ennemie se déverrouillèrent.
+
+Le bras entier resta entre les mains de Milo.
+
+Libérée de son propre membre, la machine bascula dans la galerie. Elle utilisa une impulsion de son dos pour disparaître derrière un coude du passage.
+
+Atlas tenta de la suivre.
+
+Des blocs se détachèrent du plafond.
+
+— Recule ! cria Gareth.
+
+Zack freina.
+
+La galerie s'effondra devant lui.
+
+Il resta face à l'ouverture obstruée, l'épée à la main.
+
+Milo tenait encore le bras abandonné.
+
+— Il s'est démonté lui-même, murmura Lyra.
+
+Silas sortit de son abri.
+
+— Ne détruisez surtout pas ce bras.
+
+Gareth lui lança un regard surpris.
+
+— On vient de manquer de perdre plusieurs personnes.
+
+— Je sais. Mais vous ne comprenez pas ce que cette machine représente !
+
+Zack descendit du cockpit.
+
+Il regarda l'explorateur.
+
+— Elle représente un danger. Elle s'attaque aux golems et essaie de récupérer des pièces sur Atlas.
+
+— Imaginez si nous pouvions lui donner des instructions. Si nous pouvions orienter sa reconstruction…
+
+— Et si on ne pouvait pas ?
+
+Silas ne répondit pas.
+
+***
+
+Ils retrouvèrent une partie du module arraché à Atlas, mais plusieurs composants avaient disparu. Le Titan en avait probablement emporté quelques-uns dans une cavité de son torse.
+
+Zack examina les dégâts.
+
+Son système de stabilisation aérienne était incomplet. Le cockpit devait être réparé, le bras gauche avait subi une déformation et plusieurs conduits étaient à remplacer.
+
+Gareth s'assit près de lui.
+
+— Tu ne pourras pas le poursuivre comme ça.
+
+— Je sais.
+
+— Et tu ne devrais pas non plus le poursuivre seul une fois Atlas réparé.
+
+Zack acquiesça.
+
+Luna s'approcha avec Milo, qui lui tendit une petite plaque tombée du bras du Titan.
+
+Zack l'examina.
+
+Plusieurs marques de raccordement lui étaient familières. Il y trouva même une pièce identique à celles qu'il avait prélevées dans les premières ruines.
+
+La machine ne récupérait pas n'importe quel métal. Elle sélectionnait des composants, essayait de les adapter, rejetait ceux qui ne convenaient pas.
+
+Et pendant leur combat, elle avait commencé à anticiper ses attaques.
+
+— La prochaine fois, dit-il, il faudra partir du principe qu'elle connaît déjà certaines de nos techniques.
+
+Lyra s'assit à côté de Gareth.
+
+— Alors on en inventera d'autres.
+
+Luna leva le poing.
+
+— Et Milo sera encore plus fort !
+
+Zack sourit faiblement.
+
+Il regarda Silas, qui notait frénétiquement ses observations dans son carnet.
+
+Pour la première fois depuis leur rencontre, il se demanda si l'explorateur et lui cherchaient vraiment la même chose.
+
+***
+
+Bien plus loin, derrière l'éboulement, une silhouette métallique avançait dans l'obscurité.
+
+Elle ne possédait plus qu'un bras. Sa jambe endommagée ne supportait qu'une partie de son poids.
+
+Elle s'arrêta près d'une ancienne carcasse enfouie sous les pierres.
+
+D'une cavité de son torse, elle retira un petit composant arraché à Atlas.
+
+Les lignes argentées s'illuminèrent.
+
+Le composant fut déplacé, retourné, puis fixé temporairement à côté de l'un de ses propulseurs.
+
+Une faible impulsion parcourut son corps.
+
+La machine bascula.
+
+Elle recommença.
+
+L'impulsion suivante fut plus stable.
+
+Dans le silence des galeries, elle répéta le mouvement.
