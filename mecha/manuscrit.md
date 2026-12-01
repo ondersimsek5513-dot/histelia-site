@@ -5064,3 +5064,545 @@ Depuis, il avait pris l'habitude de répondre seul de ses choix.
 Il rangea la lettre dans sa poche.
 
 — Oui, dit-il enfin. Cette fois, je crois que j'aimerais bien.
+
+## Tome 1 — Chapitre 13 : Les fantômes du passé
+
+Gareth reconnut Elena avant même qu'elle se retourne.
+
+Elle avait coupé ses cheveux. Une sacoche de guérisseuse pendait toujours à sa ceinture, mais le bâton qu'elle portait autrefois avait été remplacé par une canne de bois blanc.
+
+— Tu es venu, dit-elle.
+
+— Tu ne m'as pas laissé beaucoup de choix.
+
+Elle aperçut les compagnons de Gareth derrière lui.
+
+— Tu as retrouvé une équipe ?
+
+— Oui.
+
+Luna lui tendit la main.
+
+— Moi, c'est Luna. Lui, c'est Milo. Il ne faut pas lui donner des pierres précieuses, même s'il fait les yeux doux.
+
+Le petit golem s'inclina poliment.
+
+Elena sourit, puis invita le groupe à entrer dans la maison où elle soignait les voyageurs.
+
+Sur une table, une carte représentait les terres situées à l'est de Valcrest. Elle désigna la cité de Bracken, une ancienne ville minière construite au pied des contreforts.
+
+— Alden est parti là-bas il y a trois semaines. Il devait accompagner un convoi et revenir avec les ouvriers qui souhaitaient quitter la région.
+
+Gareth connaissait ce nom.
+
+Alden avait dirigé son ancienne équipe.
+
+— Tu as reçu de ses nouvelles ?
+
+— Une seule lettre. Il disait qu'il resterait jusqu'à ce que tous les ouvriers puissent sortir. Ensuite, plus rien.
+
+Elena leur expliqua que la route principale avait été occupée par les forces du souverain des monstres. Les derniers voyageurs avaient parlé d'une cité fermée, placée sous l'autorité d'un géant.
+
+Gareth resta silencieux.
+
+— On peut aller le chercher, dit Zack.
+
+Le guerrier fixa la carte.
+
+— Tu ne sais pas qui est Alden.
+
+— Non. Mais toi, tu le connais.
+
+Elena se détourna vers sa fenêtre.
+
+— Il y a quelque chose que tu devrais leur raconter, Gareth.
+
+***
+
+Ils avaient été six autrefois.
+
+Gareth, Elena, Alden et trois autres aventuriers. Ils avaient parcouru plusieurs régions ensemble, survécu à des donjons réputés dangereux et commencé à obtenir des contrats qui leur paraissaient inaccessibles à leurs débuts.
+
+Puis il y avait eu cette expédition dans les galeries de Verdan.
+
+Gareth avait insisté pour poursuivre une créature blessée. Alden lui avait donné son accord malgré les réserves d'Elena. Le passage menant au repaire s'était révélé instable. Une partie de la galerie s'était effondrée, séparant le groupe en deux.
+
+Deux de leurs compagnons n'en étaient jamais ressortis.
+
+— J'avais entendu quelque chose derrière les pierres, raconta Gareth. Je croyais que l'un d'eux était encore vivant. J'ai voulu dégager le passage. Alden m'a retenu.
+
+Il serra la poignée de son épée.
+
+— Pendant longtemps, je lui en ai voulu.
+
+Elena posa sa canne contre la table.
+
+— Et pendant longtemps, lui aussi s'en est voulu de t'avoir laissé poursuivre cette créature.
+
+Gareth secoua la tête.
+
+— C'était mon idée.
+
+— Nous étions six, Gareth. Pas cinq personnes qui attendaient tes ordres.
+
+Luna ne dit rien. Elle avait cessé de jouer avec Milo.
+
+Zack repensa à la dernière expédition dans les montagnes. Il comprenait mieux pourquoi Gareth lui avait imposé une limite de poursuite.
+
+— On ne va pas refaire Verdan, dit-il.
+
+Le guerrier le regarda.
+
+— Alors, si je vous demande de vous retirer, vous vous retirez.
+
+— Et si c'est nous qui te le demandons ?
+
+Gareth hésita.
+
+— D'accord.
+
+***
+
+Bracken n'avait rien d'un champ de ruines.
+
+Les cheminées des anciennes forges fumaient. Des hommes-lézards transportaient des paniers de minerai. Des gobelins réparaient une canalisation, sous la surveillance d'un troll qui tenait un registre entre ses énormes doigts.
+
+À l'extérieur des remparts, des parcelles avaient été remises en culture.
+
+Zack observa la cité depuis un promontoire.
+
+— Ils ont même organisé le transport des marchandises.
+
+Lyra désigna une file de chariots.
+
+— Regarde les conducteurs.
+
+Certains étaient humains.
+
+Un homme descendit de son véhicule, échangea quelques mots avec un garde monstrueux et lui remit un document. Il fut autorisé à poursuivre.
+
+Elena, qui les avait accompagnés jusqu'à un relais proche, leur avait expliqué que plusieurs familles n'avaient pas fui Bracken. Certaines avaient choisi de rester. D'autres, en revanche, s'étaient retrouvées enfermées lorsque les autorités de la cité avaient interdit le départ des ouvriers spécialisés.
+
+Le minerai extrait de la montagne servait désormais à alimenter les ateliers du souverain.
+
+Zack rangea ses instruments.
+
+— On entre sans Atlas.
+
+À l'entrée, un garde inspecta leurs armes et leur demanda la raison de leur visite.
+
+— Nous cherchons un homme nommé Alden, répondit Gareth.
+
+Le garde consulta un registre.
+
+— L'humain de l'ancienne mine ?
+
+Gareth acquiesça.
+
+— Il se trouve au quartier des carriers. Vous pouvez lui parler. Vous ne pouvez pas le faire sortir sans autorisation.
+
+— Pourquoi ?
+
+— Il a refusé son affectation.
+
+Le garde leur indiqua la direction à suivre.
+
+En traversant la cité, Luna s'arrêta devant un jeune troll qui essayait de réparer une roue. Milo lui apporta un morceau de bois tombé de son chariot. Le troll le remercia d'une voix timide.
+
+Plus loin, un groupe de soldats escortait des ouvriers humains vers une forge.
+
+L'un d'eux portait une entrave enchantée autour du poignet.
+
+Luna serra la main de Milo.
+
+Il lui était difficile de comprendre comment ces deux scènes pouvaient se dérouler dans la même rue.
+
+***
+
+Alden avait vieilli.
+
+Une barbe grise couvrait une partie de son visage. Lorsqu'il aperçut Gareth, il posa le marteau qu'il utilisait pour réparer un étai.
+
+— Elena n'a pas pu s'empêcher de t'écrire.
+
+— Elle s'inquiétait.
+
+— Elle a toujours fait ça.
+
+Les deux hommes s'observèrent un moment. Aucun ne semblait savoir comment saluer l'autre.
+
+Alden finit par tendre la main.
+
+Gareth la serra.
+
+— Combien de personnes ? demanda-t-il.
+
+— Onze. Ils doivent être transférés demain vers une exploitation plus profonde. Ils ont des familles de l'autre côté des montagnes.
+
+— Et toi ?
+
+— J'ai refusé de signer le registre d'affectation. Tant que je reste ici, je peux les empêcher de partir séparément.
+
+Alden leur montra les anciennes galeries de service qui longeaient le quartier. Une ouverture conduisait vers un terrain situé derrière les remparts. Mais le passage était encombré et les ouvriers ne pourraient pas l'emprunter sans aide.
+
+Gareth voulut l'examiner immédiatement.
+
+Alden le retint.
+
+— Attends. Il faut d'abord savoir ce que le géant acceptera.
+
+Ils demandèrent audience au maître de la cité.
+
+Il les reçut dans une ancienne halle de chargement dont le toit avait été démonté. Les piliers n'avaient pas été construits pour un occupant de cette taille.
+
+Le géant mesurait près de dix mètres. Son corps massif était couvert d'un manteau de cuir sombre, retenu par une ceinture de métal. Il n'avait ni couronne ni trône. Il portait seulement le symbole des trois griffes sur une plaque fixée à son épaule.
+
+— On m'appelle le Roi des géants, déclara-t-il. Vous venez réclamer mes ouvriers ?
+
+— Ce ne sont pas vos ouvriers, répondit Gareth.
+
+Le géant posa les yeux sur Alden.
+
+— Cette cité était abandonnée lorsque les miens sont arrivés. Nous avons remis les mines en activité. Nous nourrissons ceux qui travaillent ici.
+
+— Et ceux qui souhaitent partir ?
+
+— Ils partiront lorsque leurs obligations seront remplies.
+
+Alden lui rappela que les hommes du convoi n'avaient jamais accepté de travailler pour lui.
+
+Le géant inclina la tête.
+
+— Autrefois, les humains nous chassaient des montagnes et prenaient nos terres. Personne ne nous demandait notre accord.
+
+— Alors vous faites exactement la même chose, répondit Zack.
+
+Le géant se leva.
+
+Le dallage craqua sous ses pieds.
+
+— Le souverain nous a donné les moyens de ne plus jamais nous laisser chasser. Je n'abandonnerai pas ce qu'il nous a confié pour satisfaire quelques voyageurs.
+
+Gareth comprit qu'ils n'obtiendraient rien de plus.
+
+Ils quittèrent la halle sans dégainer.
+
+***
+
+Ils attendirent la nuit dans une ancienne remise.
+
+Le plan d'Alden exigeait de dégager la galerie et de conduire les onze ouvriers vers l'extérieur avant que le transfert commence. Il connaissait les lieux. Gareth voulait l'accompagner.
+
+Luna proposa une autre solution.
+
+— Milo peut enlever les gros blocs avec moi. Lyra peut éclairer le passage. Si vous êtes tous les deux là-dessous, qui empêchera les soldats de nous suivre ?
+
+Gareth regarda la carte.
+
+— Je ne vais pas vous laisser entrer dans une galerie que je n'ai pas vérifiée.
+
+— Moi, je l'ai vérifiée, dit Alden.
+
+Le silence qui suivit fut plus lourd que prévu.
+
+Zack posa une caisse sur la table.
+
+— On ne peut pas tout faire au même endroit.
+
+Dans la caisse se trouvait une petite réserve de modules qu'il avait préparés avant leur départ : conduits, blocs de liaison et éléments de transmission compatibles avec leurs équipements. Gareth lui avait demandé de renforcer les attaches de son exosquelette. Lyra disposait désormais d'un deuxième module flottant, encore expérimental, qu'elle utilisait principalement comme relais ou source de lumière. L'ossature du bras de Milo avait reçu de nouveaux points d'ancrage pour répartir les efforts sur son enveloppe minérale.
+
+Il leur restait à se répartir les tâches.
+
+Alden guiderait Luna, Milo et Lyra dans la galerie. Gareth et Zack resteraient près de la sortie extérieure, prêts à intervenir si les soldats découvraient leur départ.
+
+Gareth finit par céder.
+
+— Je vous attends dehors.
+
+Alden lui adressa un signe de tête.
+
+Cette fois, chacun savait ce qu'il devait faire.
+
+***
+
+Les premiers ouvriers sortirent de la galerie peu avant l'aube.
+
+Milo retenait un bloc dans un renfoncement pendant que Luna lui indiquait quand relâcher son effort. Lyra avait placé son premier module derrière le groupe pour éclairer le passage, et le second près de l'ouverture pour guider les gens vers l'extérieur.
+
+Alden compta les personnes.
+
+Sept.
+
+Puis huit.
+
+Un grondement parcourut les remparts.
+
+Les gardes avaient découvert les chambres vides.
+
+Gareth se plaça à l'entrée de l'ancienne cour de chargement. Zack déploya Atlas dans un espace dégagé et monta dans le cockpit.
+
+Des soldats surgirent sur le chemin.
+
+Le premier aperçut la machine et recula.
+
+— Le chevalier de métal !
+
+Un autre souffla dans un cor.
+
+Le Roi des géants apparut au sommet de la rampe qui descendait de la cité.
+
+Il marcha vers Atlas.
+
+— Vous aviez pourtant reçu ma réponse.
+
+Zack leva son épée.
+
+— Et vous aviez reçu la nôtre.
+
+Le géant laissa tomber son manteau. Des lignes de mana s'illuminèrent sur ses bras.
+
+Il prit une posture de combat.
+
+Zack s'attendait à une charge.
+
+Le géant ne chargea pas.
+
+Il avança d'un pas léger, dévia le plat de l'épée avec son avant-bras et frappa le torse d'Atlas de la paume.
+
+La machine recula brutalement.
+
+Zack avait l'impression d'avoir heurté un mur.
+
+Le géant changea immédiatement d'appui. Sa silhouette massive se déplaça avec une agilité que rien, dans sa taille, ne laissait prévoir.
+
+Il passa sur le côté d'Atlas, crocheta son pied et tenta de le faire basculer.
+
+Zack déclencha une impulsion courte pour dégager sa jambe.
+
+Il atterrit quelques mètres plus loin.
+
+— Il modifie son poids, murmura-t-il.
+
+Lorsqu'il frappait ou encaissait un choc, le géant devenait presque impossible à déplacer. Entre deux attaques, il allégeait son corps et changeait de position.
+
+Ce n'était pas la capacité du minotaure de Dornheim. Il n'accumulait pas l'énergie des coups reçus. Il transformait sa propre densité, à condition de modifier son flux de mana.
+
+Et surtout, il savait se battre.
+
+***
+
+Gareth entendit Lyra annoncer que deux autres ouvriers avaient franchi la galerie.
+
+Il restait Alden et le dernier homme.
+
+Des soldats s'approchaient du passage. Le guerrier activa son armature et bondit sur la rampe.
+
+Il ne chercha pas à les vaincre tous.
+
+Il les força à changer de direction, bloqua leurs avances et recula à chaque fois vers le point où il pouvait garder la galerie derrière lui.
+
+Pendant ce temps, Zack fit tourner Atlas autour du géant.
+
+Il attaqua d'abord à hauteur du torse, puis interrompit son geste et ramena sa lame vers les jambes.
+
+Le géant esquiva sans difficulté.
+
+Il répondit d'un coup de coude qu'Atlas dévia avec le plat de son épée.
+
+Zack recula.
+
+Ce n'était plus un affrontement entre un monstre puissant et une machine. C'était un duel entre deux combattants dont l'un possédait des années d'expérience que Zack n'avait pas.
+
+Il lança son épée.
+
+Le géant inclina la tête et la laissa passer.
+
+Atlas s'éleva par une courte poussée.
+
+Le rappel magnétique ramena la lame. Le géant fit un pas de côté avant que l'arme ne l'atteigne, puis frappa Atlas au moment où Zack la récupérait.
+
+Une attache du système de liaison de la main céda.
+
+La lame glissa.
+
+Zack la rangea avant qu'elle ne tombe hors de portée.
+
+Il recula derrière un contrefort, coupa le circuit de son avant-bras et fit apparaître le bloc de liaison de rechange dans le compartiment de maintenance accessible depuis le cockpit.
+
+Le nouveau module s'aligna presque correctement.
+
+Il sentait le mana circuler entre les deux surfaces. Il connaissait la disposition des attaches, l'orientation des conduits et la résistance que le mécanisme opposait au verrouillage.
+
+Au lieu de descendre pour ajuster la pièce à la main, il concentra son mana dans les fixations déjà enchantées.
+
+Les attaches pivotèrent.
+
+Le bloc entra dans son logement.
+
+**Mécanomancien — Niveau 3.**
+
+**Assemblage mécanique assisté — Niveau 1.**
+
+Zack maintint la liaison le temps que les verrous se referment complètement.
+
+Il n'avait ni créé de matière ni réparé la pièce cassée. Il avait remplacé un composant qu'il avait fabriqué et préparé pour cette machine.
+
+Le géant contourna le contrefort.
+
+Atlas ressortit sans épée.
+
+Le Roi des géants s'arrêta, méfiant.
+
+Zack fit apparaître la lame dans l'espace libre sur sa gauche. Un petit dispositif de lancement fixé à la poignée libéra une impulsion de mana, suffisante pour lui donner un mouvement vers l'avant.
+
+L'épée traversa l'espace entre eux.
+
+Le géant esquiva.
+
+La lame n'avait pas parcouru la distance prévue. Elle perdit de l'altitude et s'enfonça dans la terre.
+
+Zack la rappela depuis une position dégagée.
+
+Sa Faille tranchante était encore loin d'être parfaite.
+
+Mais pour la première fois, la lame n'était pas simplement tombée à sa sortie de l'inventaire.
+
+Le géant regarda l'épée revenir dans la main d'Atlas.
+
+— Intéressant.
+
+Il avança.
+
+***
+
+Gareth aperçut Alden sortir de la galerie.
+
+Le dernier ouvrier s'appuyait sur son épaule.
+
+— Tous dehors ! cria Lyra.
+
+À cet instant, un soldat heurta le bras de Gareth. Le guerrier trébucha, se rattrapa et lança deux lames de mana qui forcèrent ses poursuivants à se disperser.
+
+Il vit Alden se retourner pour l'aider.
+
+— Continue !
+
+Alden s'immobilisa.
+
+— Gareth…
+
+— Je te rejoins. Fais-moi confiance.
+
+Alden hocha la tête.
+
+Milo, revenu près de l'ouverture, repoussa un chariot abandonné en travers du passage. Luna lui fit signe de réduire sa forme après avoir dégagé son bras mécanique. Zack stocka les éléments inertes lorsque le groupe le rejoignit à portée.
+
+Les ouvriers empruntèrent le chemin qui descendait vers les terres libres.
+
+Gareth regarda Atlas.
+
+Zack venait d'éviter une nouvelle série de frappes. Il pouvait encore combattre. Mais il n'avait pas pris l'avantage.
+
+— Zack ! On a ce qu'on voulait !
+
+Le géant se préparait à frapper.
+
+Zack engagea une impulsion arrière, se posa au-delà du contrefort et plaça sa machine entre le lieutenant et la route.
+
+— C'est terminé.
+
+Le Roi des géants regarda les derniers ouvriers s'éloigner.
+
+Il aurait pu ordonner à ses soldats de les poursuivre. Mais ils auraient dû franchir un passage étroit sous les attaques des aventuriers, tandis que le maître des lieux abandonnait la protection de sa propre cité.
+
+Il fit un geste de la main.
+
+Les soldats s'arrêtèrent.
+
+— Vous êtes venus chercher onze hommes, dit-il. Vous en avez trouvé onze. Ne revenez pas en chercher davantage.
+
+Zack ne répondit pas.
+
+Le géant le fixa encore un moment.
+
+— Dis à tes semblables que Bracken ne leur appartient plus.
+
+Puis il se détourna.
+
+Gareth abaissa son épée.
+
+Ils avaient obtenu ce qu'ils étaient venus chercher.
+
+Ils n'avaient pas vaincu le Roi des géants.
+
+***
+
+Elena les attendait au relais.
+
+Lorsque Alden franchit la porte, elle lui asséna un coup de canne sur la jambe.
+
+— Trois semaines !
+
+— Ça fait plaisir de te revoir, moi aussi.
+
+Elle l'embrassa malgré elle.
+
+Gareth aida les derniers ouvriers à s'installer. Certains allaient retrouver leurs familles, d'autres devraient chercher du travail ailleurs. Leur départ n'avait pas changé le sort de tous ceux qui vivaient encore à Bracken.
+
+Alden s'assit près de son ancien compagnon.
+
+— Tu m'as laissé prendre la responsabilité du passage.
+
+— C'était toi qui le connaissais.
+
+— Avant, tu aurais insisté pour venir avec moi.
+
+Gareth contempla ses mains.
+
+— Avant, je pensais qu'il fallait que je sois là pour empêcher les choses de mal tourner.
+
+Alden lui tendit une tasse.
+
+— Ce n'est pas toujours possible.
+
+Ils restèrent un moment en silence.
+
+Puis Gareth lui parla de ses nouveaux compagnons. Du premier combat de Zack à pied, des erreurs de Lyra lorsqu'elle dépensait trop de mana, de Luna et de la manière dont Milo avait appris à tenir une montagne de pierres sur ses épaules.
+
+Il ne s'en rendit compte que lorsqu'Alden se mit à sourire.
+
+— Tu as l'air heureux, Gareth.
+
+Le guerrier regarda vers la table où Zack discutait avec Elena et Lyra.
+
+Luna essayait d'apprendre à Milo à servir de l'eau sans briser les gobelets.
+
+— Oui, répondit-il.
+
+***
+
+Au nord du mont Keld, une porte de pierre s'ouvrit sous la pression d'une main métallique.
+
+Le Titan évolutif pénétra dans une salle dont les murs portaient encore les traces d'anciens enchantements.
+
+Il avait remplacé le bras abandonné dans la carrière. Le nouveau membre était plus mince, mais ses articulations lui permettaient des mouvements plus précis.
+
+Il passa devant plusieurs carcasses sans s'arrêter.
+
+Une série de réceptacles occupait le centre de la salle. Certains contenaient des fragments de métal. Dans d'autres subsistaient des restes minéraux et organiques, conservés par des enchantements presque éteints.
+
+Au-dessus d'un réceptacle, une gravure représentait un noyau relié à une forme vivante.
+
+Le Titan posa sa main sur un dispositif de connexion.
+
+Les lignes argentées de son corps répondirent.
+
+Une succession de pulsations parcourut les parois.
+
+Il retira sa main.
+
+Puis il la posa de nouveau, sur un autre contact.
+
+Un des réceptacles s'illumina.
+
+Pour la première fois depuis son réveil, la machine consacra davantage de temps à examiner ce qui n'était pas métallique qu'à rechercher des pièces pour son propre corps.
