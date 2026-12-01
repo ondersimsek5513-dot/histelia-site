@@ -3229,3 +3229,511 @@ Un fragment d'articulation la rejoignit.
 Les doigts de la main métallique se refermèrent.
 
 Personne ne se trouvait dans la salle pour les voir bouger.
+
+## Tome 1 — Chapitre 9 : L'armée des monstres
+
+— Je peux lever combien de poids avec ça ?
+
+Gareth examinait les renforts métalliques qui entouraient ses épaules et descendaient le long de ses bras.
+
+— Moins que tu ne le penses, répondit Zack.
+
+— Tu dis toujours ça.
+
+— Et tu casses toujours quelque chose.
+
+Dans la cour de Borin, les essais de matériel se succédaient depuis près de trois semaines. Les composants récupérés dans les ruines avaient permis à Zack d'entreprendre des travaux qu'il n'aurait pas pu réaliser quelques mois plus tôt.
+
+L'armature de Gareth répartissait les efforts entre ses bras, ses épaules et son dos. Les articulations issues du Titan avaient été adaptées à sa taille. Le guerrier conservait sa liberté de mouvement et pouvait détacher les renforts s'ils devenaient encombrants.
+
+Il souleva une lourde caisse, puis la reposa.
+
+— On pourrait ajouter quelque chose pour les jambes.
+
+— On pourrait aussi attendre que tu aies testé ça en situation réelle.
+
+À côté d'eux, Lyra examinait son nouveau bâton. Plusieurs conduits de mana provenant des ruines permettaient de canaliser son énergie vers différents cristaux. Elle pouvait passer plus rapidement d'un élément à un autre et réduire une partie des pertes liées à ses sorts.
+
+Lorsqu'elle essaya de produire simultanément une flamme et un courant d'air, la flamme doubla de taille.
+
+— Oh !
+
+Borin leva les yeux de son enclume.
+
+— Dehors !
+
+Lyra obéit.
+
+Le bouclier de Luna avait reçu un enchantement de protection et une poignée adaptée à son bras. Milo disposait quant à lui de plusieurs plaques métalliques articulées, transportées sur un support à l'arrière d'Atlas. Lorsqu'il grandissait, il pouvait les fixer dans son enveloppe minérale. Elles ne changeaient pas de taille avec lui et devaient être retirées avant qu'il retrouve sa petite forme.
+
+Luna avait passé une matinée entière à lui apprendre à les placer.
+
+— Regarde, Zack !
+
+Milo, haut de trois mètres, prit une pose héroïque. Les plaques protégeaient ses épaules et une partie de son torse.
+
+— Pas mal du tout.
+
+Le golem tenta de reproduire un mouvement de Gareth, manqua de tomber et retrouva son équilibre au dernier moment.
+
+Luna applaudit quand même.
+
+Zack avait également renforcé ses propres jambières et ajouté une assistance à ses coudes. Il pouvait désormais utiliser son renforcement physique sans craindre de déformer les supports au premier mouvement brusque.
+
+Mais les travaux qui lui avaient donné le plus de mal concernaient Atlas.
+
+Il n'avait pas réussi à reproduire intégralement le dispositif de stabilisation du Titan. En revanche, en étudiant ses composants avec Borin et Lyra, il avait conçu un ensemble capable de corriger partiellement l'inclinaison de la machine en plein saut.
+
+Atlas pouvait maintenant effectuer une deuxième impulsion avant de retoucher le sol.
+
+Deux, pas trois.
+
+Au-delà, les corrections devenaient trop incertaines et les réserves énergétiques diminuaient dangereusement.
+
+Zack s'apprêtait à procéder à un nouvel essai lorsque Gareth revint de la guilde.
+
+Son expression avait changé.
+
+— Il faut partir.
+
+***
+
+Une ville appelée Dornheim contrôlait l'accès à une large vallée agricole, à plusieurs jours de Valcrest. Ses murs protégeaient les villages environnants, qui s'y étaient réfugiés à l'annonce d'une offensive.
+
+Les éclaireurs de la guilde avaient aperçu des centaines de créatures en mouvement.
+
+Des hommes-lézards, des gobelins, des trolls et des harpies avançaient ensemble. Certains groupes disposaient même de chariots chargés de provisions.
+
+Tous portaient le même symbole.
+
+Trois griffes dans un cercle noir.
+
+— Ils ont établi un campement à une journée de Dornheim, expliqua le responsable de la guilde. Les renforts des autres cités sont encore en route. Nous devons tenir jusque-là.
+
+Zack n'avait jamais vu Gareth prendre aussi peu de temps pour accepter un contrat.
+
+Le groupe rejoignit les défenseurs avec plusieurs équipes d'aventuriers. Riven faisait partie du convoi.
+
+Lorsqu'ils arrivèrent à Dornheim, les portes étaient encore ouvertes pour laisser entrer les derniers habitants des campagnes.
+
+Les soldats transportaient des flèches jusqu'aux remparts. Des mages renforçaient les protections des portes. Des charpentiers consolidaient les bâtiments destinés à accueillir les blessés.
+
+Luna observa les familles entassées dans les rues.
+
+— Ils ont tous dû quitter leur maison ?
+
+Gareth acquiesça.
+
+— Nous allons essayer de leur permettre d'y retourner.
+
+La commandante de la garnison, une femme nommée Elara, attribua à leur groupe la défense de la porte orientale. Elle connaissait déjà l'histoire du dragon de Rochemont et avait demandé à voir Atlas dès leur arrivée.
+
+— Vous pouvez déplacer des blocs de pierre ?
+
+— Oui.
+
+— Alors commençons par là.
+
+Pendant toute une soirée, Zack et Milo aidèrent les soldats à renforcer les ouvrages endommagés et à dégager les accès aux abris. Gareth s'entraîna avec les défenseurs. Lyra vérifia les réserves de cristaux des mages.
+
+Quand ils se retrouvèrent pour manger, personne ne plaisanta sur la quantité de nourriture commandée par Gareth.
+
+Au-delà des murailles, des feux apparaissaient dans la nuit.
+
+Il y en avait de plus en plus.
+
+***
+
+L'attaque commença le lendemain.
+
+Zack aperçut d'abord les harpies. Elles surgirent au-dessus des arbres, leurs cris couvrant presque le son des cloches de Dornheim. Les défenseurs levèrent leurs boucliers.
+
+Puis les troupes terrestres sortirent de la forêt.
+
+Les hommes-lézards progressaient en groupes serrés. Des trolls portaient de lourdes protections assemblées à partir de bois et de métal. Des gobelins tiraient des chariots derrière eux.
+
+Ce qui troubla le plus Zack fut de les voir s'arrêter ensemble.
+
+Un cor retentit.
+
+Les groupes avancèrent de nouveau.
+
+— Ils attendent les ordres, murmura-t-il.
+
+Gareth le rejoignit au pied d'Atlas.
+
+— Oui. Ne les sous-estime pas.
+
+Les premiers assaillants atteignirent les abords de la ville.
+
+Zack déploya son bouclier lithique pour protéger des soldats exposés près de la porte, puis projeta les pierres contre un troll qui tentait de les atteindre. La créature recula, mais deux autres la remplacèrent.
+
+Atlas tira son épée.
+
+Son premier coup fit reculer plusieurs monstres. Le deuxième ouvrit un passage pour permettre aux défenseurs de revenir derrière leurs lignes.
+
+Au-dessus d'eux, Lyra associa un courant d'air à des arcs électriques. Les harpies se dispersèrent.
+
+Elle sourit en regardant son bâton.
+
+— Ça, c'est nouveau.
+
+Une créature fondit malgré tout sur elle. Gareth la repoussa avant qu'elle puisse l'atteindre.
+
+— Garde les yeux sur le combat.
+
+— Je regardais justement le résultat.
+
+Un troll franchit les débris près de la porte. Gareth s'interposa.
+
+Le choc de leurs armes fit grincer son armature. Ses pieds glissèrent sur le sol, mais ses épaules tinrent.
+
+Il renforça ses muscles avec son mana et repoussa l'arme du troll.
+
+La créature poussa un cri de surprise.
+
+Gareth aussi, intérieurement.
+
+Il n'avait jamais réussi à faire reculer un adversaire de cette taille de cette manière.
+
+Il enchaîna avec une lame de mana, puis frappa lorsque le troll perdit l'équilibre.
+
+À quelques mètres de lui, Milo défendait l'entrée avec les soldats. Une masse s'abattit sur son épaule métallique. La plaque se cabossa, mais la roche qu'elle protégeait ne se brisa pas.
+
+— Tu vois ! cria Luna depuis l'abri des défenseurs. Ton armure marche !
+
+Milo leva le pouce.
+
+Le troll qui l'avait frappé reçut peu après une pierre de la taille d'un tonneau.
+
+Les assauts se poursuivirent jusqu'au milieu de la journée. Les défenseurs tenaient encore, mais leurs réserves diminuaient. Lyra interrompit plusieurs fois ses attaques pour laisser son mana se reconstituer. Zack alterna entre les mouvements ordinaires d'Atlas et de brèves impulsions, réservant son énergie pour les moments critiques.
+
+Lorsqu'une partie de la porte céda sous la pression des monstres, un nouveau son de cor résonna.
+
+Les assaillants s'écartèrent.
+
+Une silhouette avançait entre eux.
+
+***
+
+Le minotaure dépassait Atlas d'une bonne tête.
+
+De larges cornes entouraient son crâne. Des plaques de métal sombre couvraient ses épaules et sa poitrine. Il portait une arme à deux mains dont le manche aurait pu servir de poutre dans une maison.
+
+Les monstres cessèrent de crier à son passage.
+
+Il examina les murailles, puis s'adressa aux défenseurs dans leur propre langue.
+
+— Ouvrez vos portes. Ceux qui se soumettront conserveront la vie.
+
+Elara répondit depuis les remparts.
+
+— Les habitants de Dornheim sont chez eux.
+
+Le minotaure eut un rire bref.
+
+— Chez eux. Vous dites cela de chaque forêt que vous rasez, de chaque montagne que vous creusez. Mon souverain nous a promis un territoire où nos enfants ne seraient plus des récompenses de guilde.
+
+Il désigna les assaillants.
+
+— Il nous a donné la force de le prendre.
+
+Zack sentit un malaise. Il ne s'attendait pas à entendre un monstre parler ainsi.
+
+Mais derrière les portes, des familles attendaient que quelqu'un les protège.
+
+— Et les enfants de cette ville ? demanda-t-il par le haut-parleur d'Atlas.
+
+Le minotaure leva son arme.
+
+— Ils apprendront ce que signifie perdre leur terre.
+
+Il chargea.
+
+Atlas accueillit son attaque avec l'épée du gardien. Le choc ébranla le sol. Zack déclencha ses moteurs à pleine puissance et parvint à repousser le général.
+
+Des lignes dorées apparurent sur les bras du minotaure.
+
+Il frappa de nouveau.
+
+Cette fois, Atlas fut projeté plusieurs mètres en arrière.
+
+Zack se redressa et tenta une attaque sautée. Son épée heurta la protection du général. Les lignes dorées brillèrent davantage.
+
+Le minotaure saisit le bras du mecha et le projeta contre les pierres d'un ouvrage défensif.
+
+— Zack ! cria Lyra.
+
+Dans le cockpit, plusieurs alarmes retentirent.
+
+Le général s'avança, l'arme sur l'épaule.
+
+— Encore. Donne-moi toute ta force.
+
+Zack comprit.
+
+À chaque impact violent, la créature accumulait quelque chose. Elle utilisait ensuite cette énergie pour renforcer ses propres attaques.
+
+Gareth projeta une lame de mana sur son flanc. Le minotaure tourna la tête, mais les lignes dorées n'augmentèrent presque pas.
+
+— Les coups physiques le nourrissent ! annonça Zack.
+
+Lyra changea de stratégie. Au lieu de multiplier les explosions, elle dirigea un sort de glace vers les jambes de la créature. Le général brisa la glace, mais dut ralentir.
+
+Milo s'interposa lorsqu'il tenta de rejoindre la porte.
+
+Luna lui demanda de reculer. Elle avait vu ce que le minotaure venait de faire à Atlas.
+
+Il était trop tard.
+
+Le général frappa le golem, l'envoyant rouler contre les débris. Plusieurs plaques métalliques se détachèrent. Milo se releva péniblement, une partie de son enveloppe minérale détruite.
+
+Atlas tenta de l'aider.
+
+Sa jambe gauche ne répondit pas.
+
+***
+
+Zack actionna les commandes de secours.
+
+Rien.
+
+Le choc avait rompu une liaison de mana dans l'articulation. Le circuit électrique répondait encore, mais les renforts enchantés empêchaient désormais la transmission de fonctionner normalement.
+
+Il aurait fallu plusieurs minutes pour effectuer une réparation.
+
+Il n'en avait pas.
+
+Zack quitta son cockpit et glissa jusqu'au sol. Son gantelet l'aida à retenir sa chute.
+
+Deux hommes-lézards se précipitèrent vers lui.
+
+Il activa son renforcement physique, dévia le premier avec son bouclier et frappa le second du plat de son épée. L'assistance de ses jambes lui permit de se dégager avant qu'un troisième ne l'atteigne.
+
+Gareth arriva à ses côtés.
+
+— Je les retiens. Occupe-toi d'Atlas !
+
+Zack se précipita vers l'articulation endommagée. Il arracha la plaque d'accès et plaça sa main contre les conducteurs rompus.
+
+Une chaleur familière traversa ses doigts.
+
+Il l'avait déjà ressentie en travaillant sur les enchantements de l'épée.
+
+Il concentra son mana dans la liaison qu'il connaissait par cœur.
+
+Le conducteur s'illumina.
+
+La lumière disparut aussitôt.
+
+— Non, allez…
+
+Il recommença, en essayant cette fois de maintenir le flux entre les deux extrémités. Sa compétence d'Artisan magique l'aidait à stabiliser les runes, mais il lui manquait encore un moyen de prolonger la connexion.
+
+Le noyau d'Atlas réagit.
+
+Une vibration parcourut la structure.
+
+Zack sentit soudain une tension dans sa propre jambe gauche, alors qu'il n'avait pas bougé.
+
+Il retira sa main, stupéfait.
+
+Une notification apparut.
+
+**Conditions remplies : conception mécano-magique, maîtrise des liaisons de mana et synchronisation avec une création personnelle.**
+
+**Évolution de classe disponible.**
+
+**Classe unique : Mécanomancien.**
+
+Il accepta.
+
+Une nouvelle sensation l'envahit.
+
+Il percevait les variations de mana dans l'articulation. Non pas sous la forme des chiffres qu'il lisait habituellement sur ses écrans, mais comme une résistance, une interruption dans un mouvement qu'il connaissait.
+
+Il posa de nouveau la main sur les conducteurs.
+
+Cette fois, le flux se maintint.
+
+**Synchronisation mécanique — Niveau 1.**
+
+Atlas bougea sa jambe.
+
+Zack éclata de rire.
+
+Puis ses genoux faillirent céder.
+
+Le circuit puisait directement dans son mana. Il ne pourrait pas le maintenir longtemps.
+
+Il referma la plaque, remonta dans le cockpit et saisit les commandes.
+
+Atlas se releva.
+
+***
+
+Gareth et Lyra avaient réussi à éloigner le général de la porte, mais leurs forces s'épuisaient.
+
+— J'ai une idée, annonça Zack.
+
+Il expliqua rapidement ce qu'il avait observé. Les lignes dorées atteignaient leur intensité maximale avant les coups les plus violents. Après chaque décharge de puissance, elles s'atténuaient.
+
+Il leur fallait provoquer une dépense de cette énergie sans la lui rendre.
+
+Lyra commença par immobiliser temporairement un pied du minotaure. Gareth le harcela avec ses lames de mana. Milo, malgré ses blessures, projeta des pierres devant ses jambes pour gêner ses déplacements.
+
+Le général rugit.
+
+Atlas s'approcha sans frapper.
+
+Le minotaure leva son arme et libéra toute la puissance qu'il avait accumulée.
+
+Zack déclencha ses propulseurs.
+
+Atlas bondit au-dessus du coup.
+
+Il effectua sa deuxième impulsion dans les airs, corrigeant sa trajectoire suffisamment pour retomber derrière son adversaire.
+
+Les lignes dorées s'éteignirent presque entièrement.
+
+— Maintenant !
+
+Lyra lança une décharge électrique. Gareth frappa la protection déjà fissurée du général. Milo se saisit de son arme et l'empêcha de la relever.
+
+Atlas abaissa son épée.
+
+Zack concentra le mana le long du tranchant, sans chercher à produire un choc brutal.
+
+La lame pénétra dans l'armure.
+
+Le minotaure tomba à genoux.
+
+Il tenta de se relever une dernière fois.
+
+— Vous n'avez rien gagné, souffla-t-il. Je ne suis qu'un des serviteurs du souverain.
+
+Son arme glissa de ses mains.
+
+Il s'effondra.
+
+Zack demeura immobile.
+
+Sa réserve de mana personnel était presque vide. L'articulation d'Atlas recommençait à trembler.
+
+Au loin, un nouveau cor retentit.
+
+Les monstres se replièrent progressivement vers la forêt. Certains abandonnèrent leur équipement, d'autres emportèrent leurs blessés. Ils ne se dispersèrent pas tous dans la panique.
+
+Gareth les observa.
+
+— Ils savent battre en retraite aussi.
+
+Dornheim avait tenu.
+
+Mais aucun d'eux ne croyait que cette guerre était terminée.
+
+***
+
+Les jours qui suivirent furent consacrés aux soins, aux réparations et au retour des habitants dans les quartiers épargnés.
+
+Le rapport de la guilde confirma la défaite du général. Elara remit personnellement ses remerciements à l'équipe.
+
+Gareth reçut des soins pour son épaule. Lyra passa une journée entière à dormir. Luna s'occupa de Milo, qui reconstituait lentement son enveloppe en mangeant des cristaux.
+
+Zack, lui, répara définitivement le circuit d'Atlas. Sa nouvelle compétence ne remplaçait ni ses outils ni les pièces manquantes. Elle lui permettait de percevoir et de stabiliser des liaisons qu'il comprenait déjà, au prix de sa propre énergie.
+
+Il passa ensuite une partie de la matinée à ranger les éléments de protection de la porte, que les défenseurs avaient demandé de déplacer.
+
+Une notification familière apparut.
+
+**Inventaire spatial — Niveau 5.**
+
+Il s'immobilisa.
+
+— Les autres ! Venez voir !
+
+Gareth, Lyra et Luna le rejoignirent près d'Atlas.
+
+Zack vérifia que le cockpit était vide, que Milo avait quitté son harnais et que les modules étaient correctement fixés.
+
+Il posa une main contre le pied du mecha.
+
+La machine disparut.
+
+Luna ouvrit la bouche.
+
+Gareth regarda le sol vide.
+
+Lyra cligna des yeux.
+
+Zack resta lui-même quelques secondes sans réagir.
+
+— Enfin !
+
+Il s'éloigna de plusieurs pas, vérifia l'espace disponible et ressortit Atlas. Le géant métallique apparut devant eux, debout, exactement dans l'état où il l'avait rangé.
+
+Il recommença.
+
+Luna sauta de joie.
+
+— Tu peux ranger Milo aussi ?
+
+Le petit golem se réfugia derrière Gareth.
+
+— Non. Les êtres vivants ne peuvent pas entrer dans mon inventaire.
+
+Milo ressortit la tête.
+
+— Tu vois, tu ne risques rien, le rassura Luna.
+
+À leur retour à Valcrest, la guilde prit en compte leurs dernières missions, la neutralisation du Titan et la défense de Dornheim. Zack fut promu au rang D.
+
+Il n'en était pas moins tenu de poursuivre ses entraînements, lui rappela immédiatement Gareth.
+
+Dans les auberges, cependant, les voyageurs racontaient déjà une version plus spectaculaire de la bataille. Un aventurier aurait invoqué un chevalier de métal capable de bondir par-dessus un général minotaure.
+
+Zack entendit l'histoire pour la première fois au comptoir de son auberge.
+
+Il faillit s'étouffer avec sa boisson.
+
+— Ils exagèrent un peu.
+
+Lyra sourit.
+
+— Attends qu'ils apprennent qu'on peut le ranger dans ton inventaire.
+
+***
+
+Au fond de la gorge, derrière la cascade, les ateliers abandonnés n'étaient plus silencieux.
+
+Une carcasse métallique se traînait le long des rails.
+
+Depuis son réveil, elle avait assemblé un second bras et une partie de son bassin à l'aide des pièces compatibles trouvées dans la salle où Silas l'avait abandonnée.
+
+Elle ne pouvait pas encore marcher.
+
+Elle avançait en prenant appui sur ses bras, s'arrêtant parfois pour absorber l'énergie résiduelle d'un ancien noyau.
+
+Les carcasses les plus endommagées ne lui offraient presque plus rien.
+
+Puis elle atteignit la salle circulaire.
+
+Au centre reposait le Titan que Zack et ses compagnons avaient neutralisé. Une jambe était endommagée. Plusieurs plaques avaient été retirées. Ses stabilisateurs manquaient.
+
+Mais son noyau était encore intact.
+
+La carcasse s'approcha.
+
+Des lignes argentées parcoururent ses bras.
+
+Elle posa une main contre le torse du Titan immobile.
+
+Des attaches se déverrouillèrent lentement.
+
+Une plaque se détacha, puis un conduit. La carcasse les attira à elle et les fixa autour de ses propres éléments déformés.
+
+Elle s'arrêta lorsque ses réserves d'énergie devinrent insuffisantes.
+
+Puis elle recommença.
+
+Elle avait trouvé les pièces dont elle avait besoin pour se remettre debout.
