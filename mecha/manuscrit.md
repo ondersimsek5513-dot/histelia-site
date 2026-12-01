@@ -3048,7 +3048,7 @@ Silas s'était réfugié derrière un pilier. Il observa les lumières qui parco
 
 — Les inscriptions parlent de circuits de distribution ! cria-t-il. Essayez les plaques sous les épaules !
 
-Zack attira les fragments métalliques détachés et les pierres du sol autour de son avant-bras. Il les projeta vers les capteurs de la tête.
+Zack attira les éclats de roche et les pierres du sol autour de son avant-bras. Il les projeta vers les capteurs de la tête.
 
 Le Titan leva son bras pour se protéger.
 
