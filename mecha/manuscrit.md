@@ -7290,3 +7290,597 @@ Pour la première fois, la source d'énergie qu'il observait dépassait considé
 Il resta immobile sur la corniche.
 
 Le dragon déploya ses ailes.
+
+## Tome 1 — Chapitre 17 : La chute du souverain
+
+— Il s'appelle Varek.
+
+Le Roi des géants prononça ce nom devant la commandante Elara, dans un pavillon dressé à l'écart du campement.
+
+Il avait accepté de s'y rendre sans escorte. Depuis qu'il avait arraché l'insigne de son épaule, les lignes de mana qui parcouraient ses bras avaient presque entièrement disparu.
+
+— Je l'ai rencontré il y a des années, poursuivit-il. Nous avions perdu nos terres. Les mines s'étendaient jusque dans les montagnes où vivaient nos familles. Les chasseurs tuaient les nôtres, et les survivants étaient repoussés vers des régions où nous ne trouvions plus de quoi vivre.
+
+Elara posa ses mains sur la table.
+
+— Ce n'est pas une raison pour faire subir la même chose aux habitants de cette vallée.
+
+— Non.
+
+La réponse surprit Zack.
+
+Le géant poursuivit :
+
+— Varek nous a donné une force que nous ne possédions pas. Il a réuni des peuples qui s'entretuaient autrefois. Quand il nous parlait d'un territoire où nos enfants pourraient grandir, nous le croyions.
+
+Il contempla ses mains.
+
+— Je n'ai pas perdu ma force naturelle. Mais je ne parviens plus à modifier ma densité comme auparavant.
+
+Lyra avait examiné l'insigne des trois griffes. Les enchantements contenus dans la plaque ne suffisaient pas à expliquer les transformations du géant. En revanche, ils entretenaient une liaison avec une source extérieure.
+
+— L'évolution qu'il vous a accordée est réelle, expliqua-t-elle. Mais certaines de vos nouvelles capacités dépendent encore de lui. Il a conservé un moyen de les interrompre.
+
+— Il appelait cela un lien de fraternité.
+
+Gareth releva les yeux.
+
+— Tes soldats le savent ?
+
+— Ils le découvriront si nous ne faisons rien.
+
+Elara déplia la carte de la forteresse.
+
+Les défenseurs humains avaient repris les principales routes de l'ouest, mais la guerre pouvait se prolonger pendant des mois. Les forces de Varek contrôlaient encore Bracken et disposaient de réserves considérables.
+
+— Nous avons deux possibilités, dit-elle. Assiéger la forteresse jusqu'à ce qu'elle manque de nourriture, ou convaincre ceux qui s'y trouvent de cesser le combat.
+
+Zack observa le géant.
+
+— Tu es prêt à leur parler ?
+
+Il resta silencieux un long moment.
+
+— Je ne combattrai pas mon peuple pour le vôtre.
+
+— Ce n'est pas ce que je te demande.
+
+Le géant se pencha vers la carte.
+
+— Alors je vais essayer.
+
+***
+
+Dans la vallée du mont Keld, le Titan évolutif évita les premières flammes du dragon en se laissant tomber de sa corniche.
+
+Il atterrit lourdement parmi les roches calcinées.
+
+Le dragon descendit derrière lui.
+
+Ses griffes heurtèrent le blindage métallique. La machine bascula, puis utilisa ses propulseurs latéraux pour se soustraire à l'emprise de la créature.
+
+Elle projeta une décharge de mana.
+
+Le dragon tourna la tête. Une partie de ses écailles s'illumina sous l'impact, mais il ne ralentit pas.
+
+Le Titan réévalua la situation.
+
+Ses armes avaient été conçues à une époque où des machines comparables à lui affrontaient des créatures gigantesques. Les archives récupérées dans les ruines lui avaient permis de reconstituer plusieurs de leurs dispositifs.
+
+Elles ne lui avaient pas donné une puissance suffisante pour vaincre ce dragon.
+
+La créature l'entraîna contre une paroi. Des fragments de blindage se détachèrent.
+
+Le Titan libéra son bras droit, abandonnant deux plaques sous les griffes de son adversaire.
+
+Il se propulsa vers une galerie étroite.
+
+Le dragon tenta de l'y suivre, mais ses ailes ne lui permettaient pas de franchir l'ouverture.
+
+Une nouvelle gerbe de flammes envahit le passage.
+
+La machine recula jusqu'à une salle dont le plafond s'était partiellement effondré.
+
+Plusieurs conduits anciens reposaient parmi les débris. Elle avait commencé à les récupérer avant de rencontrer le dragon.
+
+Elle modifia leur disposition.
+
+Au-dessus d'elle, la créature rugit.
+
+Le Titan poursuivit son travail.
+
+Il avait besoin d'une liaison, pas d'une victoire.
+
+***
+
+La forteresse de Bracken dominait un défilé dont les anciennes routes desservaient les mines.
+
+Elara avait interdit à ses troupes de tirer tant que les négociations restaient possibles. Les soldats du souverain, eux, avaient fermé les accès.
+
+Le Roi des géants s'avança jusqu'à la porte.
+
+Plusieurs de ses anciens hommes occupaient les remparts.
+
+— Ouvrez !
+
+Un officier troll apparut entre les créneaux.
+
+— Tu as reçu l'ordre de revenir seul.
+
+— Je suis revenu pour vous parler.
+
+Le troll aperçut les aventuriers derrière lui.
+
+— Avec des humains ?
+
+— Regardez-moi.
+
+Le géant leva ses bras. Les anciennes marques lumineuses avaient pâli.
+
+— Varek peut retirer la force qu'il nous a donnée. Il a essayé de le faire lorsque j'ai refusé de sacrifier mes hommes.
+
+Des murmures parcoururent les remparts.
+
+— Il nous a sauvés ! répondit l'officier.
+
+— Oui. Et c'est pour cela que je l'ai suivi. Mais demande-toi pourquoi il doit nous punir quand nous refusons un ordre.
+
+La porte s'ouvrit.
+
+Varek sortit de la forteresse.
+
+Il portait une armure sombre, légère, qui laissait ses avant-bras découverts. Les marques lumineuses qui parcouraient sa peau contrastaient avec la pâleur de sa crinière.
+
+— Tu leur dois la vie, déclara-t-il en désignant les soldats. Je t'ai donné les moyens de les protéger.
+
+— Je n'ai pas oublié.
+
+— Alors rentre.
+
+Le géant ne bougea pas.
+
+Varek s'approcha.
+
+— Crois-tu réellement que ces humains te laisseront vivre en paix lorsque je ne serai plus là ?
+
+Le géant regarda Elara.
+
+— Je n'en sais rien.
+
+Puis il se tourna de nouveau vers son souverain.
+
+— Mais je sais ce que tu es devenu.
+
+Varek ne répondit pas immédiatement.
+
+Il leva une main.
+
+Les insignes fixés sur les armures des soldats s'illuminèrent.
+
+L'officier troll se plia brusquement en deux. D'autres combattants portèrent les mains à leurs épaules.
+
+— Tu es en train de leur faire mal ! cria Luna.
+
+— Je leur rappelle ce qui est en jeu.
+
+Le géant arracha l'insigne du troll le plus proche.
+
+Varek abaissa son bras.
+
+Une pulsation traversa les remparts. Plusieurs soldats tombèrent à genoux.
+
+Lyra sentit les cristaux de son bâton vibrer.
+
+— Zack, il utilise les plaques comme relais. Il peut atteindre tous ceux qui portent ces insignes.
+
+Le souverain se tourna vers les aventuriers.
+
+— Vous vouliez que mon peuple redevienne faible.
+
+Les marques de ses bras s'intensifièrent.
+
+— Approchez donc.
+
+***
+
+Varek disparut presque du champ de vision de Zack.
+
+Une impulsion de mana l'avait propulsé en avant. Gareth eut juste le temps de dévier sa première attaque avec son épée.
+
+Le choc l'obligea à reculer.
+
+Varek pivota et frappa le guerrier au torse. L'exosquelette absorba une partie du coup, mais Gareth perdit l'équilibre.
+
+Atlas se matérialisa à proximité, dans sa configuration légère.
+
+Son bras descendit.
+
+Varek bondit sur la lame du mecha, courut le long du métal et sauta vers le cockpit encore vide.
+
+Zack interrompit la séquence défensive et fit reculer Atlas.
+
+Il portait son armure personnelle.
+
+Le souverain retomba devant lui.
+
+— Tu possèdes toi aussi un pouvoir que personne ne comprend.
+
+Zack leva son épée.
+
+— Je ne l'impose à personne.
+
+Varek sourit.
+
+Des écailles apparurent sur ses avant-bras. Ses doigts s'allongèrent légèrement. Lorsqu'il attaqua, Zack dut utiliser son renforcement physique et l'assistance de son armure pour éviter d'être désarmé.
+
+Une lame de mana surgit sur son flanc.
+
+Varek changea d'appui, la laissa passer et frappa en direction de Gareth.
+
+Lyra plaça une barrière devant le guerrier.
+
+La protection se fissura aussitôt.
+
+— Il change lui-même ! annonça-t-elle.
+
+Varek était capable de reproduire temporairement certaines transformations dont il avait maîtrisé les principes. Il n'avait pas besoin de devenir un géant pour durcir ses membres ou d'adopter la forme d'une harpie pour accélérer ses déplacements.
+
+Chaque changement faisait toutefois varier le mana qui parcourait ses marques.
+
+Lyra le vit porter brièvement une main à son bras après avoir renforcé ses écailles.
+
+— Ça lui coûte quelque chose.
+
+Zack n'eut pas le temps de répondre.
+
+Varek se trouvait déjà entre lui et Atlas.
+
+Le mécanicien déclencha Éclipse après avoir rapproché sa machine. Elle disparut, puis réapparut sur le côté du souverain, dans un espace dégagé.
+
+Varek anticipa le mouvement et se baissa.
+
+Atlas ne frappa pas.
+
+Zack lança son épée depuis l'inventaire spatial en direction d'un support métallique, derrière Varek. La lame ricocha sur la surface et tomba à quelques pas de lui.
+
+Le rappel magnétique l'obligea à se déporter une seconde fois.
+
+Gareth exploita cette ouverture.
+
+Sa lame heurta l'épaule de Varek.
+
+Le souverain recula enfin.
+
+Puis il étendit les deux mains.
+
+Les insignes des soldats s'illuminèrent à nouveau.
+
+***
+
+Une dizaine de créatures se précipitèrent hors de la forteresse.
+
+Elles n'avaient pas toutes choisi de combattre.
+
+Un homme-lézard tenta de s'arrêter, mais ses jambes tremblèrent. Le mana circulait dans son corps par à-coups, jusqu'à ce qu'il cède à la pression du lien.
+
+Gareth comprit qu'ils ne pourraient pas simplement vaincre le souverain en ignorant ses hommes.
+
+— Riven ! Avec moi !
+
+Les deux guerriers entraînèrent une partie des défenseurs vers les soldats. Ils cherchèrent à immobiliser ceux qui attaquaient et à retirer les insignes lorsque c'était possible.
+
+Le Roi des géants s'interposa entre eux et les remparts.
+
+— Ceux qui veulent partir, derrière moi !
+
+Plusieurs monstres hésitèrent.
+
+Une jeune créature arracha sa plaque. Elle s'effondra, mais réussit à se traîner jusqu'au pied du géant.
+
+D'autres l'imitèrent.
+
+Lyra envoya son second canon flottant au-dessus de la porte. Elle avait remarqué que les pulsations de mana s'amplifiaient chaque fois qu'elles traversaient les structures enchantées de la forteresse.
+
+Les deux appareils ne suffiraient pas à neutraliser l'ensemble du réseau.
+
+Ils pouvaient cependant perturber localement les relais.
+
+Elle modifia la fréquence des décharges, en observant les réactions des inscriptions.
+
+Une première zone cessa de vibrer.
+
+— Luna, le passage de gauche !
+
+La petite fille dirigea Milo vers la porte latérale. Le golem souleva une grille métallique et maintint son ouverture, permettant à plusieurs soldats de rejoindre le groupe du géant.
+
+Luna n'avait jamais vu autant de créatures se précipiter vers elle sans chercher à l'attaquer.
+
+Elle leur indiqua simplement où aller.
+
+Au-dessus d'elle, une pierre se détacha du rempart.
+
+Milo leva un bras pour l'arrêter, puis libéra le segment mécanique qui avait reçu le choc. Il ne tenta pas de retenir le poids à tout prix.
+
+Luna lui fit signe de reculer.
+
+Il obéit.
+
+Derrière les lignes humaines, Elena et les guérisseurs commencèrent à soigner les blessés des deux camps.
+
+***
+
+Varek remarqua que plusieurs de ses insignes ne répondaient plus.
+
+Il cessa de poursuivre Zack.
+
+— Ils s'enfuient.
+
+Il lança un regard vers la porte latérale.
+
+Zack déploya Atlas devant lui.
+
+— Ils partent.
+
+Varek concentra son mana.
+
+Ses marques s'étendirent jusqu'à son cou. Son corps se couvrit de protections irrégulières et ses mouvements devinrent plus rapides encore.
+
+Il frappa Atlas à plusieurs reprises. Le mecha léger ne pouvait pas encaisser durablement une telle puissance.
+
+Zack renonça à opposer ses moteurs à la force du souverain. Il fit reculer Atlas vers une zone dégagée et reprit la commande directe de ses propulseurs à distance, pour une courte manœuvre préparée.
+
+Varek dut s'écarter.
+
+Zack profita de ce répit pour lancer une série d'attaques à pied.
+
+Son premier coup fut dévié.
+
+Le deuxième aussi.
+
+Au troisième, Varek se retourna vers Atlas.
+
+Zack avait volontairement modifié le rythme de ses deux combattants. Le mecha n'attaquait que lorsque le souverain lui prêtait attention, tandis que Zack restait mobile et se contentait de fermer les autres issues.
+
+Varek tenta de s'éloigner en direction des soldats.
+
+L'Auxiliaire terrestre, qui avait transporté des cristaux jusqu'à Lyra, passa près de lui. Zack lui ordonna de se retirer aussitôt.
+
+La mage orienta ses deux canons vers l'ancienne porte.
+
+Une dernière pulsation traversa les remparts.
+
+Puis les inscriptions s'éteignirent.
+
+Le souverain sentit le réseau lui échapper.
+
+Il pouvait toujours combattre. Sa force propre ne dépendait pas des insignes.
+
+Mais il ne commandait plus les soldats de la cour comme il le souhaitait.
+
+Il rugit et lança une nouvelle attaque.
+
+Gareth arriva de la gauche.
+
+Zack fit surgir l'épée du gardien dans un espace libre, puis l'envoya vers Varek. Le souverain la dévia et bondit sur le côté.
+
+Le rappel magnétique ramena la lame vers Atlas.
+
+Lyra imprégna le tranchant de foudre lorsqu'il passa à portée de son premier canon.
+
+**Lame du tonnerre.**
+
+Atlas récupéra l'arme et la maintint à l'horizontale.
+
+Varek réussit à esquiver la première frappe. Il voulut utiliser la seconde ouverture pour rejoindre Zack.
+
+Gareth l'attendait.
+
+Le guerrier utilisa une impulsion courte, modifia sa garde et plaça le plat de sa lame devant le genou du souverain. Il se retira aussitôt, sans solliciter davantage son ancienne blessure.
+
+Varek perdit son appui.
+
+Il tomba.
+
+Atlas immobilisa son bras droit sous son épée.
+
+Zack se plaça devant lui, sa propre lame dirigée vers son torse.
+
+Varek tenta de renforcer une nouvelle fois sa peau.
+
+Les marques s'illuminèrent, puis s'interrompirent.
+
+Il essaya de nouveau.
+
+Rien.
+
+Le mana qui lui restait ne suffisait plus à maintenir ses transformations.
+
+— C'est terminé, dit Zack.
+
+Varek regarda les portes ouvertes de la forteresse.
+
+Les monstres continuaient à en sortir.
+
+Aucun ne se précipitait à son secours.
+
+***
+
+— Tu aurais pu nous tuer, dit le Roi des géants.
+
+Il se tenait devant Varek, désormais retenu par des entraves de mana que les mages d'Elara avaient installées.
+
+Le souverain releva la tête.
+
+— Et que feras-tu lorsque leurs armées reviendront prendre nos montagnes ?
+
+Le géant regarda la commandante.
+
+— Je leur demanderai des garanties.
+
+Varek eut un rire amer.
+
+— Des promesses ?
+
+— Nous avons déjà vécu selon les tiennes.
+
+Il se pencha.
+
+— Je ne veux plus avoir besoin de la permission de quelqu'un pour être fort.
+
+Varek détourna les yeux.
+
+Elara donna l'ordre d'éloigner le prisonnier.
+
+La victoire ne régla pas immédiatement le sort des territoires occupés. Plusieurs commandants refusèrent de se rendre. D'autres acceptèrent un cessez-le-feu lorsque leurs hommes comprirent que les châtiments de Varek avaient pris fin.
+
+Des représentants de Bracken vinrent rencontrer la commandante.
+
+La cité ne serait pas livrée au pillage. Les ouvriers retenus contre leur volonté seraient autorisés à partir. Les familles non humaines installées dans la vallée ne seraient pas expulsées par les défenseurs en représailles.
+
+Il faudrait ensuite négocier l'utilisation des mines, les routes et les terres.
+
+Personne ne prétendit que cela serait facile.
+
+Zack se tenait à l'écart lorsque le Roi des géants vint lui rendre son épée personnelle, tombée pendant l'affrontement.
+
+— J'ai encore beaucoup de choses à faire, dit le géant.
+
+— Moi aussi.
+
+— Je ne te promets pas que nous serons toujours d'accord.
+
+Zack reprit son arme.
+
+— Tant que tu ne cherches pas à me frapper à chaque fois qu'on se rencontre.
+
+Le géant sourit pour la première fois.
+
+Puis il retourna vers les siens.
+
+***
+
+Le dragon rouge s'abattit sur les ruines.
+
+Il avait arraché une partie du toit en cherchant à atteindre le Titan. La machine se tenait désormais au milieu d'une ancienne salle de transfert, entourée de conduits qu'elle avait récupérés et adaptés.
+
+Elle ne disposait pas d'assez d'énergie pour maintenir une liaison durable avec un organisme aussi puissant.
+
+Mais elle pouvait emprunter celle de l'installation pendant un court instant.
+
+Le dragon cracha ses flammes.
+
+Le Titan se protégea derrière une plaque épaisse. Le métal se déforma. Une articulation cessa de répondre.
+
+La machine abandonna sa protection et projeta ses structures dorsales vers la créature.
+
+Le dragon les repoussa d'un coup de queue.
+
+Le Titan se releva.
+
+Il se jeta cette fois directement contre son flanc, sans tenter de lui infliger un coup mortel.
+
+La créature le saisit entre ses griffes.
+
+Plusieurs pièces s'écrasèrent.
+
+Le noyau du Titan pulsa.
+
+Des filaments métalliques se prolongèrent hors de ses bras. Ils se fixèrent entre les écailles du dragon et tentèrent d'établir un contact avec ses circuits de mana.
+
+La réaction fut immédiate.
+
+Le dragon hurla.
+
+Une décharge traversa le Titan, détruisant plusieurs de ses conduits. Il retira une partie des filaments, réduisit l'intensité de la liaison et modifia la répartition des flux.
+
+La créature le plaqua au sol.
+
+Le Titan ouvrit son torse.
+
+Il abandonna progressivement les parties de son propre corps dont il n'avait plus besoin.
+
+Ses pièces se séparèrent, puis se fixèrent autour du dragon.
+
+Les premières plaques furent arrachées aussitôt.
+
+D'autres trouvèrent des points d'ancrage et demeurèrent en place.
+
+Le dragon réussit à s'envoler.
+
+Le Titan s'accrocha à son dos, entraînant avec lui les éléments de connexion encore actifs.
+
+Ils traversèrent l'ouverture du plafond.
+
+Dans le ciel, la créature tourna sur elle-même, tenta de se débarrasser du parasite et cracha ses flammes vers les falaises.
+
+La machine interrompit puis rétablit la liaison par impulsions successives.
+
+Elle ne cherchait plus à imposer son propre flux au dragon.
+
+Elle s'adaptait au sien.
+
+Peu à peu, les mouvements des structures métalliques commencèrent à suivre ceux des ailes.
+
+Le dragon heurta un sommet.
+
+Il chuta, retrouva son équilibre et s'éleva de nouveau.
+
+L'un de ses cris se transforma en un grondement métallique.
+
+La lumière de son mana parcourut les plaques qui venaient de s'assembler autour de sa poitrine.
+
+Pour la première fois, le noyau du Titan recevait davantage d'énergie qu'il n'en dépensait pour maintenir la liaison.
+
+Le dragon, lui, continuait de lutter.
+
+***
+
+À la forteresse, Zack venait de refermer le compartiment de maintenance d'Atlas lorsque l'Auxiliaire volant lui transmit un signal de la guilde.
+
+Il reconnut la voix de Maëra.
+
+— Les postes du mont Keld ont envoyé un rapport. Les anciennes balises se sont allumées les unes après les autres.
+
+Zack se redressa.
+
+— Qu'est-ce qu'ils ont vu ?
+
+— Le dragon rouge. Il descend vers la vallée.
+
+Elle marqua un silence.
+
+— Ils disent qu'il porte du métal sur le corps.
+
+Zack sentit son cœur accélérer.
+
+Il regarda Atlas.
+
+Puis les montagnes, dont les contours disparaissaient derrière les nuages.
+
+— Ce n'est pas possible.
+
+Il se souvint des gravures, des réceptacles et des expériences décrites dans le carnet de Silas.
+
+Le Titan n'avait jamais cessé de chercher une meilleure source d'énergie.
+
+Et il avait trouvé un organisme capable de la lui fournir.
+
+Gareth s'approcha.
+
+— Qu'est-ce qui se passe ?
+
+Zack rangea ses outils.
+
+— Il faut prévenir tous les villages du mont Keld.
+
+Lyra posa ses cristaux sur la table.
+
+Luna leva la tête.
+
+Au loin, au-dessus des montagnes, une lueur rouge traversa les nuages.
+
+Elle fut suivie d'un éclair argenté.
+
+Zack n'avait encore jamais vu ces deux lumières se mêler.
+
+Il aurait préféré ne jamais les voir.
