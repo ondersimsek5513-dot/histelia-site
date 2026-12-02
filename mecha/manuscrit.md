@@ -4230,11 +4230,7 @@ Une faible impulsion parcourut son corps.
 
 La machine bascula.
 
-Elle recommença.
-
-L'impulsion suivante fut plus stable.
-
-Dans le silence des galeries, elle répéta le mouvement.
+L'impulsion suivante fut plus stable. À chaque essai, la machine réduisait le déséquilibre de son corps amputé.
 
 ## Tome 1 — Chapitre 11 : Deux combattants, une seule volonté
 
