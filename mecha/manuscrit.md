@@ -2144,23 +2144,9 @@ Gareth observa le premier essai.
 
 Il retira les jambières. Le reste de la séance se déroula sans assistance : Gareth tenait à ce que Zack reste capable de combattre même si ses cristaux venaient à manquer.
 
-Zack lui demanda ensuite ce qui le fatiguait le plus durant les combats. Gareth lui montra son avant-bras droit. Après avoir retenu la hache du haut-orc, il avait éprouvé des difficultés à maintenir sa grande épée.
+Gareth vint lui montrer son avant-bras droit : depuis l'affrontement avec le haut-orc, il avait du mal à tenir sa grande épée. Ils fabriquèrent un renfort répartissant l'effort entre le poignet et le coude. La première pièce se tordit sous un coup de Gareth ; la seconde résista.
 
-Ils conçurent ensemble un renfort qui répartissait une partie de l'effort entre le poignet et le coude.
-
-Au premier essai, Gareth fendit une bûche. Le dispositif se déforma.
-
-— Tu aurais pu commencer doucement !
-
-— J'ai commencé doucement.
-
-Zack regarda la pièce tordue.
-
-Il allait devoir revoir ses calculs.
-
-Lyra, de son côté, lui expliqua qu'elle transportait des cristaux pour récupérer son mana entre les combats, mais qu'il lui fallait du temps pour les assimiler.
-
-Avec son aide, Zack fabriqua deux bracelets capables de lui transmettre lentement l'énergie de petits cristaux préparés à l'avance. Ils ne lui permettaient pas de lancer des sorts illimités. En revanche, elle pouvait reconstituer une partie de sa réserve pendant les déplacements sans s'arrêter pour manipuler chaque pierre.
+Lyra leur proposa d'utiliser les mêmes petits cristaux pour récupérer du mana pendant les déplacements. Elle prépara elle-même les enchantements de deux bracelets que Zack adapta à ses poignets. La transmission restait lente, mais elle n'aurait plus à manipuler chaque cristal lors des pauses. Elle tenait à ce que le système puisse être réglé sans l'aide du mécanicien.
 
 Luna reçut un petit bouclier pliant qu'elle pouvait déployer devant elle lorsque Milo s'éloignait. Zack lui apprit à l'utiliser avant même de lui montrer comment le ranger.
 
@@ -2978,7 +2964,7 @@ Zack observa de nouveau le Titan.
 
 — Alors elles combattaient seules ?
 
-Sous la botte de Milo, une dalle déplacée révéla une rainure lumineuse. Le mana circula le long d'un rail jusqu'aux supports du Titan. Un bourdonnement s'éleva sous leurs pieds.
+Sous le pied de Milo, une dalle déplacée révéla une rainure lumineuse. Le mana circula le long d'un rail jusqu'aux supports du Titan. Un bourdonnement s'éleva sous leurs pieds.
 
 Dans le torse de la machine, une lumière pâle apparut.
 
@@ -3240,25 +3226,11 @@ Personne ne se trouvait dans la salle pour les voir bouger.
 
 ## Tome 1 — Chapitre 9 : L'armée des monstres
 
-— Je peux lever combien de poids avec ça ?
-
-Gareth examinait les renforts métalliques qui entouraient ses épaules et descendaient le long de ses bras.
-
-— Moins que tu ne le penses, répondit Zack.
-
-— Tu dis toujours ça.
-
-— Et tu casses toujours quelque chose.
-
-Dans la cour de Borin, les essais de matériel se succédaient depuis près de trois semaines. Les composants récupérés dans les ruines avaient permis à Zack d'entreprendre des travaux qu'il n'aurait pas pu réaliser quelques mois plus tôt.
-
-L'armature de Gareth répartissait les efforts entre ses bras, ses épaules et son dos. Les articulations issues du Titan avaient été adaptées à sa taille. Le guerrier conservait sa liberté de mouvement et pouvait détacher les renforts s'ils devenaient encombrants.
-
-Il souleva une lourde caisse, puis la reposa.
+Dans la cour de Borin, trois semaines de travail avaient transformé les pièces récupérées dans les ruines en équipements utilisables. Gareth soulevait des caisses avec une armature reliant ses bras, ses épaules et son dos. Les articulations du Titan, réduites à sa taille, lui permettaient de détacher les renforts en cas de besoin.
 
 — On pourrait ajouter quelque chose pour les jambes.
 
-— On pourrait aussi attendre que tu aies testé ça en situation réelle.
+— Après un vrai combat, répondit Zack. Je veux savoir ce qui te gêne, pas seulement ce que tu arrives à soulever.
 
 À côté d'eux, Lyra examinait son nouveau bâton. Plusieurs conduits de mana provenant des ruines permettaient de canaliser son énergie vers différents cristaux. Elle pouvait passer plus rapidement d'un élément à un autre et réduire une partie des pertes liées à ses sorts.
 
@@ -3274,17 +3246,7 @@ Lyra obéit.
 
 Le bouclier de Luna avait reçu un enchantement de protection et une poignée adaptée à son bras. Milo disposait quant à lui de plusieurs plaques métalliques articulées, transportées sur un support à l'arrière d'Atlas. Lorsqu'il grandissait, il pouvait les fixer dans son enveloppe minérale. Elles ne changeaient pas de taille avec lui et devaient être retirées avant qu'il retrouve sa petite forme.
 
-Luna avait passé une matinée entière à lui apprendre à les placer.
-
-— Regarde, Zack !
-
-Milo, haut de trois mètres, prit une pose héroïque. Les plaques protégeaient ses épaules et une partie de son torse.
-
-— Pas mal du tout.
-
-Le golem tenta de reproduire un mouvement de Gareth, manqua de tomber et retrouva son équilibre au dernier moment.
-
-Luna applaudit quand même.
+Luna apprit à Milo à retirer ses plaques avant de retrouver sa petite taille. Il lui fallut une matinée pour comprendre qu'il devait d'abord libérer ses épaules. Une fois la manœuvre maîtrisée, il prit une pose héroïque, manqua de tomber et retrouva son équilibre au dernier moment.
 
 Zack avait également renforcé ses propres jambières et ajouté une assistance à ses coudes. Il pouvait désormais utiliser son renforcement physique sans craindre de déformer les supports au premier mouvement brusque.
 
@@ -3632,13 +3594,7 @@ Au loin, un nouveau cor retentit.
 
 Les monstres se replièrent progressivement vers la forêt. Certains abandonnèrent leur équipement, d'autres emportèrent leurs blessés. Ils ne se dispersèrent pas tous dans la panique.
 
-Gareth les observa.
-
-— Ils savent battre en retraite aussi.
-
-Dornheim avait tenu.
-
-Mais aucun d'eux ne croyait que cette guerre était terminée.
+Gareth les observa emporter leurs blessés. Il avait vu des troupes humaines abandonner les leurs lors de défaites moins graves. Dornheim avait tenu, mais l'armée du souverain s'éloignait en ordre ; elle reviendrait probablement.
 
 ***
 
@@ -4358,29 +4314,11 @@ Zack ramassa ses notes. Il lui faudrait un véritable dispositif de lancement.
 
 ***
 
-Gareth marchait étrangement.
+Les renforts de jambes de Gareth étaient enfin reliés à ceux de son dos. Lors du premier essai, le guerrier traversa presque toute la cour avant de s'arrêter à quelques centimètres du mur.
 
-Luna le regarda traverser l'atelier en tenant ses bras légèrement écartés.
+— Pas assez de frein, constata-t-il.
 
-— Tu ressembles à un canard.
-
-— Je m'habitue.
-
-Les renforts de ses jambes étaient reliés à ceux de son dos. Des articulations assistées accompagnaient ses genoux et ses chevilles. Zack avait prévu trois intensités, que Gareth pouvait modifier d'un geste de la main.
-
-Le guerrier essaya une accélération.
-
-Il traversa presque toute la cour avant de parvenir à s'arrêter.
-
-— Trop de puissance ? demanda Zack.
-
-Gareth contempla le mur à quelques centimètres de son nez.
-
-— Pas assez de frein.
-
-Ils travaillèrent sur ce problème ensemble. Gareth montra à Zack comment un combattant répartissait son poids avant une esquive ou une frappe. Le mécanicien ajusta les corrections de l'armature en conséquence.
-
-Quelques jours plus tard, le guerrier pouvait accélérer sur une courte distance, s'arrêter et repartir dans une autre direction.
+Luna, qui l'avait vu avancer les bras écartés, décréta qu'il ressemblait à un canard. Gareth ne lui accorda pas le moindre regard. Il montra plutôt à Zack comment répartir son poids avant une esquive. Après quelques jours de réglages, il pouvait accélérer sur une courte distance, freiner et changer d'appui.
 
 Il baptisa cette technique Pas fulgurant.
 
@@ -6341,9 +6279,7 @@ Il les baptisa simplement les Auxiliaires. Le volant relayait les ordres dans le
 
 Son véritable objectif était de les contrôler tout en utilisant Atlas.
 
-Pendant plusieurs jours, il échoua. Dès qu'il se concentrait sur l'une des machines, l'autre s'arrêtait. Lorsqu'il tentait de diriger les trois simultanément, les ordres se mélangeaient.
-
-Gareth, assis au bord de la cour, lui fit remarquer qu'il essayait encore de tout faire lui-même.
+Pendant plusieurs jours, ses ordres se mélangèrent. À chaque tentative, il devait interrompre une machine pour en reprendre une autre. Gareth, assis au bord de la cour, lui fit remarquer qu'il essayait encore de tout faire lui-même.
 
 — Donne-leur des tâches, pas des mouvements.
 
@@ -6369,15 +6305,9 @@ Gareth hocha la tête.
 
 ***
 
-La première fois que Zack affronta Gareth avec sa nouvelle armure personnelle, il perdit son épée au bout de dix secondes.
+Lorsque Elena autorisa Gareth à reprendre progressivement l'entraînement, il exigea que sa nouvelle armature intégrale puisse fonctionner sans mana, en mode passif. Les petites impulsions assistaient ses déplacements ; il ne voulait pas qu'une panne l'empêche de marcher.
 
-Elena avait enfin autorisé le guerrier à reprendre progressivement l'entraînement. Il portait une armature complète, dont les renforts descendaient le long de ses jambes et remontaient jusqu'à ses épaules. De petits dispositifs d'impulsion accompagnaient certains déplacements, sans jamais soulever complètement son corps.
-
-Gareth avait insisté pour que l'armure puisse fonctionner en mode passif. Si sa réserve de mana était épuisée, elle ne devait pas devenir une prison.
-
-Zack, lui, portait une protection légère autour du torse, des bras et des jambes. Il pouvait effectuer des accélérations courtes, absorber une partie des chocs et stabiliser ses appuis lorsqu'il utilisait son renforcement physique.
-
-Gareth lui rendit son épée.
+Dix secondes après le début du premier duel, Zack avait déjà perdu son épée. Sa propre armure légère, pourtant capable d'accélérations courtes et d'amortissement, ne lui avait servi à rien contre l'expérience de Gareth. Le guerrier ramassa l'arme et la lui rendit.
 
 — Tu regardes encore trop la mienne.
 
@@ -6431,23 +6361,11 @@ Elle avait remplacé les anciens supports de cristal par des chambres interchang
 
 Elle ne voulait plus simplement reproduire ses sorts habituels depuis deux positions différentes.
 
-Elle dirigea son premier module vers une cible de pierre.
+Après un tir de glace, Lyra plaça son second appareil près d'un mannequin situé à vingt pas d'elle. Une barrière s'éleva autour de lui tandis qu'elle maintenait le premier canon orienté vers sa cible.
 
-Une lance de glace jaillit.
+— Tu viens de protéger quelqu'un sans être à côté de lui, constata Zack.
 
-Le second se plaça derrière la cible et projeta un courant d'air qui dispersa les fragments.
-
-— Maintenant, imagine un adversaire qui attaque quelqu'un à vingt pas de moi.
-
-Elle orienta son bâton.
-
-Une barrière de glace se forma à proximité du premier module.
-
-Zack leva les yeux.
-
-— Tu viens de protéger quelqu'un sans être à côté de lui.
-
-— C'est l'idée.
+— C'est ce que je voulais faire comprendre à mon ancienne équipe.
 
 La barrière était moins résistante que celle qu'elle aurait produite directement. Elle devait rester attentive à la position de ses appareils et à leur alimentation.
 
@@ -6645,9 +6563,11 @@ Zack referma le carnet.
 
 Silas acquiesça.
 
-Ils ne redevinrent pas amis ce jour-là.
+Silas lui demanda s'il pouvait voir Milo.
 
-Mais l'explorateur commença à comprendre qu'il pouvait encore être utile sans posséder ce qu'il recherchait.
+— Pas aujourd'hui, répondit Zack. Demande à Luna quand elle sera prête.
+
+L'explorateur acquiesça. Il laissa ses copies à la guilde plutôt que de les remporter. Zack accepta de poursuivre leurs recherches, mais ne lui proposa pas de retourner à l'atelier.
 
 ***
 
@@ -6945,9 +6865,7 @@ Quelques instants plus tard, une partie des soldats tenta de contourner leur pos
 
 Les assaillants se retrouvèrent face à une ligne de défense qu'ils pensaient avoir évitée.
 
-Gareth n'avait pas besoin de porter chaque coup.
-
-Il commençait à comprendre qu'il pouvait gagner une bataille sans en être le combattant le plus fort.
+Depuis le poste d'observation, Gareth aperçut Riven repousser le dernier troll. Il eut le réflexe de saisir son épée, puis la laissa au fourreau : les défenseurs n'avaient pas besoin de lui à cet endroit.
 
 ***
 
@@ -7313,9 +7231,9 @@ Le dragon déploya ses ailes.
 
 ## Tome 1 — Chapitre 17 : La chute du souverain
 
-— Il s'appelle Varek.
+— Le nom que vos éclaireurs ont entendu est bien le sien. Varek.
 
-Le Roi des géants prononça ce nom devant la commandante Elara, dans un pavillon dressé à l'écart du campement.
+Le Roi des géants confirma son identité devant la commandante Elara, dans un pavillon dressé à l'écart du campement.
 
 Il avait accepté de s'y rendre sans escorte. Depuis qu'il avait arraché l'insigne de son épaule, les lignes de mana qui parcouraient ses bras avaient presque entièrement disparu.
 
@@ -7637,11 +7555,9 @@ Il cessa de poursuivre Zack.
 
 Il lança un regard vers la porte latérale.
 
-Zack déploya Atlas devant lui.
+Zack rappela Atlas à proximité, le rangea, puis le déploya devant Varek, entre le souverain et les fuyards.
 
 — Ils partent.
-
-Zack venait de ranger Atlas lorsqu'il avait reculé jusqu'à lui, et de le déployer entre Varek et les fuyards.
 
 Varek concentra son mana.
 
@@ -8065,9 +7981,7 @@ Atlas se réceptionna sur une pente et glissa plusieurs mètres.
 
 Au loin, les derniers chariots de Rochemont traversaient la rivière.
 
-Il avait réussi à éloigner la créature du village.
-
-Il ne lui restait presque plus de mana de vol. Zack coupa la propulsion et remplaça rapidement deux cristaux épuisés par ses réserves de secours ; il n'obtint que de quoi rejoindre le plateau.
+Les derniers chariots étaient hors de portée du dragon. Il ne lui restait presque plus de mana de vol. Zack coupa la propulsion et remplaça rapidement deux cristaux épuisés par ses réserves de secours ; il n'obtint que de quoi rejoindre le plateau.
 
 Le dragon, lui, remontait déjà vers le ciel.
 
@@ -8679,7 +8593,7 @@ Le guerrier contempla le plateau, les traces laissées par leur combat et les mo
 
 — Mais nous non plus.
 
-Lyra les rejoignit. Elle déposa son canon endommagé près du noyau.
+Lyra les rejoignit. Elle déposa près du noyau le canon qui avait survécu, désormais inutilisable sans révision.
 
 Luna s'installa entre eux, Milo sur ses genoux.
 
