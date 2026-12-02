@@ -66,6 +66,8 @@ Mais il n'avait pas les moyens de s'acheter un cockpit de cette qualité. Encore
 
 Alors il avait décidé d'en fabriquer une.
 
+Il avait tout de même gardé, dans le tiroir de son établi, une ancienne photographie du hangar : les mécaniciens de l'équipe de nuit, réunis autour d'une machine qu'ils venaient de remettre en service. Ils n'apparaissaient jamais sur les affiches des constructeurs. Zack aimait cette photographie davantage que celles des pilotes. C'était la preuve qu'il avait déjà participé à quelque chose de plus grand que son propre rêve.
+
 ***
 
 Son atelier occupait l'arrière d'un ancien entrepôt. Le loyer était bas, le toit fuyait au-dessus de l'établi et les prises électriques disjonctaient lorsque deux appareils puissants fonctionnaient en même temps.
@@ -390,7 +392,7 @@ Ce n'était ni un hologramme ni une machine.
 
 Zack leva les yeux vers les arbres.
 
-Pour la première fois, il se demanda s'il était encore sur sa planète.
+Pour la première fois, il se demanda s'il était encore sur sa planète. Il sortit machinalement son téléphone. Aucun réseau. La photographie de l'équipe de nuit, affichée dans sa galerie, lui parut soudain appartenir à un passé inaccessible. Il rangea l'appareil pour économiser sa batterie, puis se força à détourner les yeux du corps étendu devant lui.
 
 ***
 
@@ -418,7 +420,7 @@ Il immobilisa sa machine.
 
 — À l'aide !
 
-Il comprit les mots malgré un accent qu'il ne reconnaissait pas. Cette constatation aurait mérité réflexion si un deuxième cri, plus aigu, n'avait pas immédiatement suivi le premier.
+Il comprit les mots malgré un accent qu'il ne reconnaissait pas. Pourtant, en essayant de répéter mentalement les syllabes qu'il venait d'entendre, il n'y retrouva aucune langue familière. Un deuxième cri, plus aigu, l'empêcha de poursuivre sa réflexion.
 
 Zack écarta les branches devant lui.
 
@@ -479,6 +481,8 @@ La femme sursauta. L'homme lâcha presque sa hache.
 — Il parle !
 
 — Oui. Je parle.
+
+Une vibration presque imperceptible parcourut sa gorge. Bram sembla chercher un instant l'origine de la voix, puis fixa le cockpit.
 
 Zack comprit que la situation ne s'arrangerait pas tant qu'il resterait dans le cockpit. Il posa la massue au sol, coupa les moteurs principaux et ouvrit la trappe.
 
@@ -1080,7 +1084,7 @@ Il consulta son statut une dernière fois.
 
 Deux compétences.
 
-Il n'avait même pas encore passé une journée entière comme aventurier.
+Il n'avait même pas encore passé une journée entière comme aventurier. Nell lui expliquerait plus tard que la première manifestation d'une compétence était parfois rapide, surtout quand elle répondait à une aptitude déjà exercée. Sa maîtrise, en revanche, se gagnait sur la durée.
 
 Il pensa au mecha stationné devant la forge.
 
@@ -1208,7 +1212,7 @@ Les jours suivants, le village s'habitua au bruit de ses pas métalliques.
 
 Zack alterna les travaux de transport, les petites récoltes à pied et les contrats de chasse accessibles à son rang. Il évitait de sortir le mecha pour éliminer une seule créature lorsque le prix de l'énergie dépassait la récompense.
 
-Il s'entraînait aussi à manier son épée. Les premiers résultats étaient médiocres, mais le renforcement physique lui permettait désormais de mieux tenir son bouclier.
+Il s'entraînait aussi à manier son épée. Les premiers résultats étaient médiocres : après une séance trop longue, son poignet lui faisait mal. Avec une lame de ressort récupérée et l'aide de Doran, il bricola un support articulé pour répartir l'effort du bouclier sur son avant-bras. Il dut encore apprendre à s'en servir ; le métal n'améliorait ni ses réflexes ni son jugement.
 
 Un après-midi, deux aventuriers de passage acceptèrent de l'accompagner pour éliminer un groupe de sangliers à cornes qui ravageaient des cultures.
 
@@ -1332,7 +1336,7 @@ Une petite fille surgit derrière une colonne, essoufflée.
 
 Le géant ne l'écoutait pas. Il venait de découvrir la massue de Zack et semblait particulièrement contrarié de ne pas en posséder une.
 
-Il ramassa un stalagmite brisé.
+Il ramassa une stalagmite brisée.
 
 Zack inclina la tête de son mecha.
 
@@ -1450,7 +1454,7 @@ Elle lui tendit aussitôt la main.
 
 Milo tendit son minuscule poing. Zack le heurta doucement du sien.
 
-Nell accepta d'enregistrer leur groupe, à condition que Zack accompagne Luna dans les secteurs où les monstres représentaient un danger. La patronne de l'auberge, soulagée de savoir que la petite ne partirait plus seule, approuva l'arrangement.
+Nell accepta d'enregistrer leur groupe, à condition que Zack accompagne Luna dans les secteurs où les monstres représentaient un danger. Elle limita d'abord ses contrats aux zones autorisées et exigea que la fillette dispose toujours d'une voie de repli. La patronne de l'auberge, soulagée de savoir que la petite ne partirait plus seule, approuva l'arrangement.
 
 Le soir, Zack invita ses deux nouveaux compagnons à dîner chez Bram et Mira. Luna raconta leur combat en faisant de grands gestes.
 
@@ -1606,7 +1610,7 @@ Une notification apparut devant Luna.
 
 **Milo — Croissance minérale renforcée. Projection lithique acquise.**
 
-Elle embrassa le sommet de sa tête.
+Luna referma la fenêtre de statut sans la lire une seconde fois. Elle s'assit près des dépouilles et attendit que Milo vienne de lui-même se blottir contre elle. Le petit golem ne manifesta aucune joie devant sa nouvelle puissance. Il resta tourné vers les deux silhouettes jusqu'à ce que Luna lui murmure :
 
 — Ils seraient fiers de toi.
 
@@ -1862,6 +1866,8 @@ Elle s'appelait Lyra. Elle maîtrisait le feu, la glace et surtout la foudre. Sa
 
 — Après, normalement, quelqu'un m'empêche de mourir.
 
+Elle détourna les yeux. Dans les écoles de magie qu'elle avait fréquentées, on lui avait surtout appris à reproduire des sorts éprouvés. Son ancien groupe ne voulait pas financer ses expériences. Elle rêvait de concevoir ses propres enchantements, mais savait qu'un échec de plus pourrait lui fermer l'accès aux ateliers de Valcrest.
+
 — C'est donc un problème d'autonomie.
 
 Lyra le regarda, intriguée.
@@ -1942,9 +1948,7 @@ Zack serra sa massue.
 
 — Je connais déjà les gens de ta famille.
 
-Le haut-orc chargea.
-
-Le premier coup fracassa son bouclier lithique.
+Le haut-orc leva sa hache comme pour charger, puis s'immobilisa. Deux de ses soldats lancèrent leurs javelines depuis les côtés. Zack orienta son bouclier lithique vers eux ; le chef profita du mouvement pour se rapprocher et frapper par-dessous. La protection de roche se disloqua.
 
 Zack projeta les fragments restants. L'orc les traversa en protégeant son visage d'un bras, puis abattit sa hache contre le genou du mecha.
 
@@ -2124,7 +2128,7 @@ Zack approuva.
 
 Avant de repartir, il avait plusieurs problèmes à régler.
 
-Depuis sa première mission à pied, il avait commencé à assembler de petits dispositifs d'assistance avec les pièces qu'il gardait dans ses caisses. Son premier renfort de poignet, bricolé chez Doran, n'avait servi qu'à soutenir son bouclier. Après sa chute face au haut-orc, il était convaincu qu'il lui fallait davantage.
+Le renfort de poignet bricolé chez Doran n'avait servi qu'à soutenir son bouclier. La chute face au haut-orc lui avait rappelé ses limites : il devait pouvoir rejoindre ses compagnons sans Atlas.
 
 Pendant les jours consacrés à la réparation du mecha, il aménagea deux gantelets et des jambières articulées, alimentés par de petits cristaux. Ils ne formaient pas une armure et ne remplaçaient pas son renforcement physique. Ils l'aidaient surtout à encaisser des efforts et à se déplacer avec son équipement.
 
@@ -2137,6 +2141,8 @@ Gareth observa le premier essai.
 — Mais tu poses toujours mal tes pieds.
 
 — Ça, malheureusement, je ne peux pas le réparer avec un tournevis.
+
+Il retira les jambières. Le reste de la séance se déroula sans assistance : Gareth tenait à ce que Zack reste capable de combattre même si ses cristaux venaient à manquer.
 
 Zack lui demanda ensuite ce qui le fatiguait le plus durant les combats. Gareth lui montra son avant-bras droit. Après avoir retenu la hache du haut-orc, il avait éprouvé des difficultés à maintenir sa grande épée.
 
@@ -2630,7 +2636,7 @@ Au loin, les derniers chariots franchissaient le pont.
 
 Cela lui suffisait pour aujourd'hui.
 
-Ils consacrèrent le reste de l'après-midi à chercher les habitants isolés et à maîtriser les incendies. Avec l'aide de Milo, Atlas souleva les poutres les plus lourdes malgré sa réserve presque vide. Lyra récupéra un peu de mana grâce à ses bracelets et utilisa sa glace pour refroidir les décombres dangereux.
+Ils consacrèrent le reste de l'après-midi à chercher les habitants isolés et à maîtriser les incendies. Avec l'aide de Milo, Atlas, après une recharge partielle fournie par la guilde, souleva les poutres les plus lourdes à vitesse réduite. Lyra récupéra un peu de mana grâce à ses bracelets et utilisa sa glace pour refroidir les décombres dangereux.
 
 Riven remit l'enfant à sa mère.
 
@@ -2672,7 +2678,9 @@ Zack préféra ne pas répondre.
 
 Avant de commencer les travaux, il souhaitait également comprendre ce que le dragon faisait dans la vallée. Les documents de la guilde indiquaient que les grandes créatures de cette espèce évitaient généralement les villages, sauf lorsqu'elles étaient affamées, blessées ou dérangées dans leur territoire.
 
-À la bibliothèque, il rencontra un homme qui consultait les mêmes cartes.
+Un berger interrogé par la guilde avait signalé des éboulements dans les hautes vallées peu avant les attaques. Plusieurs troupeaux sauvages avaient quitté leurs pâturages habituels. Le lien avec le dragon restait à établir.
+
+À la bibliothèque, Zack rencontra un homme qui consultait les mêmes cartes.
 
 Il portait un manteau de voyage couvert de poussière et plusieurs sacoches remplies de carnets. Il se présenta sous le nom de Silas, explorateur spécialisé dans les civilisations anciennes.
 
@@ -2970,7 +2978,7 @@ Zack observa de nouveau le Titan.
 
 — Alors elles combattaient seules ?
 
-Un bourdonnement s'éleva sous leurs pieds.
+Sous la botte de Milo, une dalle déplacée révéla une rainure lumineuse. Le mana circula le long d'un rail jusqu'aux supports du Titan. Un bourdonnement s'éleva sous leurs pieds.
 
 Dans le torse de la machine, une lumière pâle apparut.
 
@@ -3180,7 +3188,7 @@ Dans la salle qui suivait, plusieurs machines avaient été entassées les unes 
 
 Silas passa devant elles sans s'arrêter.
 
-Il connaissait déjà cet endroit.
+Il connaissait déjà cet endroit. La machine qu'il recherchait n'était pas celle que les aventuriers avaient neutralisée dans la salle circulaire. Ce second Titan avait été mis à l'écart, avec les vestiges des modèles dont les inscriptions mentionnaient une faculté de reconstruction autonome.
 
 Au fond reposait un torse métallique presque entièrement ouvert. Il ne subsistait de ses membres qu'un bras incomplet et une partie de la hanche.
 
@@ -3436,7 +3444,7 @@ Le minotaure eut un rire bref.
 
 Il désigna les assaillants.
 
-— Il nous a donné la force de le prendre.
+— Il nous a donné la force de le prendre. Quand nos petits mouraient de faim dans les ravins, Varek nous a ouvert ses réserves. Quand les chasseurs sont revenus, il nous a appris à leur résister.
 
 Zack sentit un malaise. Il ne s'attendait pas à entendre un monstre parler ainsi.
 
@@ -3670,7 +3678,7 @@ Zack resta lui-même quelques secondes sans réagir.
 
 — Enfin !
 
-Il s'éloigna de plusieurs pas, vérifia l'espace disponible et ressortit Atlas. Le géant métallique apparut devant eux, debout, exactement dans l'état où il l'avait rangé.
+Il s'éloigna de plusieurs pas, vérifia l'espace disponible et ressortit Atlas. L'épée du gardien, qu'il avait auparavant dû transporter sur la machine, entrait désormais elle aussi séparément dans son inventaire. Il vérifia qu'il pouvait la ranger sans toucher aux autres modules. Le géant métallique apparut devant eux, debout, exactement dans l'état où il l'avait rangé.
 
 Il recommença.
 
@@ -4096,7 +4104,7 @@ La foudre la rejoignit.
 
 L'arc lumineux pénétra dans l'ouverture du bras du Titan. La décharge remonta le long de ses conduits et sa main s'ouvrit.
 
-Le module d'Atlas tomba parmi les rochers.
+Le module d'Atlas tomba parmi les rochers. En reculant, le Titan en arracha deux petits éléments de correction et les enferma dans une cavité de son torse ; l'enveloppe principale resta au sol.
 
 Milo surgit sur le côté. Son bras droit grossit jusqu'à devenir presque aussi large que le torse de la machine.
 
@@ -4422,7 +4430,7 @@ La mission qui les conduisit dans la forêt de Sombrefeuille ne devait initialem
 
 Trois équipes d'aventuriers avaient signalé une activité anormale près d'un ancien sanctuaire. Deux d'entre elles avaient cessé de transmettre leurs rapports.
 
-La guilde chargea Gareth et ses compagnons de retrouver les disparus.
+La guilde chargea leur groupe de retrouver les disparus.
 
 La forêt était si dense qu'Atlas ne pouvait progresser qu'en détruisant les arbres sur son passage. Zack le conserva donc dans son inventaire.
 
@@ -4678,11 +4686,23 @@ Zack pensa au général minotaure.
 
 Il leur avait parlé d'un souverain capable d'offrir aux monstres la force de dépasser leurs limites.
 
-À Dornheim, ces paroles lui avaient paru être une menace.
+À Dornheim, ces paroles lui avaient paru être une menace. À présent, cette créature transformée lui rappelait les inscriptions des Titans : un même principe pouvait servir à protéger une vie ou à la soumettre.
 
 Il avait désormais devant lui les conséquences possibles de cette promesse.
 
-Ils ramenèrent les blessés à Valcrest, où la guilde transmit le rapport aux autres cités.
+Sur le chemin du retour, ils retrouvèrent les plaques de deux aventuriers morts près du sanctuaire. Les autres disparus avaient fui vers un relais forestier ; la guilde confirma leur arrivée le lendemain. Les quatre blessés furent ramenés à Valcrest et le rapport transmis aux autres cités.
+
+***
+
+Dans une cité minière occupée, un jeune homme-lézard aux écailles pâles peinait à tenir debout. Varek s'agenouilla près de lui et lui transmit du mana. Le jeune homme reprit son souffle ; son père voulut remercier le souverain.
+
+— Garde tes forces pour lui, répondit Varek.
+
+Un officier s'approcha et lui annonça que des ouvriers souhaitaient quitter les mines. Varek se releva.
+
+— Les familles qui nous ont suivis ont besoin de ces ressources. Fermez la route jusqu'à ce que les quotas soient remplis.
+
+L'officier hésita. Varek posa deux doigts sur l'insigne qu'il portait à l'épaule. L'homme baissa les yeux et partit transmettre l'ordre.
 
 ***
 
@@ -4975,7 +4995,7 @@ Zack le suivit du regard jusqu'à ce qu'il disparaisse.
 
 Le guerrier acquiesça sans commentaire.
 
-Maëra nota la direction de la créature sur sa carte.
+Maëra nota la direction de la créature sur sa carte. Les anciennes cavités du versant sud étaient obstruées par des éboulis ; les traces de gibier se concentraient désormais plus bas dans la vallée. Le déplacement des terrains de chasse du dragon pouvait expliquer une partie des incursions.
 
 Le dragon avait changé ses habitudes. Rien ne garantissait qu'il ne reviendrait pas, mais les indices recueillis leur permettaient de proposer un passage plus éloigné de ses terrains de chasse.
 
@@ -5263,7 +5283,7 @@ Le géant mesurait près de dix mètres. Son corps massif était couvert d'un ma
 
 Le géant posa les yeux sur Alden.
 
-— Cette cité était abandonnée lorsque les miens sont arrivés. Nous avons remis les mines en activité. Nous nourrissons ceux qui travaillent ici.
+— Les propriétaires des mines avaient abandonné cette cité lorsque les miens sont arrivés. Les familles qui y vivaient encore n'avaient plus de travail ni de protection. Nous avons remis les mines en activité. Nous nourrissons ceux qui travaillent ici.
 
 — Et ceux qui souhaitent partir ?
 
@@ -5583,7 +5603,7 @@ Luna essayait d'apprendre à Milo à servir de l'eau sans briser les gobelets.
 
 Au nord du mont Keld, une porte de pierre s'ouvrit sous la pression d'une main métallique.
 
-Le Titan évolutif pénétra dans une salle dont les murs portaient encore les traces d'anciens enchantements.
+Le Titan évolutif pénétra dans une salle dont les murs portaient encore les traces d'anciens enchantements. À l'extérieur, les machines de prospection qu'il avait dépouillées gisaient près d'un puits. Leur disparition avait condamné plusieurs exploitations à interrompre le travail.
 
 Il avait remplacé le bras abandonné dans la carrière. Le nouveau membre était plus mince, mais ses articulations lui permettaient des mouvements plus précis.
 
@@ -5697,9 +5717,7 @@ Zack regarda une autre illustration.
 
 Cette fois, une silhouette humaine se tenait au centre du dessin. Les lignes qui traversaient son corps rejoignaient une machine de grande taille.
 
-Il sentit le noyau d'Atlas réagir dans son inventaire.
-
-La sensation le traversa comme un frisson.
+Il sentit une pulsation dans la poitrine, semblable à celle qui avait accompagné son transfert. Atlas se trouvait pourtant dans son inventaire : il ne pouvait pas en commander les circuits depuis cet espace. Cette résonance semblait liée aux inscriptions et à la liaison particulière du noyau avec son corps.
 
 Il fit apparaître le fragment argenté de la mine.
 
@@ -5895,7 +5913,7 @@ La carcasse saisit l'arme à deux mains et refusa de la lâcher.
 
 Une seconde machine s'approcha par son flanc.
 
-Atlas bondit, pivota et repoussa celle-ci contre un pilier. Zack interrompit le rappel, rangea son épée à distance dès qu'elle fut suffisamment proche et la redéploya dans sa main.
+Atlas bondit, pivota et repoussa celle-ci contre un pilier. Zack interrompit le rappel. Il repoussa la carcasse armée contre les rails et força ses doigts à lâcher la poignée. Dès que la lame fut libre et à portée de sa main mécanique, il la rangea, puis la fit réapparaître dans cette même main. Il ne pouvait pas escamoter une arme encore tenue par un adversaire.
 
 Il utilisa ensuite Faille tranchante.
 
@@ -6301,7 +6319,7 @@ La protection supplémentaire augmentait son poids. Les propulseurs devaient fou
 
 Ils étudièrent deux configurations.
 
-La première conservait des plaques légères et des propulseurs plus performants, avec des stabilisateurs permettant de modifier rapidement la direction d'Atlas. Elle privilégiait la vitesse et l'autonomie aérienne.
+La première conservait des plaques légères et des propulseurs plus performants, avec des stabilisateurs permettant de modifier rapidement la direction d'Atlas. Elle privilégiait la vitesse. Avec les nouvelles réserves et les corrections apprises dans les montagnes, Zack pouvait tenir plusieurs minutes en vol économique ; en combat, cette durée diminuait fortement. Les cristaux de rechange permettraient de repartir après un arrêt au sol, pas de recharger à volonté en plein vol.
 
 La seconde associait un blindage renforcé, des supports d'articulation plus résistants et un large bouclier métallique que l'aspiration lithique pouvait compléter. Atlas pourrait encaisser des efforts considérables, mais ses propulseurs ne lui permettraient plus de voler durablement.
 
@@ -6319,7 +6337,7 @@ La première, haute d'une quarantaine de centimètres, marchait sur quatre patte
 
 La seconde possédait un petit dispositif de sustentation, inspiré des modules de Lyra. Elle pouvait servir de relais de communication et déplacer des objets légers.
 
-Il les baptisa simplement les Auxiliaires.
+Il les baptisa simplement les Auxiliaires. Le volant relayait les ordres dans le champ de vision de Zack ; il ne prolongeait ni la portée de son inventaire ni celle du rappel magnétique. Pour les communications entre cités, il devait se raccorder aux postes de transmission de la guilde.
 
 Son véritable objectif était de les contrôler tout en utilisant Atlas.
 
@@ -6525,7 +6543,7 @@ Gareth avait disposé plusieurs cibles mobiles dans la carrière. Il avait deman
 
 Le but était de traverser le terrain en protégeant trois mannequins.
 
-Zack commença dans Atlas, puis quitta son cockpit et déploya sa machine sous le contrôle de Sentinelle. Il rejoignit Gareth à pied.
+Zack commença dans Atlas, puis quitta son cockpit, rangea la machine et la redéploya sous le contrôle de Sentinelle. Il rejoignit Gareth à pied.
 
 Lyra plaça ses deux canons élémentaires de part et d'autre du parcours.
 
@@ -7047,9 +7065,9 @@ Le géant attendait la riposte de son épée.
 
 Il reçut une projection lithique en pleine poitrine.
 
-Les pierres ne lui firent presque aucun mal. Elles lui firent néanmoins perdre le contact visuel avec Atlas.
+Les pierres ne lui firent presque aucun mal. Elles lui firent néanmoins perdre le contact visuel avec Atlas. Zack immobilisa sa machine derrière le nuage, descendit du cockpit par la trappe arrière et posa sa main contre le pied métallique. L'inventaire absorba Atlas vide.
 
-Lorsqu'il écarta la poussière, la machine avait disparu.
+Lorsque le géant écarta la poussière, la machine avait disparu.
 
 Zack se tenait devant lui, dans son armure personnelle.
 
@@ -7111,7 +7129,7 @@ Gareth, revenu près de lui avec Riven, comprit ce qu'il cherchait à faire.
 
 — Je vais t'ouvrir un passage.
 
-Il lança une lame de mana vers le sol devant le lieutenant. Zack déploya Atlas derrière le géant, dans une zone libre.
+Il lança une lame de mana vers le sol devant le lieutenant. Zack rapprocha Atlas, le rangea dès qu'il fut à portée, puis le déploya derrière le géant, dans une zone libre.
 
 **Double sentence.**
 
@@ -7155,7 +7173,9 @@ Une partie de ses soldats s'était retrouvée isolée par l'arrivée des renfort
 
 Zack acquiesça.
 
-— Tous ceux qui déposeront leurs armes pourront repartir avec vous.
+— Tous ceux qui déposeront leurs armes pourront repartir avec vous, si Elara confirme l'accord.
+
+La commandante, prévenue par Riven, fit transmettre son approbation aux défenseurs.
 
 Le géant transmit l'ordre.
 
@@ -7225,7 +7245,7 @@ Le lendemain, les défenseurs avancèrent jusqu'aux hauteurs.
 
 Les forces du souverain avaient perdu plusieurs positions. Les convois humains circulaient de nouveau sur les routes occidentales. À Dornheim, les troupes d'Elara avaient repoussé les premiers assauts.
 
-Mais la forteresse de Bracken demeurait entre leurs mains.
+Mais la forteresse de Bracken demeurait aux mains des forces du souverain.
 
 Zack aperçut la silhouette du souverain depuis un promontoire.
 
@@ -7471,11 +7491,11 @@ Une pulsation traversa les remparts. Plusieurs soldats tombèrent à genoux.
 
 Lyra sentit les cristaux de son bâton vibrer.
 
-— Zack, il utilise les plaques comme relais. Il peut atteindre tous ceux qui portent ces insignes.
+— Zack, il utilise les plaques comme relais. Il peut atteindre tous ceux qui portent ces insignes tant qu'ils restent reliés au réseau. La marque de l'hydre, elle, était inscrite dans sa chair : son évolution devait être durable, sans la même dépendance à un relais amovible.
 
 Le souverain se tourna vers les aventuriers.
 
-— Vous vouliez que mon peuple redevienne faible.
+— Vous vouliez que mon peuple redevienne faible. Je les ai vus mourir avant de leur offrir cette force. Je ne les laisserai pas renoncer à leur seule protection.
 
 Les marques de ses bras s'intensifièrent.
 
@@ -7535,13 +7555,13 @@ Zack n'eut pas le temps de répondre.
 
 Varek se trouvait déjà entre lui et Atlas.
 
-Le mécanicien déclencha Éclipse après avoir rapproché sa machine. Elle disparut, puis réapparut sur le côté du souverain, dans un espace dégagé.
+Le mécanicien rapprocha sa machine jusqu'à pouvoir la ranger. Elle disparut, puis réapparut sur le côté du souverain, dans un espace dégagé.
 
 Varek anticipa le mouvement et se baissa.
 
 Atlas ne frappa pas.
 
-Zack lança son épée depuis l'inventaire spatial en direction d'un support métallique, derrière Varek. La lame ricocha sur la surface et tomba à quelques pas de lui.
+Zack lança la grande épée du gardien depuis l'inventaire spatial en direction d'un support métallique, derrière Varek. Sa lame personnelle resta dans son fourreau. La lame ricocha sur la surface et tomba à quelques pas de lui.
 
 Le rappel magnétique l'obligea à se déporter une seconde fois.
 
@@ -7621,6 +7641,8 @@ Zack déploya Atlas devant lui.
 
 — Ils partent.
 
+Zack venait de ranger Atlas lorsqu'il avait reculé jusqu'à lui, et de le déployer entre Varek et les fuyards.
+
 Varek concentra son mana.
 
 Ses marques s'étendirent jusqu'à son cou. Son corps se couvrit de protections irrégulières et ses mouvements devinrent plus rapides encore.
@@ -7653,7 +7675,7 @@ Puis les inscriptions s'éteignirent.
 
 Le souverain sentit le réseau lui échapper.
 
-Il pouvait toujours combattre. Sa force propre ne dépendait pas des insignes.
+Il pouvait toujours combattre. Sa force propre ne dépendait pas des insignes, et les relais d'autres régions n'avaient pas été détruits. Mais ceux de cette forteresse étaient hors service.
 
 Mais il ne commandait plus les soldats de la cour comme il le souhaitait.
 
@@ -7835,7 +7857,7 @@ Le dragon, lui, continuait de lutter.
 
 ***
 
-À la forteresse, Zack venait de refermer le compartiment de maintenance d'Atlas lorsque l'Auxiliaire volant lui transmit un signal de la guilde.
+À la forteresse, Zack venait de refermer le compartiment de maintenance d'Atlas lorsque l'Auxiliaire volant, relié au poste de transmission qu'Elara avait fait installer, lui transmit un message de la guilde.
 
 Il reconnut la voix de Maëra.
 
@@ -8045,7 +8067,7 @@ Au loin, les derniers chariots de Rochemont traversaient la rivière.
 
 Il avait réussi à éloigner la créature du village.
 
-Il ne lui restait presque plus de mana de vol.
+Il ne lui restait presque plus de mana de vol. Zack coupa la propulsion et remplaça rapidement deux cristaux épuisés par ses réserves de secours ; il n'obtint que de quoi rejoindre le plateau.
 
 Le dragon, lui, remontait déjà vers le ciel.
 
@@ -8121,7 +8143,7 @@ Le souffle de feu s'écrasa contre lui.
 
 Luna hurla son nom.
 
-À travers la fumée, Atlas avança, son large bouclier dressé.
+Pendant que Milo le couvrait, Zack remonta dans le cockpit. À travers la fumée, Atlas avança, son large bouclier dressé.
 
 Milo se retira derrière lui.
 
@@ -8331,13 +8353,13 @@ Borin aurait probablement été furieux en découvrant ce que Zack fit d'Atlas.
 
 Il retira les éléments lourds restés utilisables, les rangea et préleva plusieurs supports destinés à sa configuration aérienne. Il n'avait plus les moyens de rendre à sa machine toutes ses fonctions.
 
-Il lui fallait conserver une main, une épée, des propulseurs et suffisamment de structure pour supporter une dernière manœuvre.
+Il lui fallait conserver deux mains fonctionnelles, des propulseurs et suffisamment de structure pour supporter une dernière manœuvre. Il rangea séparément l'épée du gardien. Atlas partirait sans elle : elle ne lui serait remise qu'au dernier moment, depuis une position où le rappel pourrait l'atteindre.
 
 L'assemblage mécanique assisté lui permit de verrouiller les modules préparés sur les attaches encore intactes.
 
 L'Auxiliaire terrestre transporta les pièces tandis que Gareth et Lyra surveillaient le ciel.
 
-Zack conserva une partie du blindage autour du noyau, mais abandonna plusieurs protections du cockpit.
+Zack conserva une partie du blindage autour du noyau, mais abandonna plusieurs protections du cockpit. Il récupéra les cristaux de propulsion encore intacts et les compléta avec les derniers cristaux apportés par l'Auxiliaire. La réserve ne permettrait qu'une poussée de quelques secondes. Il fallut plusieurs minutes pour vérifier les supports, puis attendre que le dragon repasse assez près du plateau.
 
 — Tu ne comptes pas monter dedans ? demanda Gareth.
 
@@ -8379,7 +8401,7 @@ Il restait à les accomplir ensemble.
 
 ***
 
-Zack attira le dragon en réactivant brièvement l'une des bornes du plateau avec une impulsion de mana.
+Zack déconnecta une borne de son conduit souterrain. Il l'alimenta brièvement avec son propre mana : elle émettait désormais un signal local, incapable de rouvrir le réseau. Il espérait que le Titan confondrait cette pulsation avec celle d'un relais encore actif.
 
 La réaction fut immédiate.
 
@@ -8387,15 +8409,13 @@ La créature vira au-dessus de la vallée.
 
 Lyra se plaça derrière les vestiges d'une colonne. Gareth attendait au pied d'une rampe de pierre qui dominait la dalle centrale.
 
-Milo s'était installé à l'autre extrémité du plateau.
+Milo s'était installé près des deux piliers, sur une aire dégagée sous la trajectoire prévue. Zack avait choisi cette position pour que le point de lancement, le dragon en approche basse et le chemin de retour de l'épée restent à portée de ses appareils.
 
 Luna surveillait ses mouvements.
 
 Atlas demeurait dans l'inventaire de Zack.
 
-Le dragon descendit.
-
-Son souffle balaya la surface de la plateforme.
+Le dragon descendit jusqu'à quelques mètres au-dessus de la plateforme, ses prolongements métalliques déjà tendus vers la borne. Son souffle balaya la pierre. Une aile frôla les vestiges d'une colonne.
 
 Zack courut vers l'ouverture située entre deux anciens piliers. Son armure personnelle lui permit de franchir les débris sans ralentir.
 
@@ -8467,9 +8487,7 @@ La décharge du Titan partit vers le ciel.
 
 Atlas arriva à sa hauteur.
 
-Zack aurait pu lui faire abattre immédiatement son épée.
-
-Il attendit.
+Atlas tendit sa main libre vers le cou de la créature, sans arme. Zack attendit que le dragon expose les connexions plutôt que de l'obliger à lutter contre deux machines à la fois.
 
 Le dragon tenta de se débarrasser du parasite en projetant sa tête vers l'arrière.
 
@@ -8481,7 +8499,7 @@ Le noyau argenté apparut.
 
 Zack ouvrit sa main.
 
-L'épée du gardien, qu'il avait stockée avant le lancement, surgit dans l'espace libre près de lui. Son dispositif propulsif lui donna une impulsion vers la trajectoire d'Atlas.
+L'épée du gardien, stockée avant le lancement, surgit dans l'espace libre devant Zack. Son dispositif propulsif lui donna une courte impulsion oblique. Atlas, lancé à faible hauteur au-dessus de lui, se trouvait encore dans la portée du rappel ; au-delà, la lame serait retombée.
 
 **Faille tranchante.**
 
@@ -8505,7 +8523,7 @@ Atlas saisit une plaque métallique de sa main libre.
 
 Il tira.
 
-Le dragon, sentant l'emprise se relâcher, battit de l'aile.
+Le dragon, sentant l'emprise se relâcher, cessa de chercher à s'éloigner d'Atlas. Il abaissa brusquement sa tête et tordit son cou à l'opposé du parasite, offrant au mecha l'ouverture qu'aucune machine n'aurait pu créer seule.
 
 Les connexions se rompirent les unes après les autres.
 
@@ -8555,7 +8573,7 @@ Luna se précipita vers lui.
 
 — Zack !
 
-Il vit Milo, redevenu petit, appuyé contre les jambes de la fillette.
+Il vit Milo, redevenu petit après avoir libéré les derniers segments de son armature, appuyé contre les jambes de la fillette.
 
 Lyra se tenait près de son canon, éteint.
 
@@ -8771,7 +8789,7 @@ Ils lui répondirent le lendemain.
 
 Plus tard, Gareth rapporta une nouvelle de la guilde. Des éclaireurs avaient aperçu le dragon rouge à plusieurs reprises au nord du mont Keld. Il volait encore difficilement, mais ses blessures semblaient cicatriser. Il avait repris ses habitudes de chasse dans les montagnes.
 
-Les postes de surveillance demeuraient en place. Personne n'avait reçu l'ordre de le poursuivre.
+Les postes de surveillance demeuraient en place. Les géomètres avaient confirmé que les éboulements avaient réduit son territoire de chasse avant la première attaque. Le rétablissement des passages empruntés par le gibier et la surveillance des villages rendraient les nouvelles incursions moins probables. Personne n'avait reçu l'ordre de le poursuivre.
 
 Quant aux fragments du noyau du Titan, ils avaient été confiés à différents dépôts sécurisés, séparés de tout réseau de mana. Aucun n'avait manifesté de signe d'activité depuis le combat.
 
@@ -8835,7 +8853,7 @@ Personne ne savait combien de temps l'un de ces objets avait pu passer dans le m
 
 Il avait peut-être été découvert longtemps avant de finir dans le dépôt de récupération. Il avait pu passer entre les mains de plusieurs personnes sans que personne comprenne sa véritable nature.
 
-Mais il conservait une instruction de retour.
+Mais il conservait une instruction de retour et, lors de son activation dans l'atelier de Zack, il avait enregistré les coordonnées de départ. C'était cette empreinte que Maëra tentait maintenant de retrouver dans les lignes endommagées.
 
 — Lorsque tu l'as alimenté, expliqua Silas, tu as réveillé une fonction qui attendait depuis très longtemps. Il a reconnu la liaison avec ton corps, identifié la machine à laquelle tu l'avais connecté et ramené l'ensemble vers une ancienne zone de réception.
 
@@ -8869,7 +8887,7 @@ Ils ne comprirent pas les paroles.
 
 Lorsque Zack répéta la même phrase à voix haute, ils comprirent ce qu'il voulait dire.
 
-— Ton mana transmet aussi une partie du sens, conclut Lyra. Ça n'explique pas encore tous les détails. Mais ça explique pourquoi tu pouvais parler avec nous sans avoir appris notre langue.
+— Ton mana transmet aussi une partie du sens, conclut Lyra. Même quand ta voix passe par le haut-parleur d'Atlas, tu restes présent à proximité. Un enregistrement diffusé sans toi ne produit pas cette liaison. Ça n'explique pas encore tous les détails, mais ça explique pourquoi tu pouvais parler avec nous sans avoir appris notre langue.
 
 Zack repensa à Bram, à Mira, à Nell, à Doran.
 
@@ -8889,7 +8907,7 @@ Tout ce qu'il avait construit après l'avoir franchie lui appartenait.
 
 ***
 
-Il fallut encore deux mois de recherches avant que les trois chercheurs acceptent de procéder à un essai de transfert.
+Il fallut encore deux mois de recherches avant que les chercheurs acceptent de procéder à un essai de transfert. La synchronisation mécanique du noyau restait hors service. Maëra et Lyra avaient cependant réussi à restaurer une partie du circuit de transfert, indépendant des commandes d'Atlas. Un premier essai avait seulement produit une lumière indistincte ; un second avait transmis un bref signal à travers la balise. Aucun être vivant n'avait encore traversé.
 
 Zack avait refusé de recommencer l'expérience dans son atelier. Maëra les conduisit jusqu'à l'ancienne installation proche du village de Bram. Les vestiges de la balise avaient été dégagés et les circuits endommagés isolés.
 
@@ -8919,15 +8937,15 @@ L'image devint plus nette. Une partie des outils avait été déplacée. L'empla
 
 Il aperçut même le vieux seau qu'il plaçait sous la fuite du toit.
 
-Il aurait pu traverser cette ouverture.
+Il aurait peut-être pu traverser cette ouverture.
 
-Les indications de Lyra le confirmaient : le passage pouvait être maintenu assez longtemps pour le transfert d'une personne. En revanche, la réserve du dispositif ne permettait pas de garantir un retour immédiat. Une fois de l'autre côté, Zack devrait trouver un moyen de réactiver le noyau dans un monde dépourvu de mana ambiant.
+Les indications de Lyra suggéraient qu'elle pouvait être maintenue assez longtemps pour le transfert d'une personne, mais aucun essai ne garantissait encore que le passage fût sûr. En revanche, la réserve du dispositif ne permettait pas de garantir un retour immédiat. Une fois de l'autre côté, Zack devrait trouver un moyen de réactiver le noyau dans un monde dépourvu de mana ambiant.
 
 — Je peux arrêter l'essai, dit Lyra.
 
 Zack ne répondit pas.
 
-Il pensa aux hangars, aux machines qu'il entretenait chaque jour, à sa chambre, aux rues éclairées la nuit. Il pensa aussi à tout ce qui lui avait manqué depuis son arrivée. Les outils qu'il n'avait pas pu remplacer. Les technologies dont il aurait aimé montrer le fonctionnement à Borin.
+Il pensa aux hangars, à ses collègues de nuit, à la photographie restée dans le tiroir de son établi. Il aurait voulu leur dire qu'il avait enfin réussi à faire voler sa propre machine. Il pensa aussi à sa chambre, aux rues éclairées la nuit, au silence de l'atelier lorsqu'il y travaillait seul. Il pensa aussi à tout ce qui lui avait manqué depuis son arrivée. Les outils qu'il n'avait pas pu remplacer. Les technologies dont il aurait aimé montrer le fonctionnement à Borin.
 
 Son ancien monde n'était pas devenu sans valeur simplement parce qu'il en avait découvert un autre.
 
@@ -8952,6 +8970,8 @@ Pendant des mois, il avait voulu savoir comment il était arrivé ici. Il avait 
 Il revint vers ses compagnons.
 
 — Pas aujourd'hui.
+
+Il ne voulait pas leur promettre de ne jamais partir. Mais il refusait de quitter cette vie sans pouvoir leur promettre de revenir.
 
 Luna releva la tête.
 
