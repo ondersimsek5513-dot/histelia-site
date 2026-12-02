@@ -8686,3 +8686,421 @@ Il rangea le noyau avec précaution dans une caisse que l'Auxiliaire terrestre, 
 Luna prit sa main.
 
 Et pour la première fois depuis son arrivée dans ce monde, Zack quitta un champ de bataille sans emporter Atlas dans son inventaire.
+
+## Tome 1 — Chapitre 19 : Un nouveau monde
+
+Pendant plusieurs semaines, la place centrale de l'Atelier Atlas resta vide.
+
+Zack avait fait transporter les débris récupérables de sa machine jusqu'à Valcrest. Borin les avait examinés un à un. Certaines articulations pouvaient être réutilisées, quelques plaques redressées. Le châssis, en revanche, était irrémédiablement déformé.
+
+L'épée du gardien reposait contre un mur, maintenue par deux supports de bois.
+
+Le noyau était installé sur l'établi.
+
+Zack ne travaillait plus dessus tous les soirs. Elena lui avait interdit les efforts importants tant que ses côtes ne seraient pas guéries. Il avait d'abord protesté, avant de découvrir qu'il ne pouvait même pas soulever une caisse de vis sans avoir mal.
+
+Il avait donc repris des travaux plus modestes.
+
+Ce matin-là, il réparait le mécanisme d'une charrette lorsque Luna entra dans l'atelier.
+
+— Tu sais ce qu'il a fait ?
+
+Milo marchait derrière elle, serrant un morceau de minerai contre son ventre.
+
+— Il a mangé quelque chose qu'il ne devait pas ?
+
+— Non ! Il a aidé Borin à soulever une enclume !
+
+Zack abandonna son tournevis.
+
+— Il peut de nouveau grandir ?
+
+Luna acquiesça, fière de lui.
+
+— Pas beaucoup. Mais il n'a pas eu mal.
+
+Milo posa son minerai sur l'établi et leva les bras.
+
+Deux petits fragments de pierre vinrent se fixer autour de ses épaules.
+
+Zack lui tendit le poing.
+
+Le golem le heurta doucement du sien.
+
+Dans la cour, Gareth apprenait à un jeune aventurier à tenir correctement son épée. Depuis leur retour, plusieurs recrues de la guilde lui avaient demandé de les entraîner.
+
+Il avait accepté.
+
+Lyra, de son côté, occupait une salle entière avec des cristaux, des ouvrages de magie et les restes de ses appareils flottants. Elle préparait une nouvelle série de dispositifs destinés aux guérisseurs et aux équipes de secours.
+
+L'atelier continuait de vivre.
+
+Même sans Atlas.
+
+***
+
+La guerre n'avait pas pris fin partout au même moment.
+
+Il avait fallu plusieurs semaines pour que les derniers commandants de Varek acceptent les conditions du cessez-le-feu. Certains avaient quitté les territoires occupés. D'autres étaient restés pour défendre les intérêts des familles venues s'y installer.
+
+Elara avait obtenu la libération des ouvriers de Bracken et la réouverture des routes.
+
+Le Roi des géants représentait désormais plusieurs communautés lors des négociations. Il refusait de rendre les montagnes aux propriétaires qui en avaient autrefois chassé les siens. Les désaccords restaient nombreux, mais les convois circulaient de nouveau.
+
+Varek était détenu dans une forteresse placée sous la garde de plusieurs cités. Les représentants des peuples qu'il avait rassemblés devaient eux aussi être entendus avant que son sort soit décidé.
+
+Zack reçut un jour une lettre portant le sceau du géant.
+
+Elle ne contenait que quelques lignes.
+
+Les anciens ateliers de Bracken manquaient de matériel. Les mineurs souhaitaient des machines capables de déplacer les blocs les plus lourds, sans avoir à compter sur les pouvoirs que Varek leur avait autrefois accordés.
+
+Borin lut la lettre par-dessus son épaule.
+
+— Ça ressemble à une commande.
+
+— Une grosse commande.
+
+— On peut la prendre ?
+
+Zack sourit.
+
+— À condition qu'ils paient.
+
+Ils lui répondirent le lendemain.
+
+Plus tard, Gareth rapporta une nouvelle de la guilde. Des éclaireurs avaient aperçu le dragon rouge à plusieurs reprises au nord du mont Keld. Il volait encore difficilement, mais ses blessures semblaient cicatriser. Il avait repris ses habitudes de chasse dans les montagnes.
+
+Les postes de surveillance demeuraient en place. Personne n'avait reçu l'ordre de le poursuivre.
+
+Quant aux fragments du noyau du Titan, ils avaient été confiés à différents dépôts sécurisés, séparés de tout réseau de mana. Aucun n'avait manifesté de signe d'activité depuis le combat.
+
+Zack rangea le rapport.
+
+Il n'avait aucune envie de retourner vérifier lui-même.
+
+***
+
+Silas arriva à l'atelier accompagné de Maëra et d'un représentant de la guilde.
+
+Il portait une boîte remplie de relevés.
+
+— Nous avons avancé, annonça-t-il.
+
+Zack débarrassa la table.
+
+Les chercheurs avaient consacré les dernières semaines à comparer les inscriptions des salles de transfert avec celles que Zack avait photographiées dans les ruines. Maëra avait complété les relevés des anciennes balises.
+
+Silas déplia une première carte.
+
+— Nous pensions que ces installations servaient uniquement à relier des lieux éloignés de notre monde.
+
+Il posa une autre feuille à côté.
+
+Deux ensembles de signes apparaissaient de part et d'autre d'une figure circulaire.
+
+— Ici, les inscriptions décrivent une destination qui n'appartient à aucun de nos réseaux. Les anciens parlent d'un endroit où leurs instruments ne détectaient pratiquement aucun mana.
+
+Zack se pencha.
+
+— Un autre monde.
+
+— C'est ce que nous pensons.
+
+Silas sortit le dessin d'un noyau identique à celui qui reposait sur l'établi.
+
+Les créateurs des Titans avaient développé plusieurs familles de machines. Certaines étaient conçues pour explorer, transporter du matériel et travailler avec des êtres vivants. D'autres avaient reçu des mécanismes de reconstruction et d'adaptation autonome, notamment pour combattre dans les régions où les plus grandes créatures menaçaient leurs cités.
+
+Le Titan évolutif appartenait à cette seconde famille.
+
+Le noyau de Zack, lui, était un dispositif d'exploration.
+
+— Ils avaient besoin d'envoyer des objets vers des endroits qu'ils ne connaissaient pas encore, expliqua Maëra. Et, si possible, de permettre leur retour.
+
+Silas désigna plusieurs signes.
+
+— Cet exemplaire faisait partie d'une série expérimentale. Le noyau devait pouvoir reconnaître un organisme vivant, établir une liaison avec lui et l'accompagner lors d'un transfert.
+
+Zack repensa à la chaleur qui avait traversé son corps dans le cockpit, le soir de son arrivée.
+
+— Il m'a donné du mana.
+
+— Il t'a probablement fourni une réserve initiale pour établir la liaison, répondit Lyra, qui venait de les rejoindre. Et ton corps a appris à en utiliser.
+
+Silas poursuivit.
+
+D'après un registre découvert dans les archives, plusieurs noyaux d'exploration avaient été envoyés vers des destinations extérieures. Certains n'étaient jamais revenus. Les recherches avaient été interrompues à l'époque où les machines autonomes avaient commencé à échapper à leurs créateurs.
+
+Personne ne savait combien de temps l'un de ces objets avait pu passer dans le monde de Zack.
+
+Il avait peut-être été découvert longtemps avant de finir dans le dépôt de récupération. Il avait pu passer entre les mains de plusieurs personnes sans que personne comprenne sa véritable nature.
+
+Mais il conservait une instruction de retour.
+
+— Lorsque tu l'as alimenté, expliqua Silas, tu as réveillé une fonction qui attendait depuis très longtemps. Il a reconnu la liaison avec ton corps, identifié la machine à laquelle tu l'avais connecté et ramené l'ensemble vers une ancienne zone de réception.
+
+Zack resta silencieux.
+
+— La forêt.
+
+Maëra acquiesça.
+
+— Nous avons retrouvé les vestiges d'une balise dans la région où se trouve le premier village.
+
+Il n'était pas arrivé là par hasard.
+
+Zack prit le noyau entre ses mains.
+
+— Et pourquoi je comprenais les gens dès le premier jour ?
+
+Silas montra une série d'inscriptions plus petites.
+
+— Il y a également une fonction d'assistance à la communication. Nous ignorions ce que cela signifiait jusqu'à ce que tu nous parles de ton arrivée.
+
+Ils effectuèrent un essai.
+
+Zack prononça quelques phrases dans sa langue d'origine, en demandant à Lyra d'observer les variations de mana autour de lui. Celle-ci détecta de faibles réactions, même lorsque le noyau était posé sur la table.
+
+La liaison n'était plus uniquement inscrite dans l'objet. Une partie de ses effets persistait dans le corps de Zack.
+
+Il fit écouter à ses compagnons un ancien enregistrement de son monde, conservé dans la mémoire de l'un de ses appareils de diagnostic.
+
+Ils ne comprirent pas les paroles.
+
+Lorsque Zack répéta la même phrase à voix haute, ils comprirent ce qu'il voulait dire.
+
+— Ton mana transmet aussi une partie du sens, conclut Lyra. Ça n'explique pas encore tous les détails. Mais ça explique pourquoi tu pouvais parler avec nous sans avoir appris notre langue.
+
+Zack repensa à Bram, à Mira, à Nell, à Doran.
+
+Sans cette fonction, il aurait été incapable de leur demander de l'aide.
+
+Il se tourna vers Silas.
+
+— Et mes compétences ?
+
+— Je ne crois pas que le noyau les ait inventées, répondit l'explorateur. Elles sont apparues après ton arrivée, comme celles de n'importe quel aventurier. Ta classe s'est développée grâce à ce que tu savais faire et à ce que tu as appris ici.
+
+Zack regarda ses mains.
+
+Le noyau lui avait ouvert une porte.
+
+Tout ce qu'il avait construit après l'avoir franchie lui appartenait.
+
+***
+
+Il fallut encore deux mois de recherches avant que les trois chercheurs acceptent de procéder à un essai de transfert.
+
+Zack avait refusé de recommencer l'expérience dans son atelier. Maëra les conduisit jusqu'à l'ancienne installation proche du village de Bram. Les vestiges de la balise avaient été dégagés et les circuits endommagés isolés.
+
+Le noyau fut raccordé à un dispositif de mesure indépendant.
+
+Lyra surveillait les flux de mana. Silas vérifiait les inscriptions. Gareth, Luna et Milo attendaient à l'extérieur de la zone d'essai.
+
+Cette fois, Zack ne se trouvait pas seul devant un objet qu'il ne comprenait pas.
+
+Il posa sa main sur le noyau.
+
+Une lueur bleue apparut.
+
+Les lignes argentées se prolongèrent jusqu'aux anneaux de pierre. L'air se troubla au centre de l'installation.
+
+Zack reconnut un mur de briques.
+
+Puis un portique.
+
+Des caisses empilées près d'une armoire métallique.
+
+Son ancien atelier.
+
+Il s'avança d'un pas.
+
+L'image devint plus nette. Une partie des outils avait été déplacée. L'emplacement où Atlas se tenait autrefois était vide.
+
+Il aperçut même le vieux seau qu'il plaçait sous la fuite du toit.
+
+Il aurait pu traverser cette ouverture.
+
+Les indications de Lyra le confirmaient : le passage pouvait être maintenu assez longtemps pour le transfert d'une personne. En revanche, la réserve du dispositif ne permettait pas de garantir un retour immédiat. Une fois de l'autre côté, Zack devrait trouver un moyen de réactiver le noyau dans un monde dépourvu de mana ambiant.
+
+— Je peux arrêter l'essai, dit Lyra.
+
+Zack ne répondit pas.
+
+Il pensa aux hangars, aux machines qu'il entretenait chaque jour, à sa chambre, aux rues éclairées la nuit. Il pensa aussi à tout ce qui lui avait manqué depuis son arrivée. Les outils qu'il n'avait pas pu remplacer. Les technologies dont il aurait aimé montrer le fonctionnement à Borin.
+
+Son ancien monde n'était pas devenu sans valeur simplement parce qu'il en avait découvert un autre.
+
+Il aurait aimé pouvoir circuler librement entre les deux.
+
+Mais ce n'était pas encore possible.
+
+Il se retourna.
+
+Luna n'avait pas bougé.
+
+— Tu vas partir ?
+
+Elle essayait de poser la question comme si elle n'avait aucune importance.
+
+Zack contempla le passage.
+
+Pendant des mois, il avait voulu savoir comment il était arrivé ici. Il avait cru que cette réponse lui dirait naturellement ce qu'il devait faire ensuite.
+
+À présent, il avait le choix.
+
+Il revint vers ses compagnons.
+
+— Pas aujourd'hui.
+
+Luna releva la tête.
+
+— Et demain ?
+
+— Demain, j'ai une commande à terminer.
+
+Gareth éclata de rire.
+
+Lyra interrompit l'alimentation du dispositif.
+
+L'image de l'ancien atelier s'effaça lentement. Zack regarda le seau disparaître, puis le mur, puis le portique.
+
+Il ressentit un pincement au cœur.
+
+Mais il ne regretta pas sa décision.
+
+Il récupéra le noyau et confia les relevés de l'essai à Maëra.
+
+Ils continueraient leurs recherches. Peut-être parviendraient-ils un jour à rendre les déplacements entre les mondes plus sûrs.
+
+En attendant, il avait une vie à poursuivre.
+
+***
+
+Au village, Bram et Mira les invitèrent à dîner.
+
+La forge de Doran avait été reconstruite. Une nouvelle enclume occupait la place de l'ancienne, et un dispositif de levage conçu à l'Atelier Atlas permettait au forgeron de manipuler des pièces qu'il aurait autrefois dû confier à deux assistants.
+
+Nell avait réinstallé le panneau des missions de la guilde.
+
+Elle avait ajouté une nouvelle catégorie de contrats : entretien et réparation de machines enchantées.
+
+Zack découvrit la feuille en passant devant le bâtiment.
+
+— C'est toi qui as fait ça ?
+
+— Vous êtes de plus en plus nombreux à en fabriquer. Il fallait bien que quelqu'un apprenne à les entretenir.
+
+Elle lui tendit un document.
+
+— D'ailleurs, tu n'as toujours pas actualisé ton dossier d'aventurier.
+
+La guilde avait reconnu sa contribution à la défense des cités et à la neutralisation du Titan. Après examen de ses rapports et de ses missions, elle l'avait promu au rang C.
+
+Zack observa sa nouvelle carte.
+
+Il se souvenait de la première fois où il avait accepté une mission contre de petits monstres, avec une épée empruntée et un bouclier trop lourd pour lui.
+
+Il avait parcouru un long chemin.
+
+— Il y a une prime avec ça ?
+
+Nell leva les yeux au ciel.
+
+Le soir, les tables furent installées devant la maison de Bram. Doran apporta une bouteille qu'il conservait depuis des années. Les enfants demandèrent à Milo de leur montrer comment il grandissait.
+
+Luna accepta, à condition qu'ils ne lui donnent pas de minerai sans sa permission.
+
+Gareth mangea suffisamment pour inquiéter Mira.
+
+Lyra expliqua à Nell qu'elle souhaitait ouvrir, au sein de l'atelier, un espace où les jeunes mages pourraient expérimenter leurs propres créations.
+
+Zack l'écouta avec attention.
+
+Autrefois, il s'était imaginé capable de concevoir une machine qui surpasserait toutes celles de son hangar.
+
+Aujourd'hui, il rêvait d'un endroit où d'autres personnes pourraient construire des choses qu'il n'avait pas encore imaginées.
+
+***
+
+Six mois plus tard, l'Atelier Atlas occupait également le bâtiment voisin.
+
+Les commandes provenaient de Valcrest, de Dornheim et de Bracken. Les artisans humains et non humains qui travaillaient ensemble n'étaient pas toujours d'accord sur les méthodes à employer. Borin et Doran avaient pris l'habitude de les laisser discuter jusqu'à ce qu'ils soient capables de présenter une solution commune.
+
+Gareth avait constitué un petit groupe d'aventuriers qu'il formait à la protection des convois. Il continuait à combattre aux côtés de ses amis, mais il n'avait plus besoin de prouver sa valeur en acceptant toutes les missions dangereuses.
+
+Lyra avait mis au point de nouveaux modules de magie déportée. Ses premiers élèves travaillaient déjà sur des dispositifs d'irrigation et de protection contre les incendies.
+
+Luna étudiait auprès des Golemanciens de Valcrest. Milo avait retrouvé une grande partie de ses anciennes capacités. Il décidait désormais lui-même des éléments mécaniques qu'il souhaitait utiliser.
+
+Silas travaillait toujours pour la guilde. Ses recherches sur les anciens noyaux étaient soumises à des règles strictes, et il ne menait plus d'expédition sans autorisation. Il avait commencé à publier ses découvertes pour qu'elles ne dépendent plus de ses seuls carnets.
+
+Dans la grande salle de l'atelier, un nouveau châssis métallique se dressait au-dessus d'un portique.
+
+Il était plus élégant qu'Atlas ne l'avait été à ses débuts.
+
+Son alimentation reposait sur des cristaux et des circuits fabriqués dans ce monde. Zack avait conservé le noyau de transfert à part. Il ne souhaitait plus confier toutes ses créations à un objet qu'il ne pouvait pas reproduire.
+
+Le nouveau mecha possédait encore de nombreux défauts.
+
+L'un de ses genoux vibrait lorsque Zack augmentait la puissance. Le bras gauche manquait de précision. Le dispositif de vol n'était pas installé.
+
+Borin estimait qu'il faudrait plusieurs mois pour achever les travaux.
+
+Zack n'était pas pressé.
+
+Au mur, au-dessus de son établi, il avait suspendu une des premières plaques d'Atlas. À côté reposaient les dessins de ses différentes configurations, depuis la machine artisanale qui l'avait accompagné dans la forêt jusqu'au géant capable de voler.
+
+Luna leva les yeux vers le nouveau mecha.
+
+— Comment on va l'appeler ?
+
+Zack réfléchit.
+
+— Horizon.
+
+— Pourquoi ?
+
+Il désigna une carte accrochée au mur. Ils y avaient marqué tous les endroits qu'ils avaient visités depuis leur rencontre.
+
+Au-delà de Valcrest, de Bracken et du mont Keld, la carte se prolongeait vers des territoires qu'ils ne connaissaient pas encore. À l'ouest, elle s'arrêtait au bord de la mer.
+
+— Parce qu'il reste beaucoup de choses à voir.
+
+Luna s'approcha de la carte.
+
+— On pourra aller voir la mer ?
+
+— Oui.
+
+— Avec Milo ?
+
+— Évidemment.
+
+Le petit golem bondit sur place.
+
+Gareth entra dans la salle avec deux sacs de provisions. Lyra venait de terminer la vérification des nouveaux appareils de transport.
+
+Zack descendit du portique.
+
+Il n'avait pas besoin d'attendre qu'Horizon soit terminé pour partir avec eux.
+
+Il rangea ses outils, prit son sac et rejoignit ses compagnons.
+
+Au-dessus de la porte, l'enseigne de l'Atelier Atlas brillait sous le soleil.
+
+Dans son ancien monde, Zack avait passé des années à rêver de devenir le pilote d'une machine.
+
+Il avait finalement découvert qu'il pouvait construire bien davantage.
+
+Un métier.
+
+Un foyer.
+
+Une vie qu'il avait choisie.
+
+Et lorsqu'ils prirent ensemble la route vers l'ouest, il ne chercha plus à savoir à quelle distance il se trouvait de chez lui.
+
+Il savait désormais où était sa place.
+
+**FIN**
